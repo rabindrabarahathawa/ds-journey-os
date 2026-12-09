@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { AlertTriangle, ArrowLeft, CheckCircle2, Clock, ExternalLink, Lock } from 'lucide-react'
 import { ALL_COURSES, TRACKS, courseById } from '../data/curriculum'
+import { videoForLesson } from '../data/lessonVideos'
+import { VideoPlayer } from '../components/VideoPlayer'
 import { useStore } from '../lib/store'
 import { STATUS_LABELS, STATUS_ORDER, courseProgress, getLessonProgress, isMasteryEligible, missingPrerequisites } from '../lib/utils'
 import type { LessonStatus } from '../lib/types'
@@ -119,6 +121,12 @@ export function CourseDetailPage() {
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-medium">{lesson}</span>
                       <span className="flex items-center gap-2">
+                        <Link
+                          to={`/exam/lesson/${encodeURIComponent(`${course.id}|${lesson}`)}`}
+                          className="rounded-lg border px-2 py-1 text-xs font-medium text-[var(--accent)] hover:bg-[var(--surface)]"
+                        >
+                          Take quiz
+                        </Link>
                         <Badge tone={status === 'mastered' ? 'green' : status === 'completed' ? 'blue' : status === 'needs-revision' ? 'amber' : 'neutral'}>{STATUS_LABELS[status]}</Badge>
                         <select
                           className="rounded-lg border bg-[var(--surface)] px-2 py-1 text-xs"
@@ -146,6 +154,12 @@ export function CourseDetailPage() {
                       ))}
                       {eligible && status !== 'mastered' ? <span className="inline-flex items-center gap-1 text-xs font-medium text-emerald-600"><CheckCircle2 size={13} /> Mastery eligible — you may now mark it Mastered.</span> : null}
                     </div>
+                    {(() => {
+                      const v = videoForLesson(course.id, lesson)
+                      return v ? <VideoPlayer video={v} /> : (
+                        <p className="mt-2 text-xs text-[var(--muted)]">Video pending — no verified best video found for this lesson yet. It will be added when one is verified, never faked.</p>
+                      )
+                    })()}
                   </li>
                 )
               })}

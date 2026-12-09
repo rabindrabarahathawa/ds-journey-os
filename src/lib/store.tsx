@@ -16,6 +16,7 @@ export interface User { id: string; email: string }
 const DEFAULT_SETTINGS: AppSettings = {
   theme: 'system', primaryCloud: 'AWS', dailyTargetMinutes: 180,
   targetJobYear: 2030, targetSeniorYear: 2035, specialization: 'AI Engineering',
+  displayName: 'Rabindra Pandit',
 }
 
 const SEED_SKILLS: Skill[] = [
@@ -90,6 +91,7 @@ export interface StoreState {
   deleteAssignment: (id: string) => void
   addApplication: (a: Omit<JobApplication, 'id'>) => void
   updateApplication: (id: string, patch: Partial<JobApplication>) => void
+  deleteApplication: (id: string) => void
   addResource: (r: Omit<Resource, 'id'>) => void
   updateResource: (id: string, patch: Partial<Resource>) => void
   deleteResource: (id: string) => void
@@ -256,18 +258,18 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     addTask: (t) => { const row: Task = { ...t, id: uid(), createdAt: new Date().toISOString() }; setTasks((p) => [row, ...p]); void sbUpsert('tasks', { id: row.id, title: row.title, description: row.description, status: row.status, priority: row.priority, due_date: row.dueDate, estimated_minutes: row.estimatedMinutes, actual_minutes: row.actualMinutes, course_id: row.courseId, project_id: row.projectId }) },
     updateTask: (id, patch) => { setTasks((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = tasks.find((x) => x.id === id); if (row) void sbUpsert('tasks', { ...row, ...patch, due_date: patch.dueDate ?? row.dueDate }) },
     deleteTask: (id) => { setTasks((p) => p.filter((x) => x.id !== id)); void sbDelete('tasks', id) },
-    addNote: (n) => { const row: Note = { ...n, id: uid(), updatedAt: new Date().toISOString() }; setNotes((p) => [row, ...p]); void sbUpsert('notes', { id: row.id, title: row.title, content: row.body, category: row.category, tags: row.tags, course_id: row.courseId, is_favorite: row.favorite }) },
+    addNote: (n) => { const row: Note = { ...n, id: uid(), updatedAt: new Date().toISOString() }; setNotes((p) => [row, ...p]); void sbUpsert('notes', { id: row.id, title: row.title, content: row.body, category: row.category, tags: row.tags, course_id: row.courseId, lesson: row.lesson, is_favorite: row.favorite }) },
     updateNote: (id, patch) => { setNotes((p) => p.map((x) => (x.id === id ? { ...x, ...patch, updatedAt: new Date().toISOString() } : x))); const row = notes.find((x) => x.id === id); if (row) void sbUpsert('notes', { ...row, ...patch, content: patch.body ?? row.body }) },
     deleteNote: (id) => { setNotes((p) => p.filter((x) => x.id !== id)); void sbDelete('notes', id) },
-    addProject: (p) => { const row: Project = { ...p, id: uid(), createdAt: new Date().toISOString() }; setProjects((prev) => [row, ...prev]); void sbUpsert('projects', { id: row.id, name: row.name, category: row.category, status: row.status, objective: row.objectives, problem_statement: row.problem, tech_stack: row.stack, github_url: row.github, live_url: row.liveUrl, course_id: row.courseId }) },
+    addProject: (p) => { const row: Project = { ...p, id: uid(), createdAt: new Date().toISOString() }; setProjects((prev) => [row, ...prev]); void sbUpsert('projects', { id: row.id, name: row.name, category: row.category, status: row.status, objective: row.objectives, problem_statement: row.problem, tech_stack: row.stack, github_url: row.github, live_url: row.liveUrl, course_id: row.courseId, evidence: row.evidence ?? [] }) },
     updateProject: (id, patch) => { setProjects((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = projects.find((x) => x.id === id); if (row) void sbUpsert('projects', { ...row, ...patch, name: patch.name ?? row.name }) },
     deleteProject: (id) => { setProjects((p) => p.filter((x) => x.id !== id)); void sbDelete('projects', id) },
     updateSkill: (id, patch) => { setSkills((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = skills.find((x) => x.id === id); if (row) void sbUpsert('user_skills', { skill_id: row.id, level: patch.level ?? row.level, confidence: patch.confidence ?? row.confidence, evidence: patch.evidence ?? row.evidence }) },
-    addFlashcard: (f) => { const row: Flashcard = { ...f, id: uid() }; setFlashcards((p) => [row, ...p]); void sbUpsert('revision_cards', { id: row.id, question: row.question, answer: row.answer, topic: row.topic, course_id: row.courseId, difficulty: row.difficulty, confidence: row.confidence, next_review: row.nextReview, review_count: row.reviewCount, mistakes: row.mistakes }) },
+    addFlashcard: (f) => { const row: Flashcard = { ...f, id: uid() }; setFlashcards((p) => [row, ...p]); void sbUpsert('revision_cards', { id: row.id, question: row.question, answer: row.answer, topic: row.topic, course_id: row.courseId, difficulty: row.difficulty, confidence: row.confidence, next_review: row.nextReview, review_count: row.reviewCount, mistakes: row.mistakes, interval_idx: row.intervalIdx ?? 0 }) },
     updateFlashcard: (id, patch) => { setFlashcards((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = flashcards.find((x) => x.id === id); if (row) void sbUpsert('revision_cards', { ...row, ...patch, next_review: patch.nextReview ?? row.nextReview }) },
     deleteFlashcard: (id) => { setFlashcards((p) => p.filter((x) => x.id !== id)); void sbDelete('revision_cards', id) },
-    addQuizAttempt: (a) => { const row: QuizAttempt = { ...a, id: uid() }; setQuizAttempts((p) => [row, ...p]); void sbUpsert('quiz_attempts', { id: row.id, quiz_title: row.quizTitle, course_id: row.courseId, score: row.score, total: row.total, weak_topics: row.weakTopics }) },
-    addFocusSession: (s) => { const row: FocusSession = { ...s, id: uid() }; setFocusSessions((p) => [row, ...p]); void sbUpsert('focus_sessions', { id: row.id, started_at: row.startedAt, minutes: row.minutes, course_id: row.courseId, task_id: row.taskId, objective: row.objective, notes: row.notes, distractions: row.distractions }) },
+    addQuizAttempt: (a) => { const row: QuizAttempt = { ...a, id: uid() }; setQuizAttempts((p) => [row, ...p]); void sbUpsert('quiz_attempts', { id: row.id, quiz_title: row.quizTitle, course_id: row.courseId, score: row.score, total: row.total, weak_topics: row.weakTopics, kind: row.kind, exam_id: row.examId, tab_switches: row.tabSwitches ?? 0, auto_submitted: row.autoSubmitted ?? false, negative: row.negative ?? 0, answers: row.answers ?? {} }) },
+    addFocusSession: (s) => { const row: FocusSession = { ...s, id: uid() }; setFocusSessions((p) => [row, ...p]); void sbUpsert('focus_sessions', { id: row.id, started_at: row.startedAt, minutes: row.minutes, course_id: row.courseId, task_id: row.taskId, objective: row.objective, notes: row.notes, distractions: row.distractions, lesson: row.lesson, planned_minutes: row.plannedMinutes, objective_met: row.objectiveMet }) },
     addSubject: (s) => { const row: SemesterSubject = { ...s, id: uid() }; setSubjects((p) => [...p, row]); void sbUpsert('academic_subjects', { id: row.id, semester: row.semester, name: row.name, code: row.code, credits: row.credits, faculty: row.faculty, marks: row.marks, total_marks: row.totalMarks, attendance_pct: row.attendancePct, mapped_track_id: row.mappedTrackId }) },
     updateSubject: (id, patch) => { setSubjects((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = subjects.find((x) => x.id === id); if (row) void sbUpsert('academic_subjects', { ...row, ...patch }) },
     deleteSubject: (id) => { setSubjects((p) => p.filter((x) => x.id !== id)); void sbDelete('academic_subjects', id) },
@@ -276,13 +278,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     deleteAssignment: (id) => { setAssignments((p) => p.filter((x) => x.id !== id)); void sbDelete('academic_assignments', id) },
     addApplication: (a) => { const row: JobApplication = { ...a, id: uid() }; setApplications((p) => [row, ...p]); void sbUpsert('job_applications', { id: row.id, company: row.company, role: row.role, status: row.status, applied_date: row.appliedDate, notes: row.notes }) },
     updateApplication: (id, patch) => { setApplications((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = applications.find((x) => x.id === id); if (row) void sbUpsert('job_applications', { ...row, ...patch }) },
+    deleteApplication: (id) => { setApplications((p) => p.filter((x) => x.id !== id)); void sbDelete('job_applications', id) },
     addResource: (r) => { const row: Resource = { ...r, id: uid() }; setResources((p) => [row, ...p]); void sbUpsert('learning_resources', { id: row.id, title: row.title, url: row.url, category: row.kind, course_id: row.courseId, status: row.status, rating: row.rating }) },
     updateResource: (id, patch) => { setResources((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = resources.find((x) => x.id === id); if (row) void sbUpsert('learning_resources', { ...row, ...patch }) },
     deleteResource: (id) => { setResources((p) => p.filter((x) => x.id !== id)); void sbDelete('learning_resources', id) },
     addPaper: (p) => { const row: Paper = { ...p, id: uid() }; setPapers((prev) => [row, ...prev]); void sbUpsert('research_papers', { id: row.id, title: row.title, authors: row.authors, year: row.year, venue: row.venue, url: row.url, status: row.status, abstract: row.abstract, understanding: row.understanding }) },
     updatePaper: (id, patch) => { setPapers((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = papers.find((x) => x.id === id); if (row) void sbUpsert('research_papers', { ...row, ...patch }) },
     updateExercise: (id, patch) => { setExercises((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = exercises.find((x) => x.id === id); if (row) void sbUpsert('coding_exercises', { id: row.id, title: row.title, kind: row.kind, difficulty: row.difficulty, course_id: row.courseId, question: row.question, status: patch.status ?? row.status, attempts: patch.attempts ?? row.attempts }) },
-    addPlanBlock: (b) => { const row: PlanBlock = { ...b, id: uid() }; setPlanBlocks((p) => [...p, row]); void sbUpsert('daily_plans', { id: row.id, date: row.date, start_time: row.start, end_time: row.end, title: row.title, kind: row.kind, confirmed: row.confirmed, done: row.done, actual_minutes: row.actualMinutes }) },
+    addPlanBlock: (b) => { const row: PlanBlock = { ...b, id: uid() }; setPlanBlocks((p) => [...p, row]); void sbUpsert('daily_plans', { id: row.id, date: row.date, start_time: row.start, end_time: row.end, title: row.title, kind: row.kind, confirmed: row.confirmed, done: row.done, actual_minutes: row.actualMinutes, generated: row.generated ?? false }) },
     updatePlanBlock: (id, patch) => { setPlanBlocks((p) => p.map((x) => (x.id === id ? { ...x, ...patch } : x))); const row = planBlocks.find((x) => x.id === id); if (row) void sbUpsert('daily_plans', { ...row, ...patch }) },
     deletePlanBlock: (id) => { setPlanBlocks((p) => p.filter((x) => x.id !== id)); void sbDelete('daily_plans', id) },
     setLessonStatus: (courseId, lesson, status, confidence) => {

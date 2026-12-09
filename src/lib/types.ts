@@ -47,6 +47,7 @@ export interface Note {
   category: string
   tags: string[]
   courseId?: string
+  lesson?: string // topic string inside the linked course (Course.topics[])
   favorite: boolean
   updatedAt: string
 }
@@ -63,6 +64,9 @@ export interface Project {
   github?: string
   liveUrl?: string
   reflection?: string
+  /** In-app evidence entries (text note + optional link). Internal only —
+   *  never claim an external certificate. Stored locally / in the projects row. */
+  evidence?: { text: string; url?: string }[]
   checklist: Record<string, boolean>
   createdAt: string
 }
@@ -89,6 +93,8 @@ export interface Flashcard {
   nextReview: string
   reviewCount: number
   mistakes: number
+  /** Index into the Day 1/3/7/14/30/60 interval ladder (0..5). Local-only. */
+  intervalIdx?: number
 }
 
 export interface QuizAttempt {
@@ -99,6 +105,16 @@ export interface QuizAttempt {
   total: number
   date: string
   weakTopics: string[]
+  // Exam-engine fields (Phase 3). Stored in the local cache so a past attempt
+  // can re-open its review screen; the Supabase write-through in the store
+  // only sends the base columns above, so these are local-only until the
+  // quiz_attempts table gains matching columns.
+  kind?: 'lesson-quiz' | 'course-exam' | 'track-mock'
+  examId?: string // lesson: "COURSE-ID|Topic"; course: courseId; track: trackId
+  tabSwitches?: number
+  autoSubmitted?: boolean
+  negative?: number
+  answers?: Record<string, { selected?: number | null; text?: string }>
 }
 
 export interface FocusSession {
@@ -107,9 +123,15 @@ export interface FocusSession {
   minutes: number
   courseId?: string
   taskId?: string
+  /** Topic string inside the linked course (Course.topics[]). */
+  lesson?: string
   objective?: string
   notes?: string
   distractions?: string[]
+  /** Planned session length in minutes (Focus Room report). Local-only. */
+  plannedMinutes?: number
+  /** End-of-session report: was the objective met? Local-only. */
+  objectiveMet?: boolean
 }
 
 export interface SemesterSubject {
@@ -189,6 +211,10 @@ export interface PlanBlock {
   confirmed: boolean
   done: boolean
   actualMinutes?: number
+  /** True when the block was created by "Generate today's plan". Generated
+   *  blocks are the only ones regeneration may replace; a confirmed block
+   *  is never touched. Local-only. */
+  generated?: boolean
 }
 
 export interface LessonProgress {
@@ -207,4 +233,5 @@ export interface AppSettings {
   targetJobYear: number
   targetSeniorYear: number
   specialization: string
+  displayName?: string
 }

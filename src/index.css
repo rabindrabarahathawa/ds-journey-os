@@ -36,3 +36,31 @@ input, select, textarea { outline: none; }
 input:focus, select:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
 .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
 .scrollbar-thin::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* ---- Phase 6 animation tokens: subtle, fast, no heavy gradients ---- */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bar-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes bar-rise {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+@keyframes ring-draw {
+  from { stroke-dashoffset: var(--ring-c, 100); }
+  to { stroke-dashoffset: var(--ring-off, 0); }
+}
+.anim-fade-up { animation: fade-up 0.45s ease both; }
+.anim-bar { transform-origin: left center; animation: bar-grow 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-bar-rise { transform-origin: bottom center; animation: bar-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-ring { animation: ring-draw 0.9s ease-out both; }
+.hover-lift { transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; }
+.hover-lift:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08); }
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-up, .anim-bar, .anim-bar-rise, .anim-ring { animation: none; }
+  .hover-lift { transition: none; }
+}

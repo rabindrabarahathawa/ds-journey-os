@@ -13,6 +13,7 @@ import FocusPage from './pages/Focus'
 import NotesPage from './pages/Notes'
 import RevisionPage from './pages/Revision'
 import AssessmentsPage from './pages/Assessments'
+import ExamPage from './pages/Exam'
 import CareerPage from './pages/Career'
 import AnalyticsPage from './pages/Analytics'
 import AssistantPage from './pages/Assistant'
@@ -47,6 +48,7 @@ export default function App() {
             <Route path="notes" element={<NotesPage />} />
             <Route path="revision" element={<RevisionPage />} />
             <Route path="assessments" element={<AssessmentsPage />} />
+            <Route path="exam/:kind/:id" element={<ExamPage />} />
             <Route path="career" element={<CareerPage />} />
             <Route path="analytics" element={<AnalyticsPage />} />
             <Route path="assistant" element={<AssistantPage />} />

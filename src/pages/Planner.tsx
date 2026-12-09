@@ -1,8 +1,15 @@
 import { useMemo, useState } from 'react'
-import { ALL_COURSES } from '../data/curriculum'
 import { useStore } from '../lib/store'
-import { courseProgress, fmtMinutes, todayStr } from '../lib/utils'
-import { Badge, Btn, Card, Crumb, EmptyState, Field, SectionTitle, inputCls } from '../components/ui'
+import { blockMinutes, buildRecommendations, generateDayPlan, toMin, weekSummary } from '../lib/planner'
+import type { Recommendation } from '../lib/planner'
+import { fmtMinutes, todayStr } from '../lib/utils'
+import { Badge, Btn, Card, Crumb, EmptyState, Field, SectionTitle, Stat, inputCls } from '../components/ui'
+
+const KIND_TONES: Record<string, 'blue' | 'green' | 'amber' | 'purple' | 'neutral'> = {
+  study: 'blue', revision: 'purple', task: 'amber', university: 'green', coding: 'blue', project: 'neutral',
+}
+
+const WEEKDAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 
 export default function PlannerPage() {
   const s = useStore()
@@ -15,77 +22,214 @@ export default function PlannerPage() {
   const [taskTitle, setTaskTitle] = useState('')
   const [taskDue, setTaskDue] = useState(today)
   const [taskPriority, setTaskPriority] = useState<'low' | 'medium' | 'high' | 'urgent'>('medium')
+  const [target, setTarget] = useState(s.settings.dailyTargetMinutes)
+  const [genMsg, setGenMsg] = useState('')
+  const [editingId, setEditingId] = useState<string | null>(null)
+  const [editTitle, setEditTitle] = useState('')
+  const [editStart, setEditStart] = useState('')
+  const [editEnd, setEditEnd] = useState('')
+  const [actualEdits, setActualEdits] = useState<Record<string, string>>({})
 
-  const blocks = useMemo(() => s.planBlocks.filter((b) => b.date === date).sort((a, b) => a.start.localeCompare(b.start)), [s.planBlocks, date])
-  const plannedMin = blocks.reduce((n, b) => {
-    const [sh, sm] = b.start.split(':').map(Number)
-    const [eh, em] = b.end.split(':').map(Number)
-    return n + (eh * 60 + em - (sh * 60 + sm))
-  }, 0)
+  const recInput = useMemo(() => ({
+    lessonProgress: s.lessonProgress,
+    flashcards: s.flashcards,
+    tasks: s.tasks,
+    assignments: s.assignments,
+    exercises: s.exercises,
+    quizAttempts: s.quizAttempts,
+    today,
+  }), [s.lessonProgress, s.flashcards, s.tasks, s.assignments, s.exercises, s.quizAttempts, today])
+
+  const recommendations = useMemo(() => buildRecommendations(recInput), [recInput])
+  const week = useMemo(() => weekSummary(s.planBlocks, recommendations, today), [s.planBlocks, recommendations, today])
+
+  const blocks = useMemo(
+    () => s.planBlocks.filter((b) => b.date === date).sort((a, b) => a.start.localeCompare(b.start)),
+    [s.planBlocks, date],
+  )
+  const plannedMin = blocks.reduce((n, b) => n + blockMinutes(b), 0)
   const actualMin = blocks.reduce((n, b) => n + (b.actualMinutes ?? 0), 0)
   const doneBlocks = blocks.filter((b) => b.done).length
+  const confirmedCount = blocks.filter((b) => b.confirmed).length
 
-  // Intelligent suggestions from real records
-  const suggestions = useMemo(() => {
-    const out: { label: string; start: string; end: string; kind: string }[] = []
-    const overdue = s.tasks.filter((t) => t.dueDate && t.dueDate < today && t.status !== 'done')
-    const dueToday = s.tasks.filter((t) => t.dueDate === today && t.status !== 'done')
-    const revDue = s.flashcards.filter((f) => f.nextReview <= today)
-    const nextCourse = ALL_COURSES.find((c) => { const p = courseProgress(s.lessonProgress, c.id); return p.pct > 0 && p.pct < 100 }) ?? ALL_COURSES[0]
-    if (overdue.length) out.push({ label: `Clear overdue: ${overdue[0].title}`, start: '06:00', end: '06:30', kind: 'task' })
-    if (nextCourse) out.push({ label: `Study: ${nextCourse.title}`, start: '06:30', end: '07:30', kind: 'study' })
-    if (revDue.length) out.push({ label: `Revision: ${revDue.length} card${revDue.length > 1 ? 's' : ''} due`, start: '20:00', end: '20:30', kind: 'revision' })
-    if (dueToday.length) out.push({ label: `Task due today: ${dueToday[0].title}`, start: '17:00', end: '18:00', kind: 'task' })
-    const pendingAsg = s.assignments.find((a) => a.status === 'pending')
-    if (pendingAsg) out.push({ label: `University: ${pendingAsg.title} (due ${pendingAsg.dueDate})`, start: '18:00', end: '19:00', kind: 'university' })
-    return out
-  }, [s.tasks, s.flashcards, s.lessonProgress, s.assignments, today])
+  const overdue = useMemo(
+    () => s.tasks.filter((t) => t.dueDate && t.dueDate < today && t.status !== 'done' && t.status !== 'cancelled')
+      .sort((a, b) => (a.dueDate ?? '').localeCompare(b.dueDate ?? '')),
+    [s.tasks, today],
+  )
+  const dueToday = useMemo(
+    () => s.tasks.filter((t) => t.dueDate === today && t.status !== 'done' && t.status !== 'cancelled'),
+    [s.tasks, today],
+  )
 
-  const applySuggestion = (sg: { label: string; start: string; end: string; kind: string }) => {
-    s.addPlanBlock({ date, start: sg.start, end: sg.end, title: sg.label, kind: sg.kind, confirmed: false, done: false })
+  const generatePlan = () => {
+    // Regeneration replaces ONLY unconfirmed generated blocks for this date.
+    // Confirmed blocks and manually added blocks are never touched.
+    for (const b of blocks) {
+      if (b.generated && !b.confirmed) s.deletePlanBlock(b.id)
+    }
+    const fresh = generateDayPlan({ ...recInput, date, targetMinutes: target, existingBlocks: s.planBlocks.filter((b) => b.date === date) })
+    for (const b of fresh) s.addPlanBlock(b)
+    const confirmedMin = blocks.filter((b) => b.confirmed).reduce((n, b) => n + blockMinutes(b), 0)
+    setGenMsg(fresh.length === 0
+      ? confirmedMin >= target
+        ? `Confirmed blocks already cover the ${fmtMinutes(target)} target — nothing to generate.`
+        : 'No free time left in the day (06:00–23:00) — nothing to generate.'
+      : `Generated ${fresh.length} block${fresh.length > 1 ? 's' : ''} (${fmtMinutes(fresh.reduce((n, b) => n + (toMin(b.end) - toMin(b.start)), 0))} planned). Confirm the ones you will do — confirmed blocks are never overwritten.`)
+  }
+
+  const addRecommendation = (rec: Recommendation) => {
+    // Place it in the first free 06:00–23:00 gap that fits, around real blocks.
+    const busy = blocks
+      .map((b) => ({ start: toMin(b.start), end: toMin(b.end) }))
+      .sort((a, b) => a.start - b.start)
+    const toStr = (n: number) => `${String(Math.floor(n / 60)).padStart(2, '0')}:${String(n % 60).padStart(2, '0')}`
+    let cursor = 6 * 60
+    let slot: { start: number; end: number } | null = null
+    for (const iv of busy) {
+      if (iv.start - cursor >= rec.minutes) { slot = { start: cursor, end: cursor + rec.minutes }; break }
+      cursor = Math.max(cursor, iv.end)
+    }
+    if (!slot && 23 * 60 - cursor >= rec.minutes) slot = { start: cursor, end: cursor + rec.minutes }
+    if (!slot) { setGenMsg('No free slot left today for that item.'); return }
+    s.addPlanBlock({
+      date, start: toStr(slot.start), end: toStr(slot.end), title: rec.title,
+      kind: rec.kind === 'lesson' ? 'study' : rec.kind === 'assignment' ? 'university' : rec.kind === 'exercise' ? 'coding' : rec.kind === 'task' ? 'task' : 'revision',
+      confirmed: false, done: false, generated: true,
+    })
+    setGenMsg(`Added “${rec.title}” to ${date} (${toStr(slot.start)}–${toStr(slot.end)}).`)
+  }
+
+  const markDone = (id: string, done: boolean, planned: number) => {
+    const actualStr = actualEdits[id]
+    const actual = actualStr !== undefined && actualStr !== '' ? Number(actualStr) : undefined
+    s.updatePlanBlock(id, { done, actualMinutes: done ? (actual ?? planned) : undefined })
+  }
+
+  const saveEdit = (id: string) => {
+    if (!editTitle.trim() || !editStart || !editEnd || editEnd <= editStart) return
+    s.updatePlanBlock(id, { title: editTitle.trim(), start: editStart, end: editEnd })
+    setEditingId(null)
   }
 
   return (
     <div>
       <Crumb items={[{ label: 'Dashboard', to: '/' }, { label: 'Study Planner' }]} />
-      <SectionTitle title="Study Planner" sub="University classes, assignments, professional courses, coding, projects, revision and exams — in one day plan. A manually confirmed block is never overwritten." />
-      <div className="mb-4 flex flex-wrap items-center gap-2">
-        <Field label="Date"><input type="date" className={inputCls + ' w-auto'} value={date} onChange={(e) => setDate(e.target.value)} /></Field>
-        <span className="text-sm text-[var(--muted)]">Planned {fmtMinutes(plannedMin)} · Actual {fmtMinutes(actualMin)} · {doneBlocks}/{blocks.length} blocks done</span>
+      <SectionTitle
+        title="Study Planner"
+        sub="A plan built from your real progress — priority engine P1 degree/CS → P6 research, due revisions, weak topics and pending tasks. A manually confirmed block is never overwritten."
+        right={<Btn onClick={generatePlan}>Generate {date === today ? "today's" : 'this day’s'} plan</Btn>}
+      />
+      {genMsg ? <p className="mb-3 rounded-lg border bg-[var(--surface)] p-2.5 text-sm">{genMsg}</p> : null}
+
+      <div className="mb-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <Stat label="Planned" value={fmtMinutes(plannedMin)} sub={`${blocks.length} blocks · ${confirmedCount} confirmed`} />
+        <Stat label="Actual" value={fmtMinutes(actualMin)} sub={`${doneBlocks}/${blocks.length} blocks done`} />
+        <Stat label="Daily target" value={fmtMinutes(target)} sub="from Settings — editable here" />
+        <Stat label="Overdue tasks" value={String(overdue.length)} sub={dueToday.length ? `${dueToday.length} due today` : 'nothing due today'} />
       </div>
+
+      {/* Week view */}
+      <Card className="mb-4">
+        <SectionTitle title="Next 7 days" sub="Tap a day to plan it. Planned / actual minutes come from real blocks; focus is the top recommendation for that day." />
+        <div className="grid gap-2 sm:grid-cols-7">
+          {week.map((d) => {
+            const dt = new Date(`${d.date}T00:00:00`)
+            const selected = d.date === date
+            return (
+              <button
+                key={d.date}
+                onClick={() => setDate(d.date)}
+                className={`rounded-lg border p-2.5 text-left text-sm ${selected ? 'border-[var(--accent)] bg-[var(--accent-soft)]' : 'hover:bg-[var(--surface-muted)]'}`}
+              >
+                <p className="font-semibold">{WEEKDAY[dt.getDay()]} {dt.getDate()}</p>
+                <p className="text-xs text-[var(--muted)]">{d.date === today ? 'Today' : d.date}</p>
+                <p className="mt-1 text-xs">{d.total ? `${fmtMinutes(d.planned)} planned · ${fmtMinutes(d.actual)} actual · ${d.done}/${d.total} done` : 'No blocks yet'}</p>
+                <p className="mt-1 line-clamp-2 text-xs text-[var(--muted)]">Focus: {d.focus}</p>
+              </button>
+            )
+          })}
+        </div>
+      </Card>
+
+      {/* Overdue tasks */}
+      {overdue.length > 0 ? (
+        <Card className="mb-4">
+          <SectionTitle title={`Overdue — ${overdue.length} task${overdue.length > 1 ? 's' : ''}`} sub="These are already in today's generated plan. Clear them first." />
+          <ul className="space-y-2">
+            {overdue.map((t) => (
+              <li key={t.id} className="flex flex-wrap items-center gap-2 rounded-lg border p-2.5 text-sm">
+                <span className="font-medium">{t.title}</span>
+                <Badge tone={t.priority === 'urgent' ? 'red' : 'amber'}>{t.priority}</Badge>
+                <span className="text-xs text-[var(--muted)]">due {t.dueDate}</span>
+                <span className="ml-auto flex gap-2">
+                  <Btn variant="outline" onClick={() => s.updateTask(t.id, { status: 'done' })}>Mark done</Btn>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      ) : null}
 
       <div className="grid gap-4 lg:grid-cols-2">
         <div>
+          {/* Schedule */}
           <Card className="mb-4">
-            <SectionTitle title="Suggested plan for today" sub="Generated from overdue tasks, revision due, next lesson and assignments. Add what you want — nothing is auto-applied." />
-            {suggestions.length === 0 ? <p className="text-sm text-[var(--muted)]">Nothing urgent. Add a study block below.</p> : (
-              <ul className="space-y-2">
-                {suggestions.map((sg, i) => (
-                  <li key={i} className="flex items-center justify-between gap-2 rounded-lg border p-2.5 text-sm">
-                    <span><strong>{sg.start}–{sg.end}</strong> · {sg.label}</span>
-                    <Btn variant="outline" onClick={() => applySuggestion(sg)}>Add</Btn>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </Card>
-
-          <Card>
             <SectionTitle title="Schedule" sub={date === today ? 'Today' : date} />
-            {blocks.length === 0 ? <EmptyState title="No blocks yet" body="Add a time block below, or apply a suggestion from the left." /> : (
+            <div className="mb-3 flex flex-wrap items-end gap-2">
+              <Field label="Date"><input type="date" className={inputCls + ' w-auto'} value={date} onChange={(e) => setDate(e.target.value)} /></Field>
+              <Field label="Daily target (min)"><input type="number" min={30} step={15} className={inputCls + ' w-24'} value={target} onChange={(e) => { const v = Number(e.target.value); setTarget(v); if (v > 0) s.updateSettings({ dailyTargetMinutes: v }) }} /></Field>
+              <span className="pb-2 text-sm text-[var(--muted)]">Planned {fmtMinutes(plannedMin)} · Actual {fmtMinutes(actualMin)} · {doneBlocks}/{blocks.length} done</span>
+            </div>
+            {blocks.length === 0 ? <EmptyState title="No blocks yet" body="Generate a plan above, or add a time block below." /> : (
               <ul className="space-y-2">
-                {blocks.map((b) => (
-                  <li key={b.id} className="flex flex-wrap items-center gap-2 rounded-lg border p-3 text-sm">
-                    <input type="checkbox" checked={b.done} onChange={(e) => s.updatePlanBlock(b.id, { done: e.target.checked })} title="Mark done" />
-                    <span className="font-medium">{b.start}–{b.end}</span>
-                    <span className={b.done ? 'line-through text-[var(--muted)]' : ''}>{b.title}</span>
-                    <Badge tone={b.confirmed ? 'green' : 'neutral'}>{b.confirmed ? 'Confirmed' : 'Draft'}</Badge>
-                    <span className="ml-auto flex items-center gap-2">
-                      {!b.confirmed ? <button className="text-xs text-[var(--accent)] hover:underline" onClick={() => s.updatePlanBlock(b.id, { confirmed: true })}>Confirm</button> : null}
-                      <button className="text-xs text-red-600 hover:underline" onClick={() => s.deletePlanBlock(b.id)}>Delete</button>
-                    </span>
-                  </li>
-                ))}
+                {blocks.map((b) => {
+                  const planned = blockMinutes(b)
+                  const editing = editingId === b.id
+                  return (
+                    <li key={b.id} className="rounded-lg border p-3 text-sm">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <input type="checkbox" checked={b.done} onChange={(e) => markDone(b.id, e.target.checked, planned)} title="Mark done" />
+                        {editing ? (
+                          <>
+                            <input type="time" className={inputCls + ' w-auto'} value={editStart} onChange={(e) => setEditStart(e.target.value)} />
+                            <input type="time" className={inputCls + ' w-auto'} value={editEnd} onChange={(e) => setEditEnd(e.target.value)} />
+                            <input className={inputCls + ' min-w-40 flex-1'} value={editTitle} onChange={(e) => setEditTitle(e.target.value)} />
+                            <Btn onClick={() => saveEdit(b.id)}>Save</Btn>
+                            <Btn variant="ghost" onClick={() => setEditingId(null)}>Cancel</Btn>
+                          </>
+                        ) : (
+                          <>
+                            <span className="font-medium">{b.start}–{b.end}</span>
+                            <span className={b.done ? 'line-through text-[var(--muted)]' : ''}>{b.title}</span>
+                            <Badge tone={KIND_TONES[b.kind] ?? 'neutral'}>{b.kind}</Badge>
+                            {b.generated ? <Badge tone="neutral">auto</Badge> : null}
+                            <Badge tone={b.confirmed ? 'green' : 'neutral'}>{b.confirmed ? 'Confirmed' : 'Draft'}</Badge>
+                            <span className="ml-auto flex items-center gap-2">
+                              {!b.confirmed ? <button className="text-xs text-[var(--accent)] hover:underline" onClick={() => s.updatePlanBlock(b.id, { confirmed: true })}>Confirm</button> : null}
+                              {!b.confirmed ? <button className="text-xs text-[var(--accent)] hover:underline" onClick={() => { setEditingId(b.id); setEditTitle(b.title); setEditStart(b.start); setEditEnd(b.end) }}>Edit</button> : null}
+                              <button className="text-xs text-red-600 hover:underline" onClick={() => s.deletePlanBlock(b.id)}>Delete</button>
+                            </span>
+                          </>
+                        )}
+                      </div>
+                      <div className="mt-2 flex flex-wrap items-center gap-2 pl-6 text-xs text-[var(--muted)]">
+                        <span>Planned {fmtMinutes(planned)}</span>
+                        <label className="flex items-center gap-1">
+                          Actual (min)
+                          <input
+                            type="number" min={0} className={inputCls + ' w-20 py-1'}
+                            value={actualEdits[b.id] ?? (b.actualMinutes !== undefined ? String(b.actualMinutes) : '')}
+                            placeholder={String(planned)}
+                            onChange={(e) => setActualEdits((p) => ({ ...p, [b.id]: e.target.value }))}
+                            onBlur={() => { const v = actualEdits[b.id]; if (v !== undefined && v !== '') s.updatePlanBlock(b.id, { actualMinutes: Number(v) }) }}
+                          />
+                        </label>
+                        {b.actualMinutes !== undefined ? <span>· recorded {fmtMinutes(b.actualMinutes)}</span> : null}
+                      </div>
+                    </li>
+                  )
+                })}
               </ul>
             )}
             <div className="mt-4 grid grid-cols-2 gap-2 border-t pt-4 sm:grid-cols-4">
@@ -98,11 +242,10 @@ export default function PlannerPage() {
               </Field>
               <Field label="Title"><input className={inputCls} value={title} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Python" /></Field>
             </div>
-            <div className="mt-3"><Btn onClick={() => { if (!title.trim()) return; s.addPlanBlock({ date, start, end, title: title.trim(), kind, confirmed: false, done: false }); setTitle('') }}>Add block</Btn></div>
+            <div className="mt-3"><Btn onClick={() => { if (!title.trim() || end <= start) return; s.addPlanBlock({ date, start, end, title: title.trim(), kind, confirmed: false, done: false }); setTitle('') }}>Add block</Btn></div>
           </Card>
-        </div>
 
-        <div>
+          {/* Tasks */}
           <Card>
             <SectionTitle title="Tasks" sub="Quick-add, priorities, due dates. Overdue is detected automatically." />
             <div className="mb-3 flex flex-wrap gap-2">
@@ -130,6 +273,35 @@ export default function PlannerPage() {
                 })}
               </ul>
             )}
+          </Card>
+        </div>
+
+        {/* What to study next */}
+        <div>
+          <Card>
+            <SectionTitle title="What to study next" sub="Priority engine: P1 degree/CS, P2 Python/maths/stats/SQL/DS, P3 ML/DL, P4 AI Eng/GenAI, P5 Cloud/DE/MLOps, P6 research — weak topics and overdue work first within each level." />
+            {recommendations.length === 0 ? (
+              <EmptyState title="Everything is done" body="All 816 lessons are complete or mastered, no revisions due, no open tasks. Add a task or start a course to get recommendations." />
+            ) : (
+              <ul className="space-y-2">
+                {recommendations.slice(0, 15).map((rec) => (
+                  <li key={rec.id} className="rounded-lg border p-3 text-sm">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <Badge tone={rec.priority === 1 ? 'red' : rec.priority === 2 ? 'amber' : rec.priority <= 4 ? 'blue' : 'purple'}>P{rec.priority}</Badge>
+                      <span className="font-medium">{rec.title}</span>
+                      <span className="ml-auto text-xs text-[var(--muted)]">{fmtMinutes(rec.minutes)}</span>
+                    </div>
+                    <p className="mt-1 text-xs text-[var(--muted)]">{rec.detail}</p>
+                    <p className="mt-0.5 text-xs">Why: {rec.reason}</p>
+                    <div className="mt-2"><Btn variant="outline" onClick={() => addRecommendation(rec)}>Add to plan</Btn></div>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {recommendations.length > 15 ? <p className="mt-3 text-xs text-[var(--muted)]">Showing 15 of {recommendations.length} recommendations — the plan generator uses the full ordered list.</p> : null}
+            <p className="mt-3 text-xs text-[var(--muted)]">
+              Priority levels: {['P1 BSc + CS fundamentals', 'P2 Python, maths, stats, SQL, DS', 'P3 ML + DL', 'P4 AI Eng, GenAI, LLM, RAG, agents', 'P5 Cloud, DE, MLOps', 'P6 Advanced research'].map((p) => p).join(' · ')}
+            </p>
           </Card>
         </div>
       </div>
