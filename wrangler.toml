@@ -17,4 +17,5 @@ pages_build_output_dir = "dist"
 # ONLY in the Cloudflare Dashboard (Settings → Environment variables) as a
 # secret — never commit keys to this file. Never use the service-role key here.
 [vars]
+VITE_SUPABASE_ANON_KEY = "sb_publishable_uoag4HomTOgPqbGESMhd2w_8Tiii9ny"
 VITE_SUPABASE_URL = "https://kctjuhantqorrmvbbpiw.supabase.co"
