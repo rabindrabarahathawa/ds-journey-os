@@ -1,6 +1,11 @@
 # DS Journey OS — Cloudflare Pages deployment
 # Deploy with: npx wrangler pages deploy dist --project-name ds-journey-os
 # or connect the repo in Cloudflare Dashboard → Pages (recommended, see DEPLOY.md).
+# IMPORTANT (2026-12-09): in the Cloudflare dashboard, NEVER set Deploy command to
+# `npx wrangler deploy` — it fails with "Missing entry-point to Worker script".
+# Use `npx wrangler pages deploy dist --project-name datascience` for the
+# datascience project, or leave Deploy command empty if the dashboard allows it
+# (the dashboard rejects an empty value with "Invalid request body").
 # Custom domain: datascience.rabindrapandit.com.np (Pages → Custom domains)
 
 name = "ds-journey-os"
