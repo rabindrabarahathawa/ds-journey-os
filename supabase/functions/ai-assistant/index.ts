@@ -16,7 +16,7 @@ const cors = {
   'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
 }
 
-const GEMINI_MODELS = ['gemini-2.0-flash', 'gemini-1.5-flash']
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-1.5-flash']
 
 function json(body: unknown, status = 200) {
   return new Response(JSON.stringify(body), { status, headers: { ...cors, 'Content-Type': 'application/json' } })
@@ -38,7 +38,7 @@ async function callGemini(key: string, system: string, question: string): Promis
       },
     )
     lastStatus = res.status
-    if (res.status === 404) continue // model not available on this key — try the next one
+    if (res.status === 404 || res.status === 400) continue // model not available on this key — try the next one
     if (!res.ok) throw new Error(`Gemini error: ${res.status}`)
     const data = await res.json() as {
       candidates?: { content?: { parts?: { text?: string }[] } }[]
