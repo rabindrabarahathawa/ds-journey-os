@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import logoUrl from '../assets/logo.svg'
 import { useStore } from '../lib/store'
 import { supabaseConfigured } from '../lib/supabase'
 import { download, toCSV } from '../lib/utils'
@@ -28,6 +29,13 @@ export default function SettingsPage() {
       <SectionTitle title="Settings" sub="Account, theme, cloud provider, data export and deletion." />
       <div className="grid gap-4 lg:grid-cols-2">
         <Card>
+          <div className="mb-3 flex items-center gap-3">
+            <img src={logoUrl} alt="DS Journey OS logo" className="h-11 w-11 rounded-xl" />
+            <div>
+              <p className="font-semibold leading-tight">DS Journey OS</p>
+              <p className="text-xs text-[var(--muted)]">Data Science foundation · AI Engineering specialization</p>
+            </div>
+          </div>
           <SectionTitle title="Account & authentication" />
           {s.user ? (
             <div>
@@ -53,7 +61,7 @@ export default function SettingsPage() {
             <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm text-[var(--muted)]">
               <li>Create a project at supabase.com and run <code>supabase/migrations/*.sql</code> + <code>supabase/seed.sql</code> in the SQL Editor.</li>
               <li>Set <code>VITE_SUPABASE_URL</code> and <code>VITE_SUPABASE_ANON_KEY</code> in Cloudflare Pages → Settings → Environment variables (never the service-role key).</li>
-              <li>Deploy the <code>ai-assistant</code> Edge Function and set its API key as a server secret: <code>supabase secrets set OPENAI_API_KEY=…</code> (or your provider's key).</li>
+              <li>Deploy the <code>ai-assistant</code> Edge Function and set its API key as a server secret: <code>supabase secrets set GEMINI_API_KEY=…</code> (Gemini; OpenAI / Anthropic also supported — see DEPLOY.md). Never commit the key to Git.</li>
               <li>Add redirect URLs in Supabase Auth: <code>https://datascience.rabindrapandit.com.np/**</code>.</li>
             </ol>
             <p className="mt-2 text-xs text-[var(--muted)]">Storage buckets (created by migration): <code>syllabus</code>, <code>note-attachments</code>, <code>project-files</code>, <code>datasets</code> — all private, RLS user-scoped.</p>

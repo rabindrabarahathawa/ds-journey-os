@@ -2,7 +2,7 @@
    User data is NEVER cached here and NEVER overwritten from cache:
    the store always prefers newer server data (see src/lib/store.tsx). */
 const CACHE = 'ds-journey-os-v1'
-const SHELL = ['/', '/index.html', '/favicon.svg', '/manifest.webmanifest']
+const SHELL = ['/', '/index.html', '/favicon.svg', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png']
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).catch(() => undefined))
   self.skipWaiting()

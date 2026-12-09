@@ -30,7 +30,7 @@ A complete learning operating system with 19 sections:
 | Assessments | Quiz attempts, accuracy from real data, weak-topic detection |
 | Career Center | 2030/2035 countdowns, applications funnel, portfolio, readiness by role |
 | Analytics | Recharts from real records only — focus, progress by track, best focus hours |
-| AI Learning Assistant | Real AI via Supabase Edge Function, or clearly-labelled local suggestions when not configured |
+| AI Learning Assistant | Real AI via Supabase Edge Function (Gemini, server-side key only), or clearly-labelled local suggestions when not configured |
 | Settings | Auth, theme, primary cloud provider, export, account deletion, Supabase setup |
 
 ## Core principles (enforced in code)

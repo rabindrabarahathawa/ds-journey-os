@@ -74,11 +74,17 @@ The assistant works without this (labelled local suggestions), but for real AI:
 # Install Supabase CLI once, then:
 supabase login
 supabase link --project-ref <your-project-ref>
-supabase secrets set OPENAI_API_KEY=sk-...   # or ANTHROPIC_API_KEY=sk-ant-...
+# Gemini (recommended — the Edge Function tries gemini-2.0-flash, then gemini-1.5-flash):
+supabase secrets set GEMINI_API_KEY=<your-gemini-api-key>
+# (Alternatives, if you prefer them: OPENAI_API_KEY or ANTHROPIC_API_KEY.)
 supabase functions deploy ai-assistant
 ```
 
-The key lives only as a server secret. If it is not set, the function returns 503 and the app falls back to local suggestions — it never pretends to be AI.
+The key lives only as a server secret — it is NEVER written into any file,
+commit, `.env` file, or frontend bundle. If it is not set, the function
+returns 503 ("AI not configured") and the app falls back to labelled local
+suggestions — it never pretends to be AI. Answers from Gemini are labelled
+"Gemini answer · gemini-2.0-flash" in the chat.
 
 ## Step 8 — Verify (acceptance checklist)
 

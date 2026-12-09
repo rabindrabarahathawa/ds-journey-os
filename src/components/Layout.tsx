@@ -9,6 +9,7 @@ import {
 import { ALL_COURSES } from '../data/curriculum'
 import { useStore } from '../lib/store'
 import { supabaseConfigured } from '../lib/supabase'
+import logoUrl from '../assets/logo.svg'
 
 const NAV = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard },
@@ -87,8 +88,8 @@ export default function Layout() {
 
   const sidebar = (
     <div className="flex h-full flex-col">
-      <Link to="/" className="flex items-center gap-2 px-4 pb-2 pt-5" onClick={() => setSidebarOpen(false)}>
-        <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[var(--accent)] text-sm font-bold text-white">DS</span>
+      <Link to="/" className="flex items-center gap-2.5 px-4 pb-2 pt-5" onClick={() => setSidebarOpen(false)}>
+        <img src={logoUrl} alt="DS Journey OS logo" className="h-9 w-9 rounded-lg" />
         <span>
           <span className="block text-sm font-bold leading-tight">DS Journey OS</span>
           <span className="block text-[11px] text-[var(--muted)]">DS foundation · AI Engineering</span>
@@ -131,6 +132,10 @@ export default function Layout() {
       <div className="lg:pl-64">
         <header className="sticky top-0 z-20 flex items-center gap-2 border-b bg-[var(--bg)]/90 px-3 py-3 backdrop-blur sm:px-5">
           <button className="rounded-lg p-2 hover:bg-[var(--surface-muted)] lg:hidden" onClick={() => setSidebarOpen(true)} aria-label="Open menu"><Menu size={18} /></button>
+          <Link to="/" className="flex items-center gap-2 lg:hidden" aria-label="DS Journey OS home">
+            <img src={logoUrl} alt="DS Journey OS logo" className="h-8 w-8 rounded-lg" />
+            <span className="text-sm font-bold">DS Journey OS</span>
+          </Link>
           <button
             onClick={() => setPaletteOpen(true)}
             className="flex flex-1 items-center gap-2 rounded-lg border bg-[var(--surface)] px-3 py-2 text-sm text-[var(--muted)] hover:border-[var(--accent)] sm:max-w-md"

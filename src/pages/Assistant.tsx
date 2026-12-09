@@ -5,7 +5,7 @@ import { courseProgress, todayStr } from '../lib/utils'
 import { supabase, supabaseConfigured } from '../lib/supabase'
 import { Badge, Btn, Card, Crumb, SectionTitle, inputCls } from '../components/ui'
 
-interface Msg { role: 'user' | 'assistant'; text: string; source: 'ai' | 'local' | 'system' }
+interface Msg { role: 'user' | 'assistant'; text: string; source: 'ai' | 'local' | 'system'; model?: string }
 
 /**
  * AI Learning Assistant.
@@ -77,11 +77,15 @@ export default function AssistantPage() {
           },
         })
         if (!error && data?.answer) {
-          setMessages((m) => [...m, { role: 'assistant', text: String(data.answer), source: 'ai' }])
+          setMessages((m) => [...m, { role: 'assistant', text: String(data.answer), source: 'ai', model: typeof data.model === 'string' ? data.model : undefined }])
           setBusy(false)
           return
         }
-        setMessages((m) => [...m, { role: 'assistant', text: `AI service unavailable (${error?.message ?? 'no answer'}). Falling back to a local suggestion — not AI.\n\n${localAnswer(q)}`, source: 'local' }])
+        const reason = (data as { error?: string } | null)?.error ?? error?.message ?? 'no answer'
+        const note = reason.includes('AI not configured')
+          ? 'AI is not configured yet — set GEMINI_API_KEY as a Supabase Edge Function secret (see Settings / DEPLOY.md).'
+          : `AI service unavailable (${reason}).`
+        setMessages((m) => [...m, { role: 'assistant', text: `${note} Falling back to a local suggestion — not AI.\n\n${localAnswer(q)}`, source: 'local' }])
       } else {
         setMessages((m) => [...m, { role: 'assistant', text: localAnswer(q), source: 'local' }])
       }
@@ -96,10 +100,10 @@ export default function AssistantPage() {
       <SectionTitle title="AI Learning Assistant" sub="Explains, quizzes, plans and finds weak topics from your actual records. It helps you learn — it never does the work for you, and it never marks anything learned." />
       {!supabaseConfigured ? (
         <Card className="mb-4 border-amber-300 bg-amber-50 dark:bg-amber-950/40">
-          <p className="text-sm"><strong>AI not configured.</strong> No Supabase project / AI key is connected, so answers below are <strong>local suggestions</strong> computed from your real records — not AI responses. To enable real AI: create a Supabase project, deploy the <code>ai-assistant</code> Edge Function, set its server-side API key secret, and add your Supabase URL + anon key to Cloudflare Pages env vars. See DEPLOY.md. Your API key is never put in frontend code.</p>
+          <p className="text-sm"><strong>AI not configured.</strong> No Supabase project / AI key is connected, so answers below are <strong>local suggestions</strong> computed from your real records — not AI responses. To enable real AI (Gemini): create a Supabase project, deploy the <code>ai-assistant</code> Edge Function, set <code>GEMINI_API_KEY</code> as a server secret (<code>supabase secrets set GEMINI_API_KEY=…</code>), and add your Supabase URL + anon key to Cloudflare Pages env vars. See DEPLOY.md. Your API key is never put in frontend code.</p>
         </Card>
       ) : (
-        <Card className="mb-4"><p className="text-sm">Supabase connected — the assistant calls the <code>ai-assistant</code> Edge Function (server-side key). If the function is not deployed, it falls back to labelled local suggestions.</p></Card>
+        <Card className="mb-4"><p className="text-sm">Supabase connected — the assistant calls the <code>ai-assistant</code> Edge Function (Gemini, server-side key — the key never reaches your browser). If the function has no key configured, it falls back to labelled local suggestions.</p></Card>
       )}
       <Card>
         <div className="mb-3 flex flex-wrap items-center gap-2">
@@ -116,7 +120,13 @@ export default function AssistantPage() {
           {messages.map((m, i) => (
             <div key={i} className={`max-w-[85%] whitespace-pre-wrap rounded-xl px-3 py-2 text-sm ${m.role === 'user' ? 'ml-auto bg-[var(--accent)] text-white' : 'bg-[var(--surface)]'}`}>
               {m.text}
-              {m.role === 'assistant' ? <span className="mt-1 block text-[11px] opacity-60">{m.source === 'ai' ? 'AI answer (Edge Function)' : m.source === 'local' ? 'Local suggestion — not AI' : 'System'}</span> : null}
+              {m.role === 'assistant' ? (
+                <span className="mt-1 block text-[11px] opacity-60">
+                  {m.source === 'ai'
+                    ? m.model?.startsWith('gemini') ? `Gemini answer · ${m.model}` : `AI answer · ${m.model ?? 'Edge Function'}`
+                    : m.source === 'local' ? 'Local suggestion — not AI' : 'System'}
+                </span>
+              ) : null}
             </div>
           ))}
           {busy ? <p className="text-sm text-[var(--muted)]">Thinking…</p> : null}
