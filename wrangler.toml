@@ -12,7 +12,9 @@ name = "ds-journey-os"
 compatibility_date = "2026-12-09"
 pages_build_output_dir = "dist"
 
-# Environment variables are set in the Cloudflare Dashboard (Pages → Settings →
-# Environment variables), NOT here — never commit secrets to this file.
-#   VITE_SUPABASE_URL        https://<your-project-ref>.supabase.co
-#   VITE_SUPABASE_ANON_KEY   <your publishable anon key — NOT the service-role key>
+# Environment variables: VITE_SUPABASE_URL is kept here so Cloudflare stays in
+# sync (it is a public project URL, not a secret). VITE_SUPABASE_ANON_KEY is set
+# ONLY in the Cloudflare Dashboard (Settings → Environment variables) as a
+# secret — never commit keys to this file. Never use the service-role key here.
+[vars]
+VITE_SUPABASE_URL = "https://kctjuhantqorrmvbbpiw.supabase.co"
