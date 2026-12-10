@@ -272,54 +272,6 @@
     "youtube_id": "pkYVOmU3MgA"
   },
   {
-    "channel": "freeCodeCamp (Mike Dane)",
-    "duration": "4h21m",
-    "lesson": "A-07|SELECT, WHERE, ORDER BY",
-    "title": "SQL Tutorial - Full Database Course for Beginners",
-    "why_best": "Definitive beginner SQL course; covers SELECT/WHERE/ORDER BY, GROUP BY/HAVING, joins, subqueries, schema design",
-    "youtube_id": "HXV3zeQKqGY"
-  },
-  {
-    "channel": "freeCodeCamp (Mike Dane)",
-    "duration": "4h21m",
-    "lesson": "A-07|GROUP BY and HAVING",
-    "title": "SQL Tutorial - Full Database Course for Beginners",
-    "why_best": "GROUP BY/HAVING section in the same course",
-    "youtube_id": "HXV3zeQKqGY"
-  },
-  {
-    "channel": "freeCodeCamp (Mike Dane)",
-    "duration": "4h21m",
-    "lesson": "A-07|Joins",
-    "title": "SQL Tutorial - Full Database Course for Beginners",
-    "why_best": "Joins section in the same course",
-    "youtube_id": "HXV3zeQKqGY"
-  },
-  {
-    "channel": "freeCodeCamp (Mike Dane)",
-    "duration": "4h21m",
-    "lesson": "A-07|Subqueries and CTEs",
-    "title": "SQL Tutorial - Full Database Course for Beginners",
-    "why_best": "Nested queries/subqueries covered; CTEs not separately covered (partial)",
-    "youtube_id": "HXV3zeQKqGY"
-  },
-  {
-    "channel": "n/a (title verified in search result)",
-    "duration": null,
-    "lesson": "A-07|Window functions",
-    "title": "Window functions & analytical SQL — Explained in Detail",
-    "why_best": "Dedicated window-functions video: OVER, PARTITION BY, frames",
-    "youtube_id": "oMu6RKLq2s0"
-  },
-  {
-    "channel": "freeCodeCamp (Mike Dane)",
-    "duration": "4h21m",
-    "lesson": "A-07|Schema design practice",
-    "title": "SQL Tutorial - Full Database Course for Beginners",
-    "why_best": "ER diagrams and schema design section in the same course",
-    "youtube_id": "HXV3zeQKqGY"
-  },
-  {
     "channel": "Drivetube",
     "duration": "~3h",
     "lesson": "A-08|Processes and threads",
@@ -1547,6 +1499,292 @@
     ]
   },
   {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "EGEwkad_llA",
+    "channel": "Gate Smashers",
+    "title": "Lec-33: All Normal Forms with Real life examples | 1NF 2NF 3NF BCNF 4NF 5NF | All in One",
+    "duration": "~30m",
+    "why_best": "Gate Smashers all-normal-forms in one video with real-life examples — 1NF, 2NF, 3NF, BCNF, 4NF, 5NF"
+  },
+  {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "cUiogb2h07Y",
+    "channel": "Nishil Ittan",
+    "title": "Functional Dependencies & Normalization | DBMS & Data Warehousing",
+    "duration": "",
+    "why_best": "Extra video: functional dependencies, Armstrong axioms, attribute closure, and step-by-step decomposition to 3NF"
+  },
+  {
+    "lesson": "A-06|Indexing",
+    "youtube_id": "K1a2Bk8NrYQ",
+    "channel": "Spanning Tree",
+    "title": "Understanding B-Trees: The Data Structure Behind Modern Databases",
+    "duration": "",
+    "why_best": "B-tree indexing explained from first principles — the structure behind database indexes"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "26ls5lNiijk",
+    "channel": "freeCodeCamp",
+    "title": "Relational Database Design – Full Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: full relational database design course — ER, relational model, normalization and schema design in one place"
+  },
+  {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "26ls5lNiijk",
+    "channel": "freeCodeCamp",
+    "title": "Relational Database Design – Full Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: normalization covered in depth inside the full relational design course"
+  },
+  {
+    "lesson": "A-08|Processes and threads",
+    "youtube_id": "3obEP8eLsCw",
+    "channel": "CodeHelp - by Babbar",
+    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
+  },
+  {
+    "lesson": "A-08|Scheduling algorithms",
+    "youtube_id": "3obEP8eLsCw",
+    "channel": "CodeHelp - by Babbar",
+    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
+  },
+  {
+    "lesson": "A-08|Memory management",
+    "youtube_id": "3obEP8eLsCw",
+    "channel": "CodeHelp - by Babbar",
+    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
+  },
+  {
+    "lesson": "A-08|File systems",
+    "youtube_id": "3obEP8eLsCw",
+    "channel": "CodeHelp - by Babbar",
+    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
+  },
+  {
+    "lesson": "A-08|Deadlocks",
+    "youtube_id": "3obEP8eLsCw",
+    "channel": "CodeHelp - by Babbar",
+    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
+  },
+  {
+    "lesson": "A-08|Linux processes",
+    "youtube_id": "3obEP8eLsCw",
+    "channel": "CodeHelp - by Babbar",
+    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
+  },
+  {
+    "lesson": "A-08|OS lab exercises",
+    "youtube_id": "3obEP8eLsCw",
+    "channel": "CodeHelp - by Babbar",
+    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "ztHopE5Wnpc",
+    "channel": "freeCodeCamp",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: learn how to design and plan a database from scratch — ER diagrams, tables, relationships and schema planning"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "ztHopE5Wnpc",
+    "channel": "freeCodeCamp",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: learn how to design and plan a database from scratch — ER diagrams, tables, relationships and schema planning"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Transactions and ACID",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Indexing",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|DBMS lab work",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|GROUP BY and HAVING",
+    "youtube_id": "ztHopE5Wnpc",
+    "channel": "freeCodeCamp",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
+    "duration": "",
+    "why_best": "Primary video chosen by the founder for SQL and Database Design: learn how to design and plan a database from scratch"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|GROUP BY and HAVING",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "GROUP BY/HAVING section in the same course",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
+    "lesson": "A-07|GROUP BY and HAVING",
+    "youtube_id": "RGIVS8RGBaI",
+    "channel": "Neso Academy",
+    "title": "Aggregate Functions in SQL",
+    "duration": "11:41",
+    "why_best": "Neso Academy DBMS course video #74 — Aggregate Functions in SQL",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-07|GROUP BY and HAVING",
+    "youtube_id": "VQf0V6Wwbf4",
+    "channel": "Neso Academy",
+    "title": "GROUP BY and HAVING Clause in SQL",
+    "duration": "7:57",
+    "why_best": "Neso Academy DBMS course video #75 — GROUP BY and HAVING Clause in SQL"
+  },
+  {
+    "lesson": "A-07|GROUP BY and HAVING",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Joins",
+    "youtube_id": "ztHopE5Wnpc",
+    "channel": "freeCodeCamp",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
+    "duration": "",
+    "why_best": "Primary video chosen by the founder for SQL and Database Design: learn how to design and plan a database from scratch"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|Joins",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "Joins section in the same course",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
+    "lesson": "A-07|Joins",
+    "youtube_id": "h4EQBAzW3m4",
+    "channel": "Neso Academy",
+    "title": "Joins in SQL",
+    "duration": "24:08",
+    "why_best": "Neso Academy DBMS course video #86 — Joins in SQL",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-07|Joins",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Query optimization",
+    "youtube_id": "ztHopE5Wnpc",
+    "channel": "freeCodeCamp",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
+    "duration": "",
+    "why_best": "Primary video chosen by the founder for SQL and Database Design: learn how to design and plan a database from scratch"
+  },
+  {
+    "lesson": "A-07|Query optimization",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "ztHopE5Wnpc",
+    "channel": "freeCodeCamp",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
+    "duration": "",
+    "why_best": "Primary video chosen by the founder for SQL and Database Design: learn how to design and plan a database from scratch"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "Definitive beginner SQL course; covers SELECT/WHERE/ORDER BY, GROUP BY/HAVING, joins, subqueries, schema design",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
     "lesson": "A-07|SELECT, WHERE, ORDER BY",
     "youtube_id": "Zqo-qNNMmdA",
     "channel": "Neso Academy",
@@ -1682,42 +1920,28 @@
     "why_best": "Neso Academy DBMS course video #90 — SQL (Rapid Fire Quiz)"
   },
   {
-    "lesson": "A-07|GROUP BY and HAVING",
-    "youtube_id": "RGIVS8RGBaI",
-    "channel": "Neso Academy",
-    "title": "Aggregate Functions in SQL",
-    "duration": "11:41",
-    "why_best": "Neso Academy DBMS course video #74 — Aggregate Functions in SQL",
-    "resources": [
-      {
-        "title": "Neso Academy — DBMS course page (slides & notes)",
-        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
-        "kind": "slides"
-      }
-    ]
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
   },
   {
-    "lesson": "A-07|GROUP BY and HAVING",
-    "youtube_id": "VQf0V6Wwbf4",
-    "channel": "Neso Academy",
-    "title": "GROUP BY and HAVING Clause in SQL",
-    "duration": "7:57",
-    "why_best": "Neso Academy DBMS course video #75 — GROUP BY and HAVING Clause in SQL"
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "ztHopE5Wnpc",
+    "channel": "freeCodeCamp",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: learn how to design and plan a database from scratch — ER diagrams, tables, relationships and schema planning"
   },
   {
-    "lesson": "A-07|Joins",
-    "youtube_id": "h4EQBAzW3m4",
-    "channel": "Neso Academy",
-    "title": "Joins in SQL",
-    "duration": "24:08",
-    "why_best": "Neso Academy DBMS course video #86 — Joins in SQL",
-    "resources": [
-      {
-        "title": "Neso Academy — DBMS course page (slides & notes)",
-        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
-        "kind": "slides"
-      }
-    ]
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|Schema design practice",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "ER diagrams and schema design section in the same course",
+    "youtube_id": "HXV3zeQKqGY"
   },
   {
     "lesson": "A-07|Schema design practice",
@@ -1799,46 +2023,6 @@
     "why_best": "Neso Academy DBMS course video #72 — Data Control Language (DCL)"
   },
   {
-    "lesson": "A-06|Normalization (1NF–3NF)",
-    "youtube_id": "EGEwkad_llA",
-    "channel": "Gate Smashers",
-    "title": "Lec-33: All Normal Forms with Real life examples | 1NF 2NF 3NF BCNF 4NF 5NF | All in One",
-    "duration": "~30m",
-    "why_best": "Gate Smashers all-normal-forms in one video with real-life examples — 1NF, 2NF, 3NF, BCNF, 4NF, 5NF"
-  },
-  {
-    "lesson": "A-06|Normalization (1NF–3NF)",
-    "youtube_id": "cUiogb2h07Y",
-    "channel": "Nishil Ittan",
-    "title": "Functional Dependencies & Normalization | DBMS & Data Warehousing",
-    "duration": "",
-    "why_best": "Extra video: functional dependencies, Armstrong axioms, attribute closure, and step-by-step decomposition to 3NF"
-  },
-  {
-    "lesson": "A-06|Indexing",
-    "youtube_id": "K1a2Bk8NrYQ",
-    "channel": "Spanning Tree",
-    "title": "Understanding B-Trees: The Data Structure Behind Modern Databases",
-    "duration": "",
-    "why_best": "B-tree indexing explained from first principles — the structure behind database indexes"
-  },
-  {
-    "lesson": "A-06|Relational model",
-    "youtube_id": "26ls5lNiijk",
-    "channel": "freeCodeCamp",
-    "title": "Relational Database Design – Full Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: full relational database design course — ER, relational model, normalization and schema design in one place"
-  },
-  {
-    "lesson": "A-06|Normalization (1NF–3NF)",
-    "youtube_id": "26ls5lNiijk",
-    "channel": "freeCodeCamp",
-    "title": "Relational Database Design – Full Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: normalization covered in depth inside the full relational design course"
-  },
-  {
     "lesson": "A-07|Schema design practice",
     "youtube_id": "26ls5lNiijk",
     "channel": "freeCodeCamp",
@@ -1847,164 +2031,28 @@
     "why_best": "Extra video sent by the founder: schema design practised end-to-end in the full relational design course"
   },
   {
-    "lesson": "A-08|Processes and threads",
-    "youtube_id": "3obEP8eLsCw",
-    "channel": "CodeHelp - by Babbar",
-    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
-  },
-  {
-    "lesson": "A-08|Scheduling algorithms",
-    "youtube_id": "3obEP8eLsCw",
-    "channel": "CodeHelp - by Babbar",
-    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
-  },
-  {
-    "lesson": "A-08|Memory management",
-    "youtube_id": "3obEP8eLsCw",
-    "channel": "CodeHelp - by Babbar",
-    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
-  },
-  {
-    "lesson": "A-08|File systems",
-    "youtube_id": "3obEP8eLsCw",
-    "channel": "CodeHelp - by Babbar",
-    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
-  },
-  {
-    "lesson": "A-08|Deadlocks",
-    "youtube_id": "3obEP8eLsCw",
-    "channel": "CodeHelp - by Babbar",
-    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
-  },
-  {
-    "lesson": "A-08|Linux processes",
-    "youtube_id": "3obEP8eLsCw",
-    "channel": "CodeHelp - by Babbar",
-    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
-  },
-  {
-    "lesson": "A-08|OS lab exercises",
-    "youtube_id": "3obEP8eLsCw",
-    "channel": "CodeHelp - by Babbar",
-    "title": "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews"
-  },
-  {
-    "lesson": "A-06|ER modelling",
-    "youtube_id": "ztHopE5Wnpc",
-    "channel": "freeCodeCamp",
-    "title": "Database Design Course - Learn how to design and plan a database for beginners",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: learn how to design and plan a database from scratch — ER diagrams, tables, relationships and schema planning"
-  },
-  {
-    "lesson": "A-06|Relational model",
-    "youtube_id": "ztHopE5Wnpc",
-    "channel": "freeCodeCamp",
-    "title": "Database Design Course - Learn how to design and plan a database for beginners",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: learn how to design and plan a database from scratch — ER diagrams, tables, relationships and schema planning"
-  },
-  {
     "lesson": "A-07|Schema design practice",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Subqueries and CTEs",
     "youtube_id": "ztHopE5Wnpc",
     "channel": "freeCodeCamp",
     "title": "Database Design Course - Learn how to design and plan a database for beginners",
     "duration": "",
-    "why_best": "Extra video sent by the founder: learn how to design and plan a database from scratch — ER diagrams, tables, relationships and schema planning"
+    "why_best": "Primary video chosen by the founder for SQL and Database Design: learn how to design and plan a database from scratch"
   },
   {
-    "lesson": "A-06|DBMS concepts",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-06|ER modelling",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-06|Relational model",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-06|Normalization (1NF–3NF)",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-06|Transactions and ACID",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-06|Indexing",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-06|DBMS lab work",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-07|SELECT, WHERE, ORDER BY",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-07|GROUP BY and HAVING",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
-  },
-  {
-    "lesson": "A-07|Joins",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|Subqueries and CTEs",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "Nested queries/subqueries covered; CTEs not separately covered (partial)",
+    "youtube_id": "HXV3zeQKqGY"
   },
   {
     "lesson": "A-07|Subqueries and CTEs",
@@ -2016,22 +2064,22 @@
   },
   {
     "lesson": "A-07|Window functions",
-    "youtube_id": "WXk7yDqsKxs",
+    "youtube_id": "ztHopE5Wnpc",
     "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "title": "Database Design Course - Learn how to design and plan a database for beginners",
     "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+    "why_best": "Primary video chosen by the founder for SQL and Database Design: learn how to design and plan a database from scratch"
   },
   {
-    "lesson": "A-07|Query optimization",
-    "youtube_id": "WXk7yDqsKxs",
-    "channel": "freeCodeCamp",
-    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
-    "duration": "",
-    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-07|Window functions",
+    "title": "Window functions & analytical SQL — Explained in Detail",
+    "why_best": "Dedicated window-functions video: OVER, PARTITION BY, frames",
+    "youtube_id": "oMu6RKLq2s0"
   },
   {
-    "lesson": "A-07|Schema design practice",
+    "lesson": "A-07|Window functions",
     "youtube_id": "WXk7yDqsKxs",
     "channel": "freeCodeCamp",
     "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
