@@ -1821,5 +1821,29 @@
     "title": "Understanding B-Trees: The Data Structure Behind Modern Databases",
     "duration": "",
     "why_best": "B-tree indexing explained from first principles — the structure behind database indexes"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "26ls5lNiijk",
+    "channel": "freeCodeCamp",
+    "title": "Relational Database Design – Full Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: full relational database design course — ER, relational model, normalization and schema design in one place"
+  },
+  {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "26ls5lNiijk",
+    "channel": "freeCodeCamp",
+    "title": "Relational Database Design – Full Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: normalization covered in depth inside the full relational design course"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "26ls5lNiijk",
+    "channel": "freeCodeCamp",
+    "title": "Relational Database Design – Full Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: schema design practised end-to-end in the full relational design course"
   }
 ]
