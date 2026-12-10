@@ -272,54 +272,6 @@
     "youtube_id": "pkYVOmU3MgA"
   },
   {
-    "channel": "n/a (title verified in search result)",
-    "duration": null,
-    "lesson": "A-06|DBMS concepts",
-    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-    "why_best": "Single-video full DBMS syllabus: intro, ER, relational model, SQL, indexing, normalization, transactions/ACID",
-    "youtube_id": "mOj3H6gnp2w"
-  },
-  {
-    "channel": "n/a (title verified in search result)",
-    "duration": null,
-    "lesson": "A-06|ER modelling",
-    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-    "why_best": "ER model section in the same one-shot video",
-    "youtube_id": "mOj3H6gnp2w"
-  },
-  {
-    "channel": "n/a (title verified in search result)",
-    "duration": null,
-    "lesson": "A-06|Relational model",
-    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-    "why_best": "Relational model section in the same one-shot video",
-    "youtube_id": "mOj3H6gnp2w"
-  },
-  {
-    "channel": "n/a (title verified in search result)",
-    "duration": null,
-    "lesson": "A-06|Normalization (1NF–3NF)",
-    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-    "why_best": "Normalization section in the same one-shot video",
-    "youtube_id": "mOj3H6gnp2w"
-  },
-  {
-    "channel": "n/a (title verified in search result)",
-    "duration": null,
-    "lesson": "A-06|Transactions and ACID",
-    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-    "why_best": "Transactions/ACID section in the same one-shot video",
-    "youtube_id": "mOj3H6gnp2w"
-  },
-  {
-    "channel": "n/a (title verified in search result)",
-    "duration": null,
-    "lesson": "A-06|Indexing",
-    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-    "why_best": "Indexing section in the same one-shot video",
-    "youtube_id": "mOj3H6gnp2w"
-  },
-  {
     "channel": "freeCodeCamp (Mike Dane)",
     "duration": "4h21m",
     "lesson": "A-07|SELECT, WHERE, ORDER BY",
@@ -1054,5 +1006,820 @@
     "title": "Singular Value Decomposition (SVD): Overview",
     "why_best": "SVD is the maths under PCA; direct PCA video not separately verified (partial)",
     "youtube_id": "gXbThCXjZFM"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "OMwgGL3lHlI",
+    "channel": "Neso Academy",
+    "title": "Introduction to Database Management Systems (DBMS)",
+    "duration": "9:38",
+    "why_best": "Neso Academy DBMS course video #1 — Introduction to Database Management Systems (DBMS)",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "eGlyfNRdjz4",
+    "channel": "Neso Academy",
+    "title": "DBMS - Definition",
+    "duration": "9:01",
+    "why_best": "Neso Academy DBMS course video #2 — DBMS - Definition"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "vqxvDtSgW2k",
+    "channel": "Neso Academy",
+    "title": "Applications of DBMS",
+    "duration": "7:18",
+    "why_best": "Neso Academy DBMS course video #3 — Applications of DBMS"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "U5Gg9R-Dc0Q",
+    "channel": "Neso Academy",
+    "title": "File System vs. Database Management System",
+    "duration": "23:13",
+    "why_best": "Neso Academy DBMS course video #4 — File System vs. Database Management System"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "9ev9V_DHUZY",
+    "channel": "Neso Academy",
+    "title": "Three Tier Architecture",
+    "duration": "11:00",
+    "why_best": "Neso Academy DBMS course video #5 — Three Tier Architecture"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "I_PrZ1NHZr8",
+    "channel": "Neso Academy",
+    "title": "View of Data",
+    "duration": "10:23",
+    "why_best": "Neso Academy DBMS course video #6 — View of Data"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "cOzq67n2yN4",
+    "channel": "Neso Academy",
+    "title": "Instances and Schemas in DBMS",
+    "duration": "9:33",
+    "why_best": "Neso Academy DBMS course video #7 — Instances and Schemas in DBMS"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "vyDWAHagufQ",
+    "channel": "Neso Academy",
+    "title": "Database Users",
+    "duration": "8:24",
+    "why_best": "Neso Academy DBMS course video #8 — Database Users"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "fO5tDyOY5Fw",
+    "channel": "Neso Academy",
+    "title": "Database Administrator (DBA)",
+    "duration": "7:29",
+    "why_best": "Neso Academy DBMS course video #9 — Database Administrator (DBA)"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "OwQoj3GJfNY",
+    "channel": "Neso Academy",
+    "title": "Introduction to Data Models",
+    "duration": "16:24",
+    "why_best": "Neso Academy DBMS course video #10 — Introduction to Data Models"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "8_W5JT7Jz2Y",
+    "channel": "Neso Academy",
+    "title": "Database System Architecture - Part 1",
+    "duration": "14:33",
+    "why_best": "Neso Academy DBMS course video #11 — Database System Architecture - Part 1"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "OVVeKjdHitU",
+    "channel": "Neso Academy",
+    "title": "Database System Architecture - Part 2",
+    "duration": "15:46",
+    "why_best": "Neso Academy DBMS course video #12 — Database System Architecture - Part 2"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "DKUJY9WgnIM",
+    "channel": "Neso Academy",
+    "title": "History of DBMS",
+    "duration": "6:52",
+    "why_best": "Neso Academy DBMS course video #13 — History of DBMS"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "IPvY9Gp83WM",
+    "channel": "Neso Academy",
+    "title": "Database Languages and Software",
+    "duration": "12:14",
+    "why_best": "Neso Academy DBMS course video #14 — Database Languages and Software"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "LHU6NRf98oI",
+    "channel": "Neso Academy",
+    "title": "Introduction to DBMS - Solved Questions",
+    "duration": "9:20",
+    "why_best": "Neso Academy DBMS course video #15 — Introduction to DBMS - Solved Questions"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "WI9dE8-TFAc",
+    "channel": "Neso Academy",
+    "title": "Introduction to Relational Databases",
+    "duration": "12:08",
+    "why_best": "Neso Academy DBMS course video #16 — Introduction to Relational Databases",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "0KndPnLwX1o",
+    "channel": "Neso Academy",
+    "title": "Codd’s 12 Rules (13 Rules)",
+    "duration": "15:51",
+    "why_best": "Neso Academy DBMS course video #17 — Codd’s 12 Rules (13 Rules)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "kKouZm86VtI",
+    "channel": "Neso Academy",
+    "title": "Database Schema",
+    "duration": "8:39",
+    "why_best": "Neso Academy DBMS course video #18 — Database Schema"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "_UZLrD_R0T4",
+    "channel": "Neso Academy",
+    "title": "Keys in RDBMS",
+    "duration": "22:49",
+    "why_best": "Neso Academy DBMS course video #19 — Keys in RDBMS"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "iQLc0Y7BuI4",
+    "channel": "Neso Academy",
+    "title": "Keys in RDBMS (Solved Questions)",
+    "duration": "10:20",
+    "why_best": "Neso Academy DBMS course video #20 — Keys in RDBMS (Solved Questions)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "TGFE055-03Y",
+    "channel": "Neso Academy",
+    "title": "Schema Diagrams",
+    "duration": "12:54",
+    "why_best": "Neso Academy DBMS course video #21 — Schema Diagrams"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "KpbyPhJqIf0",
+    "channel": "Neso Academy",
+    "title": "Relational Query Languages",
+    "duration": "7:48",
+    "why_best": "Neso Academy DBMS course video #22 — Relational Query Languages"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "76v3gRns28U",
+    "channel": "Neso Academy",
+    "title": "Basics of Relational Algebra",
+    "duration": "7:53",
+    "why_best": "Neso Academy DBMS course video #23 — Basics of Relational Algebra"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "Givp56x6vbg",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Select Operation)",
+    "duration": "16:07",
+    "why_best": "Neso Academy DBMS course video #24 — Relational Algebra (Select Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "QY2X_TlLkqo",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Project Operation)",
+    "duration": "8:32",
+    "why_best": "Neso Academy DBMS course video #25 — Relational Algebra (Project Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "bx-O6kWgIs8",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Union Operation)",
+    "duration": "20:15",
+    "why_best": "Neso Academy DBMS course video #26 — Relational Algebra (Union Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "dS214kONAZA",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Set Difference Operation)",
+    "duration": "15:24",
+    "why_best": "Neso Academy DBMS course video #27 — Relational Algebra (Set Difference Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "qvioqCvvMek",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Cartesian Product Operation)",
+    "duration": "24:41",
+    "why_best": "Neso Academy DBMS course video #28 — Relational Algebra (Cartesian Product Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "5Kf-pslu3k4",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Rename Operation)",
+    "duration": "9:37",
+    "why_best": "Neso Academy DBMS course video #29 — Relational Algebra (Rename Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "NwgNWtkqDYM",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Set Intersection Operation)",
+    "duration": "20:35",
+    "why_best": "Neso Academy DBMS course video #30 — Relational Algebra (Set Intersection Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "caJD49J6Tqo",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Assignment Operation)",
+    "duration": "8:03",
+    "why_best": "Neso Academy DBMS course video #31 — Relational Algebra (Assignment Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "xhol4V9u-ic",
+    "channel": "Neso Academy",
+    "title": "NULL Values in RDBMS",
+    "duration": "7:17",
+    "why_best": "Neso Academy DBMS course video #32 — NULL Values in RDBMS"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "8g7T7VedSe0",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Natural Join Operation)",
+    "duration": "26:11",
+    "why_best": "Neso Academy DBMS course video #33 — Relational Algebra (Natural Join Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "5qIl-TGGk0g",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Division Operation)",
+    "duration": "8:42",
+    "why_best": "Neso Academy DBMS course video #34 — Relational Algebra (Division Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "VBnVfhl9ur0",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Outer Join Operation)",
+    "duration": "10:52",
+    "why_best": "Neso Academy DBMS course video #35 — Relational Algebra (Outer Join Operation)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "ipMbQhppYhs",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Solved Problem 1)",
+    "duration": "9:04",
+    "why_best": "Neso Academy DBMS course video #36 — Relational Algebra (Solved Problem 1)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "CvjvM18LC2M",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Solved Problem 2)",
+    "duration": "6:38",
+    "why_best": "Neso Academy DBMS course video #37 — Relational Algebra (Solved Problem 2)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "_bFPict2efc",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Solved Problem 3)",
+    "duration": "5:37",
+    "why_best": "Neso Academy DBMS course video #38 — Relational Algebra (Solved Problem 3)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "2D3iqFjnnlo",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Solved Problem 4)",
+    "duration": "19:49",
+    "why_best": "Neso Academy DBMS course video #39 — Relational Algebra (Solved Problem 4)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "vGViCkK8JP4",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Solved Problem 5)",
+    "duration": "10:20",
+    "why_best": "Neso Academy DBMS course video #40 — Relational Algebra (Solved Problem 5)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "zhf3nkoz4ds",
+    "channel": "Neso Academy",
+    "title": "Tuple Relational Calculus (Formal Definition)",
+    "duration": "12:18",
+    "why_best": "Neso Academy DBMS course video #41 — Tuple Relational Calculus (Formal Definition)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "nzqmPV-XJh8",
+    "channel": "Neso Academy",
+    "title": "Tuple Relational Calculus (Example Queries)",
+    "duration": "17:24",
+    "why_best": "Neso Academy DBMS course video #42 — Tuple Relational Calculus (Example Queries)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "BmoZEHPPBoI",
+    "channel": "Neso Academy",
+    "title": "Domain Relational Calculus (Formal Definition)",
+    "duration": "10:10",
+    "why_best": "Neso Academy DBMS course video #43 — Domain Relational Calculus (Formal Definition)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "Ieu_tICWTKc",
+    "channel": "Neso Academy",
+    "title": "Domain Relational Calculus (Example Queries)",
+    "duration": "16:15",
+    "why_best": "Neso Academy DBMS course video #44 — Domain Relational Calculus (Example Queries)"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "QVX9MT7hkKc",
+    "channel": "Neso Academy",
+    "title": "Relational Algebra (Rapid Fire Quiz)",
+    "duration": "9:13",
+    "why_best": "Neso Academy DBMS course video #45 — Relational Algebra (Rapid Fire Quiz)"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "vz5az6N86DY",
+    "channel": "Neso Academy",
+    "title": "Introduction to E-R Model (Part 1)",
+    "duration": "20:12",
+    "why_best": "Neso Academy DBMS course video #47 — Introduction to E-R Model (Part 1)",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "LpqnU533v3M",
+    "channel": "Neso Academy",
+    "title": "Database Design",
+    "duration": "10:49",
+    "why_best": "Neso Academy DBMS course video #46 — Database Design"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "KIy77LD4Xa0",
+    "channel": "Neso Academy",
+    "title": "Introduction to E-R Model (Part 2)",
+    "duration": "10:27",
+    "why_best": "Neso Academy DBMS course video #48 — Introduction to E-R Model (Part 2)"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "_EbrIIAGH2Q",
+    "channel": "Neso Academy",
+    "title": "Types of Attribute in DBMS",
+    "duration": "10:32",
+    "why_best": "Neso Academy DBMS course video #49 — Types of Attribute in DBMS"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "RZ5Kps5zp_Y",
+    "channel": "Neso Academy",
+    "title": "Mapping Cardinalities",
+    "duration": "10:32",
+    "why_best": "Neso Academy DBMS course video #50 — Mapping Cardinalities"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "rorft23glC0",
+    "channel": "Neso Academy",
+    "title": "Entity-Relationship (ER) Diagram",
+    "duration": "17:17",
+    "why_best": "Neso Academy DBMS course video #51 — Entity-Relationship (ER) Diagram"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "G5uZwldBzG4",
+    "channel": "Neso Academy",
+    "title": "Mapping Cardinality in ER Diagram",
+    "duration": "7:39",
+    "why_best": "Neso Academy DBMS course video #52 — Mapping Cardinality in ER Diagram"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "nUKRBWVDNlA",
+    "channel": "Neso Academy",
+    "title": "Participation Constraints in DBMS",
+    "duration": "9:31",
+    "why_best": "Neso Academy DBMS course video #53 — Participation Constraints in DBMS"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "7V95C43ujlU",
+    "channel": "Neso Academy",
+    "title": "ER Diagram for University Database",
+    "duration": "21:30",
+    "why_best": "Neso Academy DBMS course video #54 — ER Diagram for University Database"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "EA4F7ecc6hU",
+    "channel": "Neso Academy",
+    "title": "ER Diagram for Banking Enterprise",
+    "duration": "15:08",
+    "why_best": "Neso Academy DBMS course video #55 — ER Diagram for Banking Enterprise"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "lhsT7a1akao",
+    "channel": "Neso Academy",
+    "title": "ER Diagram for Hospital Management System",
+    "duration": "16:21",
+    "why_best": "Neso Academy DBMS course video #56 — ER Diagram for Hospital Management System"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "uujDdvDQsaE",
+    "channel": "Neso Academy",
+    "title": "Extended ER Features",
+    "duration": "25:27",
+    "why_best": "Neso Academy DBMS course video #57 — Extended ER Features"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "6tmq2I3gEDU",
+    "channel": "Neso Academy",
+    "title": "ER Model (Solved Problem 1)",
+    "duration": "7:50",
+    "why_best": "Neso Academy DBMS course video #58 — ER Model (Solved Problem 1)"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "LxEQRIBR9IM",
+    "channel": "Neso Academy",
+    "title": "ER Model (Solved Problem 2)",
+    "duration": "8:13",
+    "why_best": "Neso Academy DBMS course video #59 — ER Model (Solved Problem 2)"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "UT4ML93lKIs",
+    "channel": "Neso Academy",
+    "title": "ER Model (Solved Problem 3)",
+    "duration": "7:18",
+    "why_best": "Neso Academy DBMS course video #60 — ER Model (Solved Problem 3)"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "x9o4NuBz8mM",
+    "channel": "Neso Academy",
+    "title": "ER Model (Rapid Fire Quiz)",
+    "duration": "10:00",
+    "why_best": "Neso Academy DBMS course video #61 — ER Model (Rapid Fire Quiz)"
+  },
+  {
+    "lesson": "A-06|Transactions and ACID",
+    "youtube_id": "acn8_F98ruk",
+    "channel": "Neso Academy",
+    "title": "Transaction Control Language (TCL)",
+    "duration": "8:44",
+    "why_best": "Neso Academy DBMS course video #73 — Transaction Control Language (TCL). Note: Neso's DBMS course has no dedicated ACID-theory video; this is their Transaction Control Language lesson (COMMIT/ROLLBACK/SAVEPOINT) — the closest Neso video on transactions.",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-06|DBMS lab work",
+    "youtube_id": "zedTLRkfCz0",
+    "channel": "Neso Academy",
+    "title": "MySQL Practicals | Chapter 5 | Database Management Systems (DBMS)",
+    "duration": "1:39",
+    "why_best": "Neso Academy DBMS course video #91 — MySQL Practicals | Chapter 5 | Database Management Systems (DBMS)",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "Zqo-qNNMmdA",
+    "channel": "Neso Academy",
+    "title": "Introduction to Structured Query Language (SQL)",
+    "duration": "8:41",
+    "why_best": "Neso Academy DBMS course video #62 — Introduction to Structured Query Language (SQL)",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "9lTuR0RfKz8",
+    "channel": "Neso Academy",
+    "title": "DML Commands - DELETE and SELECT",
+    "duration": "10:55",
+    "why_best": "Neso Academy DBMS course video #71 — DML Commands - DELETE and SELECT"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "wZ-L8qTTKtk",
+    "channel": "Neso Academy",
+    "title": "ORDER BY in SQL",
+    "duration": "5:37",
+    "why_best": "Neso Academy DBMS course video #76 — ORDER BY in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "1ZeiJ1D6NGU",
+    "channel": "Neso Academy",
+    "title": "LIKE in SQL",
+    "duration": "8:56",
+    "why_best": "Neso Academy DBMS course video #77 — LIKE in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "exR4hp1b30U",
+    "channel": "Neso Academy",
+    "title": "IN in SQL",
+    "duration": "6:13",
+    "why_best": "Neso Academy DBMS course video #78 — IN in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "QbsfjFfYJ8U",
+    "channel": "Neso Academy",
+    "title": "BETWEEN in SQL",
+    "duration": "6:26",
+    "why_best": "Neso Academy DBMS course video #79 — BETWEEN in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "VxTI2lbqfhU",
+    "channel": "Neso Academy",
+    "title": "Alias (AS) in SQL",
+    "duration": "10:06",
+    "why_best": "Neso Academy DBMS course video #80 — Alias (AS) in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "8v-xJuXz6Hc",
+    "channel": "Neso Academy",
+    "title": "TOP, LIMIT, FETCH FIRST, and ROWNUM in SQL",
+    "duration": "7:03",
+    "why_best": "Neso Academy DBMS course video #81 — TOP, LIMIT, FETCH FIRST, and ROWNUM in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "6Twnw3sQChk",
+    "channel": "Neso Academy",
+    "title": "NULL Functions in SQL",
+    "duration": "15:03",
+    "why_best": "Neso Academy DBMS course video #82 — NULL Functions in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "Qb_7J_svPyY",
+    "channel": "Neso Academy",
+    "title": "ANY and ALL Operators in SQL",
+    "duration": "11:07",
+    "why_best": "Neso Academy DBMS course video #83 — ANY and ALL Operators in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "ztfO3Yz7cx4",
+    "channel": "Neso Academy",
+    "title": "CASE Expression in SQL",
+    "duration": "9:42",
+    "why_best": "Neso Academy DBMS course video #84 — CASE Expression in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "N7KMNhgV89M",
+    "channel": "Neso Academy",
+    "title": "Comments in SQL",
+    "duration": "11:36",
+    "why_best": "Neso Academy DBMS course video #85 — Comments in SQL"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "j0uODdyercM",
+    "channel": "Neso Academy",
+    "title": "SQL - Solved Problem 1",
+    "duration": "8:55",
+    "why_best": "Neso Academy DBMS course video #87 — SQL - Solved Problem 1"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "wasjvtqe27w",
+    "channel": "Neso Academy",
+    "title": "SQL - Solved Problem 2",
+    "duration": "7:29",
+    "why_best": "Neso Academy DBMS course video #88 — SQL - Solved Problem 2"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "yZzA6OI9Bls",
+    "channel": "Neso Academy",
+    "title": "SQL - Solved Problem 3",
+    "duration": "6:22",
+    "why_best": "Neso Academy DBMS course video #89 — SQL - Solved Problem 3"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "zymAOPMKVH8",
+    "channel": "Neso Academy",
+    "title": "SQL (Rapid Fire Quiz)",
+    "duration": "22:26",
+    "why_best": "Neso Academy DBMS course video #90 — SQL (Rapid Fire Quiz)"
+  },
+  {
+    "lesson": "A-07|GROUP BY and HAVING",
+    "youtube_id": "RGIVS8RGBaI",
+    "channel": "Neso Academy",
+    "title": "Aggregate Functions in SQL",
+    "duration": "11:41",
+    "why_best": "Neso Academy DBMS course video #74 — Aggregate Functions in SQL",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-07|GROUP BY and HAVING",
+    "youtube_id": "VQf0V6Wwbf4",
+    "channel": "Neso Academy",
+    "title": "GROUP BY and HAVING Clause in SQL",
+    "duration": "7:57",
+    "why_best": "Neso Academy DBMS course video #75 — GROUP BY and HAVING Clause in SQL"
+  },
+  {
+    "lesson": "A-07|Joins",
+    "youtube_id": "h4EQBAzW3m4",
+    "channel": "Neso Academy",
+    "title": "Joins in SQL",
+    "duration": "24:08",
+    "why_best": "Neso Academy DBMS course video #86 — Joins in SQL",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "CSX0OlOYWps",
+    "channel": "Neso Academy",
+    "title": "Data Definition Language (DDL)",
+    "duration": "6:00",
+    "why_best": "Neso Academy DBMS course video #63 — Data Definition Language (DDL)",
+    "resources": [
+      {
+        "title": "Neso Academy — DBMS course page (slides & notes)",
+        "url": "https://www.nesoacademy.org/cs/14-database-management-systems-dbms",
+        "kind": "slides"
+      }
+    ]
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "Jtai4ogSsB4",
+    "channel": "Neso Academy",
+    "title": "DDL Commands - CREATE",
+    "duration": "13:56",
+    "why_best": "Neso Academy DBMS course video #64 — DDL Commands - CREATE"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "-8bYtApJNos",
+    "channel": "Neso Academy",
+    "title": "Constraints in SQL",
+    "duration": "7:24",
+    "why_best": "Neso Academy DBMS course video #65 — Constraints in SQL"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "KqBiGOdce74",
+    "channel": "Neso Academy",
+    "title": "Constraints in SQL (Example Queries)",
+    "duration": "9:50",
+    "why_best": "Neso Academy DBMS course video #66 — Constraints in SQL (Example Queries)"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "MR0PK0qkCD8",
+    "channel": "Neso Academy",
+    "title": "Primary Key and Foreign Key Constraints in SQL",
+    "duration": "12:41",
+    "why_best": "Neso Academy DBMS course video #67 — Primary Key and Foreign Key Constraints in SQL"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "bp8DsBI6Oik",
+    "channel": "Neso Academy",
+    "title": "DDL Commands - ALTER",
+    "duration": "11:15",
+    "why_best": "Neso Academy DBMS course video #68 — DDL Commands - ALTER"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "ZfDBINXhWXg",
+    "channel": "Neso Academy",
+    "title": "DDL Commands - TRUNCATE, DROP, and RENAME",
+    "duration": "6:05",
+    "why_best": "Neso Academy DBMS course video #69 — DDL Commands - TRUNCATE, DROP, and RENAME"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "w27gAgDQr_w",
+    "channel": "Neso Academy",
+    "title": "DML Commands - INSERT and UPDATE",
+    "duration": "11:25",
+    "why_best": "Neso Academy DBMS course video #70 — DML Commands - INSERT and UPDATE"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "QBN8H9CfYzs",
+    "channel": "Neso Academy",
+    "title": "Data Control Language (DCL)",
+    "duration": "10:31",
+    "why_best": "Neso Academy DBMS course video #72 — Data Control Language (DCL)"
+  },
+  {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "EGEwkad_llA",
+    "channel": "Gate Smashers",
+    "title": "Lec-33: All Normal Forms with Real life examples | 1NF 2NF 3NF BCNF 4NF 5NF | All in One",
+    "duration": "~30m",
+    "why_best": "Gate Smashers all-normal-forms in one video with real-life examples — 1NF, 2NF, 3NF, BCNF, 4NF, 5NF"
+  },
+  {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "cUiogb2h07Y",
+    "channel": "Nishil Ittan",
+    "title": "Functional Dependencies & Normalization | DBMS & Data Warehousing",
+    "duration": "",
+    "why_best": "Extra video: functional dependencies, Armstrong axioms, attribute closure, and step-by-step decomposition to 3NF"
+  },
+  {
+    "lesson": "A-06|Indexing",
+    "youtube_id": "K1a2Bk8NrYQ",
+    "channel": "Spanning Tree",
+    "title": "Understanding B-Trees: The Data Structure Behind Modern Databases",
+    "duration": "",
+    "why_best": "B-tree indexing explained from first principles — the structure behind database indexes"
   }
 ]

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { AlertTriangle, ArrowLeft, CheckCircle2, Clock, ExternalLink, Lock } from 'lucide-react'
 import { ALL_COURSES, TRACKS, courseById } from '../data/curriculum'
-import { videoForLesson, LESSON_VIDEOS } from '../data/lessonVideos'
+import { videoForLesson } from '../data/lessonVideos'
 import { VideoPlayer } from '../components/VideoPlayer'
 import { useStore } from '../lib/store'
 import { STATUS_LABELS, STATUS_ORDER, courseProgress, getLessonProgress, isMasteryEligible, missingPrerequisites } from '../lib/utils'
@@ -156,8 +156,29 @@ export function CourseDetailPage() {
                     </div>
                     {(() => {
                       const v = videoForLesson(course.id, lesson)
-                      const alt = v ? Object.values(LESSON_VIDEOS).find((o) => o.courseId === course.id && o.youtubeId !== v.youtubeId) : undefined
-                      return v ? <VideoPlayer video={v} alternative={alt} /> : (
+                      const alt = v?.extraVideos?.[0]
+                      return v ? (
+                        <>
+                          <VideoPlayer video={v} alternative={alt} />
+                          {v.extraVideos && v.extraVideos.length > 0 ? (
+                            <div className="mt-2">
+                              <p className="text-xs font-medium text-[var(--muted)]">
+                                More videos for this lesson ({v.extraVideos.length}) — watch in order, all play in-app:
+                              </p>
+                              {v.extraVideos.map((ev) => <VideoPlayer key={ev.youtubeId} video={ev} />)}
+                            </div>
+                          ) : null}
+                          {v.resources && v.resources.length > 0 ? (
+                            <div className="mt-2 flex flex-wrap gap-3">
+                              {v.resources.map((r) => (
+                                <a key={r.url} href={r.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs text-[var(--accent)] hover:underline">
+                                  {r.title} <ExternalLink size={12} />
+                                </a>
+                              ))}
+                            </div>
+                          ) : null}
+                        </>
+                      ) : (
                         <p className="mt-2 text-xs text-[var(--muted)]">Video pending — no verified best video found for this lesson yet. It will be added when one is verified, never faked.</p>
                       )
                     })()}

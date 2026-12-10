@@ -6,9 +6,68 @@ search result. No ID was invented.
 
 ## Totals
 
-- **Covered: 743 / 816 lessons (91%)**
-- **Pending: 73 lessons** — no verified best video found yet. The app shows
+- **Covered: 742 / 816 lessons (91%)**
+- **Pending: 74 lessons** — no verified best video found yet. The app shows
   "Video pending" for these; a video is added only when one is verified.
+
+## Neso Academy — DBMS (2026-12-10)
+
+All **91 videos** of Neso Academy's DBMS course (playlist
+`PLBlnK6fEyqRiyryTrbKHX1Sh9luYI0dhX`, from the course page the user sent:
+nesoacademy.org/cs/14-database-management-systems-dbms) are in the app —
+every ID verified via YouTube oEmbed as author "Neso Academy" (90/91 titles
+matched exactly; the one mismatch is only a curly apostrophe in "Codd's").
+Each video appears in exactly one lesson (no sharing). A lesson can have MANY
+videos: the primary plays first, the rest are listed below it as
+`extraVideos`, all playable in-app.
+
+Videos per lesson:
+- A-06 DBMS concepts — **15 videos** (primary: "Introduction to Database
+  Management Systems (DBMS)" + 14 more: Definition, Applications, File
+  System vs DBMS, Three Tier Architecture, View of Data, Instances and
+  Schemas, Database Users, DBA, Data Models, Architecture Parts 1–2,
+  History, Languages and Software, Solved Questions)
+- A-06 Relational model — **30 videos** (primary: "Introduction to
+  Relational Databases" + Codd's 12 Rules, Schema, Keys, Schema Diagrams,
+  Relational Query Languages, Relational Algebra incl. Select/Project/
+  Union/Difference/Cartesian/Rename/Intersection/Assignment/Natural Join/
+  Division/Outer Join, NULL Values, Tuple + Domain Relational Calculus,
+  solved problems, Rapid Fire Quiz)
+- A-06 ER modelling — **16 videos** (primary: "Introduction to E-R Model
+  (Part 1)" + Database Design, E-R Model Part 2, Attribute Types, Mapping
+  Cardinalities, ER Diagram, Mapping Cardinality, Participation Constraints,
+  University/Banking/Hospital ER diagrams, Extended ER, solved problems,
+  Rapid Fire Quiz)
+- A-06 Transactions and ACID — **1 video** ("Transaction Control Language
+  (TCL)"). Honest note: Neso's DBMS course has no dedicated ACID-theory
+  video; TCL (COMMIT/ROLLBACK/SAVEPOINT) is the closest Neso video on
+  transactions.
+- A-06 DBMS lab work — **1 video** ("MySQL Practicals")
+- A-07 SELECT, WHERE, ORDER BY — **16 Neso extras** on top of the existing
+  freeCodeCamp primary (SQL intro, DELETE/SELECT, ORDER BY, LIKE, IN,
+  BETWEEN, Alias, TOP/LIMIT, NULL Functions, ANY/ALL, CASE, Comments, SQL
+  Solved Problems 1–3, SQL Rapid Fire Quiz)
+- A-07 GROUP BY and HAVING — **2 Neso extras** (Aggregate Functions,
+  GROUP BY and HAVING Clause)
+- A-07 Joins — **1 Neso extra** (Joins in SQL)
+- A-07 Schema design practice — **9 Neso extras** (DDL, CREATE, Constraints,
+  Constraint examples, PK/FK, ALTER, TRUNCATE/DROP/RENAME, INSERT/UPDATE, DCL)
+
+Total Neso DBMS videos in the app: **91** (63 in A-06 + 28 extras in A-07).
+
+Honest gaps (no Neso video exists for these in this course — checked by
+YouTube search; the closest videos found are by Gate Smashers /
+Decomplexify / Studytonight, not Neso, so they were NOT used):
+- A-06 Normalization (1NF–3NF) — pending
+- A-06 Indexing — pending
+- A-07 Query optimization — pending
+
+Slides/PPT: no direct per-lesson PPT/PDF link could be verified on the Neso
+Academy site (the course page HTML contains no .ppt/.pdf links — the
+chapters are locked behind Neso Fuel). Every Neso lesson therefore links the
+Neso DBMS course page itself as its slides/notes resource
+(`nesoacademy.org/cs/14-database-management-systems-dbms`); if Neso
+publishes direct PPT links later, they can replace it per lesson.
 
 ## Embed fix (2026-12-10)
 
@@ -24,11 +83,12 @@ in `VIDEO_FIX_REPORT.md`:
 The player now also falls back automatically (nocookie → youtube.com →
 clear message + same-course alternative → YouTube link as last resort).
 
-## Pending lessons (73)
+## Pending lessons (74)
 
-- Track A (8): Debugging basics; Design patterns intro; DBMS lab work; Query
-  optimization; Sockets programming; Wireshark basics; Bash scripting; Timed
-  problem practice.
+- Track A (9): Debugging basics; Design patterns intro; Normalization
+  (1NF–3NF); Indexing; Query optimization; Sockets programming; Wireshark
+  basics; Bash scripting; Timed problem practice. (DBMS lab work is now
+  covered — Neso MySQL Practicals.)
 - Track B (20): Exponents and logarithms; Sequences and series; Sample spaces
   and events; Measures of centre/spread; Skewness and kurtosis; Outliers;
   Summary statistics in Python; Confidence intervals; t-tests, chi-square,
