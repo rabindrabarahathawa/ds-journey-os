@@ -10,6 +10,20 @@ search result. No ID was invented.
 - **Pending: 73 lessons** — no verified best video found yet. The app shows
   "Video pending" for these; a video is added only when one is verified.
 
+## Embed fix (2026-12-10)
+
+4 video IDs were found blocked/unavailable and replaced 1:1 (coverage
+unchanged at 743/816) — full audit in `research/embed-audit.md`, fix report
+in `VIDEO_FIX_REPORT.md`:
+- `3LPJfIKxwWc` (CS50 Lecture 0, embedding disabled) → `LfaMVlDaQ24`
+  (freeCodeCamp CS50 2023) — 12 lessons
+- `BbJhf-kQFpE` (oEmbed 404) → `mXW7JHJM34k` (freeCodeCamp SQL Analytics) — 6 lessons
+- `z_Q0le0lIKQ` (oEmbed 401) → `eMlx5fFNoYc` (3Blue1Brown attention) — 4 lessons
+- `E8P-wrvkIws` (oEmbed 403) → `LPZh9BOjkQs` (3Blue1Brown LLMs) — 3 lessons
+
+The player now also falls back automatically (nocookie → youtube.com →
+clear message + same-course alternative → YouTube link as last resort).
+
 ## Pending lessons (73)
 
 - Track A (8): Debugging basics; Design patterns intro; DBMS lab work; Query

@@ -1,1 +1,1440 @@
-[{"channel":"freeCodeCamp","course":"F-01","duration":"~24h","lessons":["What AI engineering is","AI engineer vs ML engineer vs data scientist","The AI application stack","APIs, models and infra","Shipping your first AI feature"],"title":"Agentic AI using LangGraph – Build AI Agents & Automate Workflows","why_best":"The most complete free AI-engineering course found: 7 phases from async Python/Pydantic through LangChain/LangGraph/memory/RAG to Docker, FastAPI, CI/CD, AWS/Render deploy + 3 capstone projects.","youtube_id":"Zy7EXDONlTY"},{"channel":"","course":"F-02","duration":"~6h+","lessons":["Async Python","Type hints and Pydantic","HTTP clients","Working with JSON"],"title":"Python Tutorial For Data Domain [Advanced Guide - Beyond Basics]","why_best":"Single advanced-Python course covering exactly this course's stack: OOP/decorators, threading, Pydantic schema validation (3:28), async Python + gather, and fetching data from APIs.","youtube_id":"M-UtKxgtKag"},{"channel":"freeCodeCamp","course":"F-03","duration":"~24h","lessons":["Request/response flow","Model as a service","Designing an AI system"],"title":"Agentic AI using LangGraph – Build AI Agents & Automate Workflows","why_best":"Same flagship course; its production phase covers FastAPI backend, database, deployment architecture and folder structure for a real AI system.","youtube_id":"Zy7EXDONlTY"},{"channel":"","course":"F-04","duration":"~3h","lessons":["OpenAI-compatible APIs","Anthropic, Gemini, Groq SDKs","Streaming responses","Rate limits and retries","API key safety"],"title":"OpenAI Developer Full Course | Master API & Function Calling, Prompt Engineering, Embeddings","why_best":"Full OpenAI-developer course: API auth/endpoints, streaming, function calling, structured outputs, error handling and rate-limit management with production patterns.","youtube_id":"mnJJPltybBM"},{"channel":"","course":"F-05","duration":"~3h","lessons":["Choosing a model","Structured outputs","Cost and latency tradeoffs","Integration patterns"],"title":"OpenAI Developer Full Course | Master API & Function Calling, Prompt Engineering, Embeddings","why_best":"Model-choice, structured-output and function-chaining chapters plus the fine-tuning-vs-prompt-vs-RAG decision ladder from the same series.","youtube_id":"mnJJPltybBM"},{"channel":"","course":"F-05-fallback","duration":"~2h","lessons":["Fallback models"],"title":"MLflow Crash Course: Master MLOps for GenAI & Classic ML","why_best":"Dedicated chapter 'AI Gateways & Fallback Models' (59:24) — the only verified video found covering model fallback explicitly.","youtube_id":"8Yru0dfFyOQ"},{"channel":"freeCodeCamp","course":"F-06","duration":"~1h","lessons":["Prompt structure","Few-shot prompting","Chain-of-thought","System prompts"],"title":"Learn Prompt Engineering – Full Course","why_best":"Ania Kubów's freeCodeCamp course, 2.7M views; covers zero/few-shot, CoT, best practices, hallucinations and embeddings — the canonical free prompt-engineering video.","youtube_id":"_ZvnD73m40o"},{"channel":"","course":"F-07","duration":"~18 min","lessons":["JSON schemas","Function calling","Tool definitions","Parsing and validation","Error handling"],"title":"Prompt Engineering | Hands-On Structured Outputs in LLMs (JSON Mode, Pydantic, Tool Calling)","why_best":"Builds all 4 methods hands-on with runnable code — prompt-only, JSON mode, Pydantic structured outputs, and function/tool calling — with a compare-and-decide section.","youtube_id":"gsJxuvdSa68"},{"channel":"freeCodeCamp","course":"F-08","duration":"~2h","lessons":["Building a chatbot","File upload + QA","Sessions and memory","UI for AI apps","End-to-end AI app"],"title":"Development with Large Language Models","why_best":"Project-based freeCodeCamp course: ChatGPT clone UI, streaming, vector DBs, Q&A over .txt/.pdf, web-browsing and agents — exactly this course's build list.","youtube_id":"xZDB1naRUlk"},{"channel":"3Blue1Brown","course":"F-09","duration":"~8 min","lessons":["Generative vs discriminative","Text, image and multimodal generation","Hallucination basics"],"title":"Large Language Models Explained Briefly | Neural Networks Part 5","why_best":"Best visual explainer of what LLMs are (next-word prediction, sampling/temperature, tokens, training, human feedback, attention) from the most trusted maths-visualisation channel.","youtube_id":"E8P-wrvkIws"},{"channel":"","course":"F-09-sampling","duration":"~3h","lessons":["Sampling: temperature, top-p"],"title":"Understand Any LLM From Scratch: Transformers, Attention & Decoding (+ Interview Q&A)","why_best":"Full decoding chapter (1:32:37): greedy, temperature, top-k and top-p sampling, plus an interview Q&A on decoding and hallucinations.","youtube_id":"dX6zEx52Wvw"},{"channel":"","course":"F-10","duration":"~3h","lessons":["How LLMs work","Pretraining and alignment","Context windows","Choosing an LLM","LLM capabilities and limits"],"title":"Understand Any LLM From Scratch: Transformers, Attention & Decoding (+ Interview Q&A)","why_best":"11-lecture first-principles LLM series; lecture 1 alone covers tokens→probabilities, attention, decoding, and a full interview Q&A on capabilities and limits.","youtube_id":"dX6zEx52Wvw"},{"channel":"3Blue1Brown","course":"F-11","duration":"~25 min","lessons":["Attention deep dive","Encoder/decoder stacks","Positional encodings"],"title":"Attention in transformers, step-by-step | Deep Learning Chapter 6","why_best":"The definitive attention explainer: self/cross/multi-head attention, masking, values and the output matrix, animated step by step.","youtube_id":"eMlx5fFNoYc"},{"channel":"","course":"F-11-paper","duration":"~6 min","lessons":["Reading the Attention paper"],"title":"How Transformers Actually Work: A Deep Dive","why_best":"Traces one sentence through every box of the real 'Attention Is All You Need' Figure 1 — encoder, decoder, masked/cross-attention, softmax.","youtube_id":"onXTssty5vk"},{"channel":"","course":"F-11-scaling","duration":"~4h","lessons":["Scaling laws"],"title":"How LLMs Actually Work | Everything You Need To Know Before You Build an LLM From Scratch","why_best":"16-module engineering masterclass covering Chinchilla scaling laws, pretraining loss and perplexity alongside hardware, attention and MoE.","youtube_id":"bk0DdUm5no8"},{"channel":"","course":"F-12","duration":"~6 min","lessons":["BPE tokenization","Token counting and costs","Embedding models","Similarity and search"],"title":"How AI Turns Words Into Numbers: Tokens and Embeddings","why_best":"Walks the 'strawberry' example through BPE merges, token IDs, embedding-table lookup and dot-product/cosine similarity — exactly this course's four topics.","youtube_id":"sA330zvuFl0"},{"channel":"","course":"F-13","duration":"~19 min","lessons":["Decoding strategies","Streaming","Batching","Inference servers","Latency optimisation"],"title":"Why ChatGPT pauses before the first word (LLM inference explained)","why_best":"Follows one prompt phone→GPU→back: API layer, inference engines (vLLM/SGLang/TensorRT-LLM), prefill/decode, KV cache, continuous batching, TTFT and streaming via SSE.","youtube_id":"Qebg0CQRHRs"},{"channel":"","course":"F-14","duration":"~1h","lessons":["When to fine-tune vs prompt","Dataset preparation","Training a fine-tune","Evaluating fine-tunes"],"title":"How LLM Fine-Tuning Really Works: Data, SFT, LoRA & QLoRA (1 Hour)","why_best":"Diagnose-first framework: prompt vs retrieval vs tools vs fine-tune ladder, SFT data design, loss masks, overfitting/catastrophic forgetting, and training-memory math.","youtube_id":"WJMCPO2pFxw"},{"channel":"","course":"F-15","duration":"~1h","lessons":["LoRA","QLoRA","Adapters"],"title":"How LLM Fine-Tuning Really Works: Data, SFT, LoRA & QLoRA (1 Hour)","why_best":"LoRA as 'a small low-rank change to a frozen wall' with QLoRA/NF4 memory analysis, plus the LoRA/QLoRA paper references.","youtube_id":"WJMCPO2pFxw"},{"channel":"","course":"F-15-peft","duration":"~30 min","lessons":["PEFT libraries","PEFT practice"],"title":"Master LLM Fine-Tuning with Hugging Face & Google Colab | Hands-on Guide + Setup | Part 3","why_best":"Hands-on setup of peft, trl, accelerate, bitsandbytes and datasets on Colab with model/dataset selection from the HF Hub.","youtube_id":"6DXKKk4Ohq8"},{"channel":"","course":"F-16","duration":"~18 min","lessons":["INT8/INT4 quantization","GGUF formats","Quality vs size tradeoffs","Running models locally"],"title":"LLM Quantization Explained! Which AI Model Should You Download?","why_best":"Current (2026) guide: GGUF vs MLX vs NVFP4, real bit-per-weight math, prefill-vs-decode speed, and per-GPU model-file picks for local running.","youtube_id":"NqNGIuhxOQg"},{"channel":"Cloud Codes","course":"F-17","duration":"~8 min","lessons":["vLLM and Ollama","API servers for models","GPU sizing","Serving practice"],"title":"Ollama vs vLLM vs llama.cpp: Which Inference Engine to Use?","why_best":"Directly compares the three serving engines: PagedAttention/continuous batching in vLLM, GGUF in llama.cpp, Ollama as the easy abstraction — with hardware guidance and a decision framework.","youtube_id":"7lPOON0CDp4"},{"channel":"Cloud Codes","course":"F-18","duration":"~8 min","lessons":["Llama, Qwen, Mistral","Hugging Face hub","Running open models locally"],"title":"Ollama vs vLLM vs llama.cpp: Which Inference Engine to Use?","why_best":"Same engine-comparison video; frames the choice around open-weight models and local serving stacks (Ollama/llama.cpp/vLLM) with HF model-picking guidance.","youtube_id":"7lPOON0CDp4"},{"channel":"Yash Jain (CodeBeforeYouSleep)","course":"F-19","duration":"~5.5h","lessons":["Why RAG","RAG pipeline overview","Indexing and retrieval","Generation with context","RAG failure modes"],"title":"Complete RAG Course for Beginners","why_best":"The most complete free RAG course found: basic→agentic RAG with LangChain/LangGraph, timestamps for every stage, GitHub code, and explicit failure-mode coverage.","youtube_id":"drtfB8Gxu3o"},{"channel":"","course":"F-20","duration":"~25 min","lessons":["Embeddings storage","Pinecone, Qdrant, pgvector","Index types","Choosing a vector DB"],"title":"Vector Database Explained: Why Your RAG App Gets the Wrong Answer","why_best":"Explains embeddings→vector space→HNSW/ANN indexing, then a decision framework across Chroma, Qdrant, Pinecone, Weaviate, Milvus, pgvector and LanceDB.","youtube_id":"XAqsfyrjmYE"},{"channel":"","course":"F-21","duration":"~25 min","lessons":["Embedding search","Similarity metrics","Hybrid retrieval intro","Search evaluation"],"title":"Vector Database Explained: Why Your RAG App Gets the Wrong Answer","why_best":"Cosine/Euclidean similarity and semantic search explained from zero, with hybrid search (BM25 + RRF) and a retrieval-quality framing.","youtube_id":"XAqsfyrjmYE"},{"channel":"Cloudsoft Solutions","course":"F-22","duration":"~1h","lessons":["Keyword + vector","BM25","Fusion methods","Hybrid search practice"],"title":"RAG Retrieval & Reranking Explained | From Basics to Advanced | Complete GenAI Tutorial with Python","why_best":"Full hands-on session: BM25, dense retrieval, ANN/FAISS, hybrid search with RRF, query rewriting, HyDE and multi-query retrieval, with Python implementation.","youtube_id":"2du4nyo34zw"},{"channel":"Cloudsoft Solutions","course":"F-23","duration":"~1h","lessons":["Cross-encoders","Reranking pipelines","Reranking evaluation","Cost tradeoffs"],"title":"RAG Retrieval & Reranking Explained | From Basics to Advanced | Complete GenAI Tutorial with Python","why_best":"Dedicated reranking deep dive: bi- vs cross-encoders, Sentence Transformers scoring, precision gains and the evaluation/production section.","youtube_id":"2du4nyo34zw"},{"channel":"Yash Jain (CodeBeforeYouSleep)","course":"F-24","duration":"~5.5h","lessons":["PDF parsing","Tables and images","Metadata extraction","Document pipelines"],"title":"Complete RAG Course for Beginners","why_best":"Chapters at 57:14 (text/table extraction with Docling, PyMuPDF, Unstructured), 1:10:20 (OCR & vision LLMs) and 1:23:23 (handling tables) cover the whole document pipeline.","youtube_id":"drtfB8Gxu3o"},{"channel":"Yash Jain (CodeBeforeYouSleep)","course":"F-25","duration":"~5.5h","lessons":["Fixed vs semantic chunking","Overlap","Chunk size experiments","Chunking evaluation"],"title":"Complete RAG Course for Beginners","why_best":"Dedicated chunking chapter (37:40): fixed, recursive, semantic and parent-document chunking with experiments.","youtube_id":"drtfB8Gxu3o"},{"channel":"Yash Jain (CodeBeforeYouSleep)","course":"F-26","duration":"~5.5h","lessons":["Building a knowledge base","KB maintenance"],"title":"Complete RAG Course for Beginners","why_best":"End-to-end RAG pipeline chapters plus the production-monitoring (TruLens) and guardrails sections cover building and maintaining a KB over real documents.","youtube_id":"drtfB8Gxu3o"},{"channel":"","course":"F-27","duration":"~25 min","lessons":["Faithfulness","Context precision/recall","RAGAS","Building a RAG eval set"],"title":"How to Know If Your #RAG Pipeline Is Actually Working - The Metrics That Actually Matter","why_best":"Builds a complete RAG eval framework: the 4 core RAGAS metrics, RAGAS vs DeepEval vs TruLens vs LangSmith comparison, LLM-as-judge biases, and CI thresholds.","youtube_id":"dtZOFYalh4E"},{"channel":"freeCodeCamp","course":"F-28","duration":"~24h","lessons":["What an agent is","Perceive–reason–act loop","Agent components","Agent frameworks overview"],"title":"Agentic AI using LangGraph – Build AI Agents & Automate Workflows","why_best":"Opens with what separates an agent from a plain LLM app, then teaches LangChain/LangGraph agent architecture across 7 phases.","youtube_id":"Zy7EXDONlTY"},{"channel":"freeCodeCamp (Scrimba)","course":"F-29","duration":"~3h","lessons":["Defining tools","Tool selection","Tool errors","Tool-use evaluation"],"title":"Build AI Agents from Scratch with JavaScript","why_best":"Hand-writes the agent loop with the OpenAI API and no framework: tool definitions/schemas, the tool-call loop, handling tool failures, and wiring the agent into a product.","youtube_id":"mIIqpQvEkH8"},{"channel":"Maryam Miradi, PhD","course":"F-30","duration":"~20 min","lessons":["Short-term memory","Long-term memory","Summarisation","Memory stores"],"title":"How to Build Production AI Agents from Scratch in 2026 (LangGraph + NotebookLM + CrewAI)","why_best":"Explicit 9-type memory taxonomy (short/long-term, sensory, working, episodic, semantic, procedural, strategic, cache) — the only video found covering agent memory this thoroughly.","youtube_id":"cS-CXkA8XYw"},{"channel":"freeCodeCamp","course":"F-31","duration":"~1h","lessons":["Agent roles","Orchestration patterns","Communication","Multi-agent practice"],"title":"How to Build Advanced AI Agents","why_best":"3-part workshop series with LangChain/LangGraph multi-agent workflows (user-research system with personas, interviews, synthesis) led with industry experts.","youtube_id":"B0TJC4lmzEM"},{"channel":"Maryam Miradi, PhD","course":"F-32","duration":"~25 min","lessons":["Sequential workflows","Parallel workflows","Human-in-the-loop","Workflow frameworks"],"title":"15 Agentic AI Design Patterns Every Engineer Must Know (AI Agent Architecture Guide)","why_best":"15 production patterns with LangGraph + Google ADK code each: sequential/parallel pipelines, orchestrator/supervisor, fan-out/fan-in, MapReduce, debate, and human-in-the-loop.","youtube_id":"Tujwm2CRCd0"},{"channel":"","course":"F-33","duration":"~40 min","lessons":["Function schemas","Parallel calls","Validation","Function-calling practice"],"title":"OpenAI Function Calling Tutorial: Build a LIVE Weather App with GPT-4 (Step-by-Step Guide)","why_best":"Builds the canonical 3-step function-calling chain end to end (define function → model extracts args → call API → natural-language answer) with a live weather app.","youtube_id":"tTKbt0j5kkk"},{"channel":"Maryam Miradi, PhD","course":"F-34","duration":"~25 min","lessons":["ReAct","Plan-and-execute","Self-reflection","Reasoning evaluation"],"title":"15 Agentic AI Design Patterns Every Engineer Must Know (AI Agent Architecture Guide)","why_best":"Tier-1 patterns are exactly ReAct, Plan-and-Execute and Reflection, each with a worked example, reusable structure and the arXiv paper to go deeper.","youtube_id":"Tujwm2CRCd0"},{"channel":"","course":"F-35","duration":"~25 min","lessons":["Task success rates","Trajectory evaluation","Cost per task","Agent eval harness"],"title":"How to Know If Your #RAG Pipeline Is Actually Working - The Metrics That Actually Matter","why_best":"Covers extended/agent eval metrics, LLM-as-judge, and building a production evaluation pipeline with CI/CD gates; paired with the MLflow LLM-monitoring video for trajectory tracing.","youtube_id":"dtZOFYalh4E"},{"channel":"RiskLumenAI","course":"F-36","duration":"~22 min","lessons":["Prompt injection","Tool abuse","Data exfiltration","Guardrails for agents"],"title":"How Hackers Attack AI Models: Prompt Injection Explained (And How to Defend Them)","why_best":"OWASP LLM01 deep dive: breaks a regex denylist and a canonicalisation engine, then gives a 4-layer defence-in-depth blueprint with least-privilege tool containment.","youtube_id":"lpFRloup9R4"},{"channel":"Corey Schafer (freeCodeCamp)","course":"F-37","duration":"~5h","lessons":["FastAPI basics","Pydantic models","Async endpoints","Auth with FastAPI","Testing APIs"],"title":"Python FastAPI Tutorial: Full Course for Beginners - Build a Full-Stack Web App","why_best":"The standard free FastAPI course: routes, Pydantic schemas, SQLAlchemy, CRUD, JWT auth, async conversion, routers, pagination, password-reset background tasks, Alembic, deployment.","youtube_id":"iukOehU5aF4"},{"channel":"freeCodeCamp (DolfinEd/Eissa)","course":"F-38","duration":"~7h","lessons":["Images and containers","Dockerfiles","Docker Compose","Shipping an AI app in Docker"],"title":"Docker Full Course","why_best":"June 2026 freeCodeCamp Docker course from scratch to job-ready: Dockerfiles, images, Docker Hub, networking, storage/volumes, Compose and Swarm, with quizzes and projects.","youtube_id":"rjjES5IsPdg"},{"channel":"The Architecture Layer","course":"F-39","duration":"~13 min","lessons":["REST design","Status codes and errors","Pagination","API versioning","API docs"],"title":"REST API Design Fundamentals in Single Video EP 20","why_best":"Single-video REST design masterclass: resource/URL naming, HTTP methods, idempotency, status codes, request/response contracts, pagination, filtering, versioning, OpenAPI.","youtube_id":"gZd7oRoZkn8"},{"channel":"","course":"F-40","duration":"~5h","lessons":["Cloud deployment options","Render, Fly.io, AWS","Environment variables","Deploying an AI app"],"title":"AWS Full Course in 5 Hours: Every Service, One Level Below the Console [Free]","why_best":"30 chapters under the console: IAM, VPC, EC2, ECS/Fargate, EKS, Lambda, S3, RDS, CI shipping with OIDC, the bill, failure/blast radius, and an end-to-end capstone.","youtube_id":"adZ5wd6qKg0"},{"channel":"Cloud Codes","course":"F-41","duration":"~8 min","lessons":["Serving patterns","Batch vs online","Model endpoints","Scaling serving"],"title":"Ollama vs vLLM vs llama.cpp: Which Inference Engine to Use?","why_best":"Covers the serving-pattern decision (local Ollama → vLLM server stacks), PagedAttention/continuous batching for throughput, and when to graduate to dedicated serving.","youtube_id":"7lPOON0CDp4"},{"channel":"Yash Jain (CodeBeforeYouSleep)","course":"F-42","duration":"~5.5h","lessons":["Response caching","Embedding caching","Semantic caching"],"title":"Complete RAG Course for Beginners","why_best":"Latency-optimisation chapter (4:37:28) explicitly covers streaming, async/parallel search and semantic caching in a production RAG context.","youtube_id":"drtfB8Gxu3o"},{"channel":"TechWorld with Nana","course":"F-44","duration":"~30 min","lessons":["GitHub Actions","Testing in CI","Automated deploys","Preview environments"],"title":"GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker","why_best":"Nana's canonical GitHub Actions tutorial: events/actions/workflows, CI/CD pipeline concepts, workflow syntax, and a full demo building a Docker image and pushing to Docker Hub.","youtube_id":"R8_veQiYBjI"},{"channel":"Mayurji (MLOps series)","course":"F-45","duration":"~18 min","lessons":["Metrics that matter","Latency and cost dashboards","Error tracking","User feedback loops"],"title":"Monitoring LLM with MLflow | AI Agent Monitoring and Evaluation Series | LLMOps Tutorial","why_best":"MLflow LLM-monitoring deep dive: why classic ML metrics fail for LLMs, tracing prompts/params/predictions, agent trajectories in the MLflow UI, and time-series charts.","youtube_id":"A7lrCH7k10U"},{"channel":"freeCodeCamp (DataGeekRJ)","course":"F-46","duration":"~5h","lessons":["Structured logging","Tracing LLM calls","Token usage tracking","Observability tools"],"title":"MLflow Course (freeCodeCamp)","why_best":"End-to-end MLflow course with a full LLMOps part: experiment tracking, model registry, LLM tracing, prompt management and LLM-as-judge evaluation with custom scorers.","youtube_id":"tVskbekONlw"},{"channel":"Yash Jain (CodeBeforeYouSleep)","course":"F-47","duration":"~5.5h","lessons":["Model selection","Caching strategies"],"title":"Complete RAG Course for Beginners","why_best":"Latency-optimisation and monitoring chapters cover model choice, async/parallel search and semantic caching as the practical cost/latency levers.","youtube_id":"drtfB8Gxu3o"},{"channel":"","course":"F-48","duration":"~5h","lessons":["Horizontal scaling","Load balancing"],"title":"AWS Full Course in 5 Hours: Every Service, One Level Below the Console [Free]","why_best":"Auto Scaling, load balancers/Route 53, ECS/Fargate and EKS chapters plus a failure-and-blast-radius chapter cover scaling and load balancing concretely.","youtube_id":"adZ5wd6qKg0"},{"channel":"","course":"F-49","duration":"~25 min","lessons":["Eval datasets","Human vs automated eval","LLM-as-judge","Eval harnesses"],"title":"How to Know If Your #RAG Pipeline Is Actually Working - The Metrics That Actually Matter","why_best":"Compares RAGAS vs DeepEval vs TruLens vs LangSmith vs MLflow, explains LLM-as-judge biases, and shows building a production eval pipeline with CI gates.","youtube_id":"dtZOFYalh4E"},{"channel":"LLM Chronicles","course":"F-50","duration":"~12 min","lessons":["Why models hallucinate","Grounding checks","Citation verification","Detection techniques"],"title":"LLM Chronicles #6.6: Hallucination Detection and Evaluation for RAG systems (RAGAS, Lynx)","why_best":"Hallucination root causes, faithfulness/groundedness, RAGAS metrics, LLM-as-judge and the Lynx hallucination-detection model — exactly this course's four topics.","youtube_id":"xsDNArrmyuo"},{"channel":"","course":"F-51-benchmarks","duration":"~26 min","lessons":["Common benchmarks"],"title":"Large Language Models (LLMs) Explained for Beginners | AI Engineering 01","why_best":"Has an explicit benchmarks-and-leaderboards chapter (23:26) covering model selection and evaluation resources; the only verified video found with a benchmarks section.","youtube_id":"Zf6Qj0dZiRg"},{"channel":"Yash Jain (CodeBeforeYouSleep)","course":"F-52","duration":"~5.5h","lessons":["Input/output guardrails","Content filtering"],"title":"Complete RAG Course for Beginners","why_best":"RAG Guardrails chapter (4:20:11) covers hallucination, prompt injection and groundedness guardrails in a production RAG pipeline.","youtube_id":"drtfB8Gxu3o"},{"channel":"","course":"F-52-libs","duration":"~15 min","lessons":["Guardrail libraries"],"title":"NeMo Guardrails Execution: Halting Asynchronous Jailbreak Re Entrancy Loops","why_best":"Deep NeMo Guardrails execution-rail case study: indirect injection via tool results, execution-rail microsegmentation and deterministic short-circuiting.","youtube_id":"0UfrC3jSaI8"},{"channel":"RiskLumenAI","course":"F-53","duration":"~22 min","lessons":["Injection attacks","Indirect injection","Defence patterns","Testing defences"],"title":"How Hackers Attack AI Models: Prompt Injection Explained (And How to Defend Them)","why_best":"Two full attack/defence rounds (denylist bypass, Unicode/Base64/homoglyph bypass) plus a 4-layer defence-in-depth blueprint and runnable test suites.","youtube_id":"lpFRloup9R4"},{"channel":"PyInns","course":"G-01","duration":"4h35m","lessons":["What data engineering is","Batch vs streaming","Data lifecycle","DE vs DS vs ML roles"],"title":"Data Engineering Full Course for Beginners (4.5 Hours) - SQL, Python, PostgreSQL, dbt, Airflow, etc.","why_best":"2026 full DE course building real pipelines (6M NYC taxi trips): Python, SQL, Postgres, modelling, ETL, quality tests, Airflow, dbt, PySpark, Kafka, warehouses.","youtube_id":"pcaAEba61sU"},{"channel":"","course":"G-02","duration":"~40 min","lessons":["Extract, transform, load","ELT patterns","Staging layers","Idempotent loads"],"title":"ETL vs ELT in Data Engineering | Complete Beginner to Advanced Guide | Python & MySQL","why_best":"Builds a complete ETL pipeline in Python/MySQL covering ETL vs ELT architecture, cleaning, loading, and best practices with a hands-on project.","youtube_id":"ZY6a4HyqtcM"},{"channel":"PyInns","course":"G-03","duration":"4h35m","lessons":["Pipeline design","Scheduling","Pipeline testing"],"title":"Data Engineering Full Course for Beginners (4.5 Hours)","why_best":"Chapters 16–18 and the final project cover ETL design, data-quality tests with pytest, incremental/idempotent loads, and Airflow scheduling end to end.","youtube_id":"pcaAEba61sU"},{"channel":"Pipeline Whiteboard","course":"G-03-backfills","duration":"~7 min","lessons":["Backfills"],"title":"Apache Airflow 3 for Beginners: Build Your First DAG","why_best":"Airflow 3.3.2 walkthrough explicitly covering catchup, backfills, retries and the Airflow 3 scheduling defaults that change daily-run labelling.","youtube_id":"tMOG5EgPbZY"},{"channel":"coder2j","course":"G-04","duration":"~2h","lessons":["DAGs","Operators and tasks","Scheduling and retries","Airflow practice"],"title":"Airflow Tutorial for Beginners - Full Course in 2 Hours 2022","why_best":"Complete Airflow course: architecture, task lifecycle, Bash/Python operators, XComs, TaskFlow API, catch-up/backfill, cron scheduling, Postgres/S3 operators and hooks.","youtube_id":"K9AnJ9_ZAXE"},{"channel":"Subham Kharwal","course":"G-05","duration":"6h45m","lessons":["RDDs and DataFrames","Spark SQL","Spark jobs","Spark optimisation"],"title":"PySpark Full Course | Basic to Advanced Optimization with Spark UI PySpark Training | Spark Tutorial","why_best":"Basic-to-advanced PySpark with Spark UI: driver/executors, transformations/actions, DataFrames, joins, shuffle optimisation, caching, skew/salting, AQE, Delta Lake.","youtube_id":"5RosqOeJrrs"},{"channel":"Jayachandra Kadive","course":"G-06","duration":"~9h","lessons":["Topics and partitions","Producers and consumers","Stream processing intro","Kafka practice"],"title":"Apache Kafka for Data Engineers Masterclass (2026)","why_best":"Full 2026 Kafka masterclass: brokers/partitions/offsets/consumer groups, CLI, serialization, retention, Kafka Streams, Kafka Connect, scaling and monitoring, all with labs.","youtube_id":"wanQj6_-8qQ"},{"channel":"","course":"G-07","duration":"~7.5h","lessons":["Star and snowflake schemas","Facts and dimensions","Slowly changing dimensions","Warehouse design"],"title":"Best Data Analyst Portfolio Project in 2026 | Job Ready | Data Engineer + Data Analysis + Power BI","why_best":"End-to-end healthcare warehouse build: staging→ODS→DW, normalisation, star schema design, fact/dimension loading, SCD Type 1/2, surrogate keys and role-playing dimensions.","youtube_id":"W5K293TE7ig"},{"channel":"","course":"G-08","duration":"~2.5h","lessons":["Lake concepts","File formats (Parquet)","Partitioning","Lake organisation"],"title":"Data Lake vs Data Warehouse vs Data Lakehouse: which one should you choose?","why_best":"Follows one music app's data through lake/warehouse/lakehouse: raw zones, row vs columnar storage, Parquet, partitioning, small-files problem, catalog and schema-on-read.","youtube_id":"dRDaQ7wZHTg"},{"channel":"PyInns","course":"G-09","duration":"2h11m","lessons":["Lakehouse concepts","Delta Lake","Lakehouse vs warehouse","Lakehouse practice"],"title":"Lakehouse with PySpark + Delta Lake for Data Engineering - Full Course 2026","why_best":"Builds a bronze/silver/gold medallion lakehouse hands-on: Delta transaction log, ACID, time travel, SCD2, CDC, OPTIMIZE/Z-ORDER/VACUUM, scheduling and recovery.","youtube_id":"BKEdgnxnqEg"},{"channel":"Luke Barousse","course":"G-10","duration":"~8.5h","lessons":["dbt models","Tests in dbt","Documentation","dbt project practice"],"title":"dbt for Data Analytics & Engineering - Full Course with 2 Projects","why_best":"Two full dbt projects (DuckDB + Databricks): models, Jinja/macros, materializations, tests, snapshots, incremental models, star schema, docs/DAG and production orchestration.","youtube_id":"1Bf049kXV2g"},{"channel":"","course":"G-11","duration":"~10 min","lessons":["Quality dimensions","Validation checks","Great Expectations","Quality monitoring"],"title":"Data Quality and Data Contracts Explained: Tests, Gates and Shift Left","why_best":"Completeness/uniqueness/validity/freshness/consistency, blocking vs warning gates, worked DuckDB SQL, and where dbt tests, Great Expectations, Soda and observability fit.","youtube_id":"FQeGqgfY5ZY"},{"channel":"Mayurji (MLOps series)","course":"G-12","duration":"~15 min","lessons":["Pipeline metrics","Alerting","Lineage"],"title":"Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series","why_best":"Automated drift-monitoring pipeline: Evidently reports, Airflow DAG scheduling, HTML/JSON reports over time, and conditional alerting/retraining triggers (lineage via the dbt course above).","youtube_id":"ZwECy7SyJu0"},{"channel":"Subham Kharwal","course":"G-13","duration":"6h45m","lessons":["Distributed concepts","Partitioning strategies","Fault tolerance","Scaling pipelines"],"title":"PySpark Full Course | Basic to Advanced Optimization with Spark UI","why_best":"Spark execution on clusters, DAG/shuffle, repartitioning/coalesce, broadcast variables, skew/salting, dynamic allocation and AQE cover distributed processing end to end.","youtube_id":"5RosqOeJrrs"},{"channel":"freeCodeCamp (Andrew Brown / ExamPro)","course":"H-01","duration":"~13.5h","lessons":["Cloud service models","Regions and zones","Pricing basics","Shared responsibility"],"title":"AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02) - Pass the Exam!","why_best":"2026 CLF-C02 full course: cloud concepts, global infrastructure, shared responsibility (4:01), billing/pricing, and every core service with console practice.","youtube_id":"7HKot-brXFE"},{"channel":"freeCodeCamp (Andrew Brown / ExamPro)","course":"H-02","duration":"~13.5h","lessons":["Primary provider deep dive","Core services map","Provider console practice"],"title":"AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)","why_best":"Deepest free AWS walkthrough found: compute (4:20), storage (5:12), databases (5:52), networking, containers, serverless and ML/AI chapters with console demos.","youtube_id":"7HKot-brXFE"},{"channel":"freeCodeCamp (Andrew Brown / ExamPro)","course":"H-03","duration":"~13.5h","lessons":["Object storage","Storage classes","Versioning","Storage practice"],"title":"AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)","why_best":"Storage chapter (5:12) covers S3, storage classes and hands-on console practice within the same 2026 course.","youtube_id":"7HKot-brXFE"},{"channel":"freeCodeCamp (Andrew Brown / ExamPro)","course":"H-04","duration":"~13.5h","lessons":["Managed SQL","NoSQL options","Backups","Choosing a database"],"title":"AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)","why_best":"Databases chapter (5:52) covers RDS/Aurora, DynamoDB and managed SQL/NoSQL with backup and selection guidance.","youtube_id":"7HKot-brXFE"},{"channel":"freeCodeCamp (Andrew Brown / ExamPro)","course":"H-05","duration":"~13.5h","lessons":["VMs and containers","Serverless","Autoscaling","Compute practice"],"title":"AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)","why_best":"Compute chapter (4:20) plus EC2 (6:50), EC2 pricing, containers (9:03) and serverless (10:04) cover VMs, Lambda, autoscaling and console practice.","youtube_id":"7HKot-brXFE"},{"channel":"freeCodeCamp (DolfinEd/Eissa)","course":"H-06","duration":"~7h","lessons":["Containers for ML","Multi-stage builds","Registries","Docker in ML pipelines"],"title":"Docker Full Course","why_best":"Same June 2026 Docker course: images, Dockerfiles, Hub/registries, networking, volumes, Compose and Swarm — directly applicable to containerising ML apps.","youtube_id":"rjjES5IsPdg"},{"channel":"TechWorld with Nana","course":"H-07","duration":"~1h","lessons":["Pods and deployments","Services","ConfigMaps and secrets","K8s practice"],"title":"Kubernetes Crash Course for Absolute Beginners [NEW]","why_best":"Nana's updated K8s crash course (10M-view channel): architecture, node/pod, service/ingress, ConfigMap/secret, volumes, deployments, Minikube/kubectl and a full demo project.","youtube_id":"s_o8dwzRlu4"},{"channel":"freeCodeCamp (DataGeekRJ)","course":"H-08","duration":"~5h","lessons":["Experiment tracking","Runs and metrics","Model registry","MLflow practice"],"title":"MLflow Course (freeCodeCamp)","why_best":"End-to-end MLflow: local setup, tracking server, runs/metrics/artifacts, model registry with versioning/aliasing, serving as HTTP endpoints, plus GenAI/LLMOps parts.","youtube_id":"tVskbekONlw"},{"channel":"freeCodeCamp (DataGeekRJ)","course":"H-09","duration":"~5h","lessons":["Tracking discipline","Comparing runs","Reproducibility","Tracking tools"],"title":"MLflow Course (freeCodeCamp)","why_best":"Opens with why ML systems need experiment tracking, the 5 core components of an experiment, and reproducibility/audit risks of operating without tracking.","youtube_id":"tVskbekONlw"},{"channel":"freeCodeCamp (DataGeekRJ)","course":"H-10","duration":"~5h","lessons":["Model versions","Staging vs production","Approval flows","Registry practice"],"title":"MLflow Course (freeCodeCamp)","why_best":"Dedicated model-registry section (59:01): lineage, versioning, aliasing, plus enterprise/Databricks registry and Unity Catalog chapters.","youtube_id":"tVskbekONlw"},{"channel":"Bappy (DS with Bappy)","course":"H-11","duration":"~12h","lessons":["Deployment patterns","Deployment practice"],"title":"Ultimate MLOps Full Course in One Video","why_best":"12-hour MLOps course: DVC pipelines, MLflow tracking/registry, FastAPI/Flask deployment, Docker, Kubernetes, CI/CD with GitHub Actions/Jenkins/CircleCI, SageMaker and Grafana monitoring.","youtube_id":"w71RHxAWxaM"},{"channel":"","course":"H-11-canary","duration":"~35 min","lessons":["Shadow and canary","Rollback"],"title":"What is CI/CD? CI/CD Pipeline Explained in Hindi | GitHub Actions, Docker, Kubernetes | Full Course","why_best":"Explicit chapters on rolling, blue-green and canary deployment, feature flags, health checks, smoke tests and rollback — the only verified video found covering canary + rollback together.","youtube_id":"AXc4sWzO5Kc"},{"channel":"Mayurji (MLOps series)","course":"H-12","duration":"~15 min","lessons":["Drift detection","Performance monitoring","Alerts","Monitoring dashboards"],"title":"Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series","why_best":"Builds the monitoring loop itself: Evidently drift reports, Airflow-scheduled checks, HTML reports tracked over time, and alert/retraining triggers.","youtube_id":"ZwECy7SyJu0"},{"channel":"Mayurji (MLOps series)","course":"H-13","duration":"~15 min","lessons":["Data drift","Concept drift","Drift metrics","Responding to drift"],"title":"Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series","why_best":"Explicitly teaches data drift vs concept drift, Evidently reference-vs-production analysis, and conditional branching to alerting/retraining.","youtube_id":"ZwECy7SyJu0"},{"channel":"Mayurji (MLOps series)","course":"H-14","duration":"~15 min","lessons":["Retraining triggers","Automated retraining","Validation gates","Retraining practice"],"title":"Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series","why_best":"Same video's conditional-trigger design is the retraining automation: drift report → branch → alert or retrain workflow, with DAG visualisation.","youtube_id":"ZwECy7SyJu0"},{"channel":"Bappy (DS with Bappy)","course":"H-15","duration":"~12h","lessons":["End-to-end MLOps","CI/CD for ML","Feature stores","MLOps case study"],"title":"Ultimate MLOps Full Course in One Video","why_best":"Full MLOps lifecycle in one video with an end-to-end real ML project (4:52) plus CI/CD, DVC, Docker/K8s and cloud deployment chapters.","youtube_id":"w71RHxAWxaM"},{"channel":"Bappy (DS with Bappy)","course":"H-16","duration":"~12h","lessons":["Designing production ML","Reliability","Cost management","Production ML review"],"title":"Ultimate MLOps Full Course in One Video","why_best":"Covers the production-ML stack end to end (tracking, registry, deployment, monitoring, cloud costs) with a real project as the review case study.","youtube_id":"w71RHxAWxaM"},{"channel":"","course":"I-01","duration":"~4h","lessons":["Modern architectures","Normalization advances"],"title":"How LLMs Actually Work | Everything You Need To Know Before You Build an LLM From Scratch","why_best":"16-module masterclass: transformer-block anatomy (LayerNorm vs RMSNorm, Pre-LN vs Post-LN, SwiGLU), dense vs MoE, FlashAttention, RoPE and the residual stream.","youtube_id":"bk0DdUm5no8"},{"channel":"","course":"I-02","duration":"~4h","lessons":["Efficient attention","Mixture of experts"],"title":"How LLMs Actually Work | Everything You Need To Know Before You Build an LLM From Scratch","why_best":"Dedicated modules on attention mechanics/FlashAttention, MoE (top-k gating, capacity, load-balancing loss) and inference economics (KV cache, batching, quantization).","youtube_id":"bk0DdUm5no8"},{"channel":"","course":"I-02-longctx","duration":"~23 min","lessons":["Long-context models"],"title":"How LLM Inference Works: KV Cache, Batching & Speculative Decoding (Stanford CS336 Lec 10)","why_best":"Covers GQA, MLA, cross-layer sharing and sliding-window attention as the long-context techniques, with real Llama 2 13B KV-cache math.","youtube_id":"R3meYJU7wEg"},{"channel":"","course":"I-03","duration":"~10 min","lessons":["Vision-language models","Cross-modal embeddings","Multimodal applications"],"title":"What is CLIP?","why_best":"Visual CLIP explainer: dual image/text encoders, shared embedding space, contrastive learning and zero-shot classification — the canonical multimodal starting point.","youtube_id":"p5egU6gUpc4"},{"channel":"","course":"I-03-practice","duration":"~30 min","lessons":["Multimodal practice"],"title":"Build CLIP From Scratch — How AI Connects Images and Text","why_best":"Builds a small CLIP in plain PyTorch on a laptop and measures every step, including held-out zero-shot tests — a genuine from-scratch multimodal practice project.","youtube_id":"3tF1iIuvt20"},{"channel":"Roboflow","course":"I-04","duration":"~20 min","lessons":["Image models","Object detection"],"title":"YOLOv8: How to Train for Object Detection on a Custom Dataset","why_best":"Step-by-step Colab tutorial: dataset prep, training, evaluation, inference on images/videos and hosted-API deployment — the standard practical object-detection video.","youtube_id":"wuZtUMEiKWY"},{"channel":"TheCodingBug","course":"I-04-seg","duration":"~20 min","lessons":["Segmentation"],"title":"Official YOLO v7 Instance Segmentation COMPLETE TUTORIAL | Windows & Linux","why_best":"Complete instance-segmentation tutorial from the official YOLOv7 mask model: setup, Detectron2, and coding segmentation on images, videos and webcam.","youtube_id":"tq0GI4FahWU"},{"channel":"","course":"I-04-vit","duration":"~23 min","lessons":["Vision transformers"],"title":"Why Does an 'iPod' Sticker Fool AI? How Vision-Language Models Actually See Images","why_best":"Traces a photo through ViT (14x14 patches), windowed/global attention floors, patch merger and M-RoPE on a real GPU — the deepest ViT internals video found.","youtube_id":"7Ke2RRAjM6E"},{"channel":"Network Evolution","course":"I-05","duration":"~25 min","lessons":["Modern NLP","Text classification","Sequence labelling","NLP evaluation"],"title":"Hugging Face Transformers Tutorial — Pipelines, BERT vs DistilBERT, Architectures","why_best":"Zero-to-hero HF guide: pipelines, tokenization→softmax internals, BERT vs DistilBERT (distillation), encoder/decoder/encoder-decoder architectures, and sentiment-analysis practice.","youtube_id":"Ixf5oaHm3M0"},{"channel":"Practical AI Pro","course":"I-06","duration":"~15 min","lessons":["ASR basics","TTS basics","Speech models","Speech applications"],"title":"AI That Listens : Voice Assistants & Call Center Analytics in Python","why_best":"Full voice pipeline built with free tools: wake word, Silero VAD endpointing, faster-whisper STT, LLM tool calling, streaming Piper TTS, plus call-centre analytics.","youtube_id":"j747cz5HknU"},{"channel":"ash80","course":"I-07","duration":"~3h","lessons":["Full vs parameter-efficient","Instruction tuning","RLHF basics"],"title":"RLHF from scratch, step-by-step, in code","why_best":"Implements all three RLHF stages from scratch in Colab (SFT → reward model → PPO) on GPT-2/HF, with notebooks — the definitive hands-on RLHF video.","youtube_id":"K1UBOodkqEk"},{"channel":"","course":"I-08","duration":"~23 min","lessons":["Pruning","Distillation","Quantization research","Inference optimisation"],"title":"How LLM Inference Works: KV Cache, Batching & Speculative Decoding (Stanford CS336 Lec 10)","why_best":"Covers GQA/MLA, quantization by hand (fp32/bf16/fp8/int8/int4, GPTQ/AWQ), pruning + distillation, speculative decoding, continuous batching and PagedAttention.","youtube_id":"R3meYJU7wEg"},{"channel":"","course":"I-09","duration":"~10 min","lessons":["Data parallelism","Model parallelism","Distributed training","Scaling practice"],"title":"How AI Companies Train Trillion+ Parameter Models","why_best":"The real frontier stack: data parallelism with NCCL ring all-reduce, ZeRO/FSDP, Megatron tensor parallelism, pipeline parallelism and 1F1B, MoE expert parallelism, mapped to Meta's Llama 3 layout (TP 8 × PP 16 × DP 128).","youtube_id":"egSa4d-SlDY"},{"channel":"","course":"I-10","duration":"~40 min","lessons":["Formulating research questions","Literature review","Baselines","Reproducibility"],"title":"Break Into Frontier AI Research in 2026","why_best":"Google researcher + senior SWE on the full path: courses → reading papers efficiently → hands-on → research-project lifecycle, mentorship and AI residencies.","youtube_id":"L4NnV_YpS2o"},{"channel":"DeepLearningExplained","course":"I-11","duration":"~1.5h","lessons":["How to read a paper","Abstract → method → results","Critical reading","Paper notes system"],"title":"Understanding Deep Learning Research Tutorial - Theory, Code and Math","why_best":"7-step paper-reading method (external context → casual read → gaps → conceptual understanding → code deep dive → method/results walk), plus reading DL math and codebases.","youtube_id":"onU5Hbb3qao"},{"channel":"DeepLearningExplained","course":"I-12","duration":"~1.5h","lessons":["Reproduction workflow","Matching baselines","Reporting differences","Reproduction project"],"title":"Understanding Deep Learning Research Tutorial - Theory, Code and Math","why_best":"Same tutorial's code sections (run the code → map the codebase → elucidate components) plus a full Segment Anything Model deep dive as the reproduction case study.","youtube_id":"onU5Hbb3qao"},{"channel":"","course":"I-13","duration":"~17 min","lessons":["Ablations"],"title":"Attention Is All You Need — Read The Paper With Me (Hindi) | Transformers Explained","why_best":"Reads the Attention paper section by section including §6 results and ablations — the only verified video found walking through an ablation study explicitly.","youtube_id":"-8e9tWYMU80"},{"channel":"freeCodeCamp (Ayush Singh)","course":"I-14","duration":"~2h","lessons":["Designing large AI systems","Tradeoffs"],"title":"Build an Enterprise-Grade AI Project","why_best":"Builds an 'AI factory': live-data ingestion pipeline, document chunking, training-data factory, modular managers/clients/blueprints — a real large-system design case study.","youtube_id":"mvleESOUTRw"}]
+[
+ {
+  "channel": "freeCodeCamp",
+  "course": "F-01",
+  "duration": "~24h",
+  "lessons": [
+   "What AI engineering is",
+   "AI engineer vs ML engineer vs data scientist",
+   "The AI application stack",
+   "APIs, models and infra",
+   "Shipping your first AI feature"
+  ],
+  "title": "Agentic AI using LangGraph – Build AI Agents & Automate Workflows",
+  "why_best": "The most complete free AI-engineering course found: 7 phases from async Python/Pydantic through LangChain/LangGraph/memory/RAG to Docker, FastAPI, CI/CD, AWS/Render deploy + 3 capstone projects.",
+  "youtube_id": "Zy7EXDONlTY"
+ },
+ {
+  "channel": "",
+  "course": "F-02",
+  "duration": "~6h+",
+  "lessons": [
+   "Async Python",
+   "Type hints and Pydantic",
+   "HTTP clients",
+   "Working with JSON"
+  ],
+  "title": "Python Tutorial For Data Domain [Advanced Guide - Beyond Basics]",
+  "why_best": "Single advanced-Python course covering exactly this course's stack: OOP/decorators, threading, Pydantic schema validation (3:28), async Python + gather, and fetching data from APIs.",
+  "youtube_id": "M-UtKxgtKag"
+ },
+ {
+  "channel": "freeCodeCamp",
+  "course": "F-03",
+  "duration": "~24h",
+  "lessons": [
+   "Request/response flow",
+   "Model as a service",
+   "Designing an AI system"
+  ],
+  "title": "Agentic AI using LangGraph – Build AI Agents & Automate Workflows",
+  "why_best": "Same flagship course; its production phase covers FastAPI backend, database, deployment architecture and folder structure for a real AI system.",
+  "youtube_id": "Zy7EXDONlTY"
+ },
+ {
+  "channel": "",
+  "course": "F-04",
+  "duration": "~3h",
+  "lessons": [
+   "OpenAI-compatible APIs",
+   "Anthropic, Gemini, Groq SDKs",
+   "Streaming responses",
+   "Rate limits and retries",
+   "API key safety"
+  ],
+  "title": "OpenAI Developer Full Course | Master API & Function Calling, Prompt Engineering, Embeddings",
+  "why_best": "Full OpenAI-developer course: API auth/endpoints, streaming, function calling, structured outputs, error handling and rate-limit management with production patterns.",
+  "youtube_id": "mnJJPltybBM"
+ },
+ {
+  "channel": "",
+  "course": "F-05",
+  "duration": "~3h",
+  "lessons": [
+   "Choosing a model",
+   "Structured outputs",
+   "Cost and latency tradeoffs",
+   "Integration patterns"
+  ],
+  "title": "OpenAI Developer Full Course | Master API & Function Calling, Prompt Engineering, Embeddings",
+  "why_best": "Model-choice, structured-output and function-chaining chapters plus the fine-tuning-vs-prompt-vs-RAG decision ladder from the same series.",
+  "youtube_id": "mnJJPltybBM"
+ },
+ {
+  "channel": "",
+  "course": "F-05-fallback",
+  "duration": "~2h",
+  "lessons": [
+   "Fallback models"
+  ],
+  "title": "MLflow Crash Course: Master MLOps for GenAI & Classic ML",
+  "why_best": "Dedicated chapter 'AI Gateways & Fallback Models' (59:24) — the only verified video found covering model fallback explicitly.",
+  "youtube_id": "8Yru0dfFyOQ"
+ },
+ {
+  "channel": "freeCodeCamp",
+  "course": "F-06",
+  "duration": "~1h",
+  "lessons": [
+   "Prompt structure",
+   "Few-shot prompting",
+   "Chain-of-thought",
+   "System prompts"
+  ],
+  "title": "Learn Prompt Engineering – Full Course",
+  "why_best": "Ania Kubów's freeCodeCamp course, 2.7M views; covers zero/few-shot, CoT, best practices, hallucinations and embeddings — the canonical free prompt-engineering video.",
+  "youtube_id": "_ZvnD73m40o"
+ },
+ {
+  "channel": "",
+  "course": "F-07",
+  "duration": "~18 min",
+  "lessons": [
+   "JSON schemas",
+   "Function calling",
+   "Tool definitions",
+   "Parsing and validation",
+   "Error handling"
+  ],
+  "title": "Prompt Engineering | Hands-On Structured Outputs in LLMs (JSON Mode, Pydantic, Tool Calling)",
+  "why_best": "Builds all 4 methods hands-on with runnable code — prompt-only, JSON mode, Pydantic structured outputs, and function/tool calling — with a compare-and-decide section.",
+  "youtube_id": "gsJxuvdSa68"
+ },
+ {
+  "channel": "freeCodeCamp",
+  "course": "F-08",
+  "duration": "~2h",
+  "lessons": [
+   "Building a chatbot",
+   "File upload + QA",
+   "Sessions and memory",
+   "UI for AI apps",
+   "End-to-end AI app"
+  ],
+  "title": "Development with Large Language Models",
+  "why_best": "Project-based freeCodeCamp course: ChatGPT clone UI, streaming, vector DBs, Q&A over .txt/.pdf, web-browsing and agents — exactly this course's build list.",
+  "youtube_id": "xZDB1naRUlk"
+ },
+ {
+  "channel": "3Blue1Brown",
+  "course": "F-09",
+  "duration": "~8 min",
+  "lessons": [
+   "Generative vs discriminative",
+   "Text, image and multimodal generation",
+   "Hallucination basics"
+  ],
+  "title": "Large Language Models explained briefly",
+  "why_best": "Best visual explainer of what LLMs are (next-word prediction, sampling/temperature, tokens, training, human feedback, attention) from the most trusted maths-visualisation channel.",
+  "youtube_id": "LPZh9BOjkQs"
+ },
+ {
+  "channel": "",
+  "course": "F-09-sampling",
+  "duration": "~3h",
+  "lessons": [
+   "Sampling: temperature, top-p"
+  ],
+  "title": "Understand Any LLM From Scratch: Transformers, Attention & Decoding (+ Interview Q&A)",
+  "why_best": "Full decoding chapter (1:32:37): greedy, temperature, top-k and top-p sampling, plus an interview Q&A on decoding and hallucinations.",
+  "youtube_id": "dX6zEx52Wvw"
+ },
+ {
+  "channel": "",
+  "course": "F-10",
+  "duration": "~3h",
+  "lessons": [
+   "How LLMs work",
+   "Pretraining and alignment",
+   "Context windows",
+   "Choosing an LLM",
+   "LLM capabilities and limits"
+  ],
+  "title": "Understand Any LLM From Scratch: Transformers, Attention & Decoding (+ Interview Q&A)",
+  "why_best": "11-lecture first-principles LLM series; lecture 1 alone covers tokens→probabilities, attention, decoding, and a full interview Q&A on capabilities and limits.",
+  "youtube_id": "dX6zEx52Wvw"
+ },
+ {
+  "channel": "3Blue1Brown",
+  "course": "F-11",
+  "duration": "~25 min",
+  "lessons": [
+   "Attention deep dive",
+   "Encoder/decoder stacks",
+   "Positional encodings"
+  ],
+  "title": "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+  "why_best": "The definitive attention explainer: self/cross/multi-head attention, masking, values and the output matrix, animated step by step.",
+  "youtube_id": "eMlx5fFNoYc"
+ },
+ {
+  "channel": "",
+  "course": "F-11-paper",
+  "duration": "~6 min",
+  "lessons": [
+   "Reading the Attention paper"
+  ],
+  "title": "How Transformers Actually Work: A Deep Dive",
+  "why_best": "Traces one sentence through every box of the real 'Attention Is All You Need' Figure 1 — encoder, decoder, masked/cross-attention, softmax.",
+  "youtube_id": "onXTssty5vk"
+ },
+ {
+  "channel": "",
+  "course": "F-11-scaling",
+  "duration": "~4h",
+  "lessons": [
+   "Scaling laws"
+  ],
+  "title": "How LLMs Actually Work | Everything You Need To Know Before You Build an LLM From Scratch",
+  "why_best": "16-module engineering masterclass covering Chinchilla scaling laws, pretraining loss and perplexity alongside hardware, attention and MoE.",
+  "youtube_id": "bk0DdUm5no8"
+ },
+ {
+  "channel": "",
+  "course": "F-12",
+  "duration": "~6 min",
+  "lessons": [
+   "BPE tokenization",
+   "Token counting and costs",
+   "Embedding models",
+   "Similarity and search"
+  ],
+  "title": "How AI Turns Words Into Numbers: Tokens and Embeddings",
+  "why_best": "Walks the 'strawberry' example through BPE merges, token IDs, embedding-table lookup and dot-product/cosine similarity — exactly this course's four topics.",
+  "youtube_id": "sA330zvuFl0"
+ },
+ {
+  "channel": "",
+  "course": "F-13",
+  "duration": "~19 min",
+  "lessons": [
+   "Decoding strategies",
+   "Streaming",
+   "Batching",
+   "Inference servers",
+   "Latency optimisation"
+  ],
+  "title": "Why ChatGPT pauses before the first word (LLM inference explained)",
+  "why_best": "Follows one prompt phone→GPU→back: API layer, inference engines (vLLM/SGLang/TensorRT-LLM), prefill/decode, KV cache, continuous batching, TTFT and streaming via SSE.",
+  "youtube_id": "Qebg0CQRHRs"
+ },
+ {
+  "channel": "",
+  "course": "F-14",
+  "duration": "~1h",
+  "lessons": [
+   "When to fine-tune vs prompt",
+   "Dataset preparation",
+   "Training a fine-tune",
+   "Evaluating fine-tunes"
+  ],
+  "title": "How LLM Fine-Tuning Really Works: Data, SFT, LoRA & QLoRA (1 Hour)",
+  "why_best": "Diagnose-first framework: prompt vs retrieval vs tools vs fine-tune ladder, SFT data design, loss masks, overfitting/catastrophic forgetting, and training-memory math.",
+  "youtube_id": "WJMCPO2pFxw"
+ },
+ {
+  "channel": "",
+  "course": "F-15",
+  "duration": "~1h",
+  "lessons": [
+   "LoRA",
+   "QLoRA",
+   "Adapters"
+  ],
+  "title": "How LLM Fine-Tuning Really Works: Data, SFT, LoRA & QLoRA (1 Hour)",
+  "why_best": "LoRA as 'a small low-rank change to a frozen wall' with QLoRA/NF4 memory analysis, plus the LoRA/QLoRA paper references.",
+  "youtube_id": "WJMCPO2pFxw"
+ },
+ {
+  "channel": "",
+  "course": "F-15-peft",
+  "duration": "~30 min",
+  "lessons": [
+   "PEFT libraries",
+   "PEFT practice"
+  ],
+  "title": "Master LLM Fine-Tuning with Hugging Face & Google Colab | Hands-on Guide + Setup | Part 3",
+  "why_best": "Hands-on setup of peft, trl, accelerate, bitsandbytes and datasets on Colab with model/dataset selection from the HF Hub.",
+  "youtube_id": "6DXKKk4Ohq8"
+ },
+ {
+  "channel": "",
+  "course": "F-16",
+  "duration": "~18 min",
+  "lessons": [
+   "INT8/INT4 quantization",
+   "GGUF formats",
+   "Quality vs size tradeoffs",
+   "Running models locally"
+  ],
+  "title": "LLM Quantization Explained! Which AI Model Should You Download?",
+  "why_best": "Current (2026) guide: GGUF vs MLX vs NVFP4, real bit-per-weight math, prefill-vs-decode speed, and per-GPU model-file picks for local running.",
+  "youtube_id": "NqNGIuhxOQg"
+ },
+ {
+  "channel": "Cloud Codes",
+  "course": "F-17",
+  "duration": "~8 min",
+  "lessons": [
+   "vLLM and Ollama",
+   "API servers for models",
+   "GPU sizing",
+   "Serving practice"
+  ],
+  "title": "Ollama vs vLLM vs llama.cpp: Which Inference Engine to Use?",
+  "why_best": "Directly compares the three serving engines: PagedAttention/continuous batching in vLLM, GGUF in llama.cpp, Ollama as the easy abstraction — with hardware guidance and a decision framework.",
+  "youtube_id": "7lPOON0CDp4"
+ },
+ {
+  "channel": "Cloud Codes",
+  "course": "F-18",
+  "duration": "~8 min",
+  "lessons": [
+   "Llama, Qwen, Mistral",
+   "Hugging Face hub",
+   "Running open models locally"
+  ],
+  "title": "Ollama vs vLLM vs llama.cpp: Which Inference Engine to Use?",
+  "why_best": "Same engine-comparison video; frames the choice around open-weight models and local serving stacks (Ollama/llama.cpp/vLLM) with HF model-picking guidance.",
+  "youtube_id": "7lPOON0CDp4"
+ },
+ {
+  "channel": "Yash Jain (CodeBeforeYouSleep)",
+  "course": "F-19",
+  "duration": "~5.5h",
+  "lessons": [
+   "Why RAG",
+   "RAG pipeline overview",
+   "Indexing and retrieval",
+   "Generation with context",
+   "RAG failure modes"
+  ],
+  "title": "Complete RAG Course for Beginners",
+  "why_best": "The most complete free RAG course found: basic→agentic RAG with LangChain/LangGraph, timestamps for every stage, GitHub code, and explicit failure-mode coverage.",
+  "youtube_id": "drtfB8Gxu3o"
+ },
+ {
+  "channel": "",
+  "course": "F-20",
+  "duration": "~25 min",
+  "lessons": [
+   "Embeddings storage",
+   "Pinecone, Qdrant, pgvector",
+   "Index types",
+   "Choosing a vector DB"
+  ],
+  "title": "Vector Database Explained: Why Your RAG App Gets the Wrong Answer",
+  "why_best": "Explains embeddings→vector space→HNSW/ANN indexing, then a decision framework across Chroma, Qdrant, Pinecone, Weaviate, Milvus, pgvector and LanceDB.",
+  "youtube_id": "XAqsfyrjmYE"
+ },
+ {
+  "channel": "",
+  "course": "F-21",
+  "duration": "~25 min",
+  "lessons": [
+   "Embedding search",
+   "Similarity metrics",
+   "Hybrid retrieval intro",
+   "Search evaluation"
+  ],
+  "title": "Vector Database Explained: Why Your RAG App Gets the Wrong Answer",
+  "why_best": "Cosine/Euclidean similarity and semantic search explained from zero, with hybrid search (BM25 + RRF) and a retrieval-quality framing.",
+  "youtube_id": "XAqsfyrjmYE"
+ },
+ {
+  "channel": "Cloudsoft Solutions",
+  "course": "F-22",
+  "duration": "~1h",
+  "lessons": [
+   "Keyword + vector",
+   "BM25",
+   "Fusion methods",
+   "Hybrid search practice"
+  ],
+  "title": "RAG Retrieval & Reranking Explained | From Basics to Advanced | Complete GenAI Tutorial with Python",
+  "why_best": "Full hands-on session: BM25, dense retrieval, ANN/FAISS, hybrid search with RRF, query rewriting, HyDE and multi-query retrieval, with Python implementation.",
+  "youtube_id": "2du4nyo34zw"
+ },
+ {
+  "channel": "Cloudsoft Solutions",
+  "course": "F-23",
+  "duration": "~1h",
+  "lessons": [
+   "Cross-encoders",
+   "Reranking pipelines",
+   "Reranking evaluation",
+   "Cost tradeoffs"
+  ],
+  "title": "RAG Retrieval & Reranking Explained | From Basics to Advanced | Complete GenAI Tutorial with Python",
+  "why_best": "Dedicated reranking deep dive: bi- vs cross-encoders, Sentence Transformers scoring, precision gains and the evaluation/production section.",
+  "youtube_id": "2du4nyo34zw"
+ },
+ {
+  "channel": "Yash Jain (CodeBeforeYouSleep)",
+  "course": "F-24",
+  "duration": "~5.5h",
+  "lessons": [
+   "PDF parsing",
+   "Tables and images",
+   "Metadata extraction",
+   "Document pipelines"
+  ],
+  "title": "Complete RAG Course for Beginners",
+  "why_best": "Chapters at 57:14 (text/table extraction with Docling, PyMuPDF, Unstructured), 1:10:20 (OCR & vision LLMs) and 1:23:23 (handling tables) cover the whole document pipeline.",
+  "youtube_id": "drtfB8Gxu3o"
+ },
+ {
+  "channel": "Yash Jain (CodeBeforeYouSleep)",
+  "course": "F-25",
+  "duration": "~5.5h",
+  "lessons": [
+   "Fixed vs semantic chunking",
+   "Overlap",
+   "Chunk size experiments",
+   "Chunking evaluation"
+  ],
+  "title": "Complete RAG Course for Beginners",
+  "why_best": "Dedicated chunking chapter (37:40): fixed, recursive, semantic and parent-document chunking with experiments.",
+  "youtube_id": "drtfB8Gxu3o"
+ },
+ {
+  "channel": "Yash Jain (CodeBeforeYouSleep)",
+  "course": "F-26",
+  "duration": "~5.5h",
+  "lessons": [
+   "Building a knowledge base",
+   "KB maintenance"
+  ],
+  "title": "Complete RAG Course for Beginners",
+  "why_best": "End-to-end RAG pipeline chapters plus the production-monitoring (TruLens) and guardrails sections cover building and maintaining a KB over real documents.",
+  "youtube_id": "drtfB8Gxu3o"
+ },
+ {
+  "channel": "",
+  "course": "F-27",
+  "duration": "~25 min",
+  "lessons": [
+   "Faithfulness",
+   "Context precision/recall",
+   "RAGAS",
+   "Building a RAG eval set"
+  ],
+  "title": "How to Know If Your #RAG Pipeline Is Actually Working - The Metrics That Actually Matter",
+  "why_best": "Builds a complete RAG eval framework: the 4 core RAGAS metrics, RAGAS vs DeepEval vs TruLens vs LangSmith comparison, LLM-as-judge biases, and CI thresholds.",
+  "youtube_id": "dtZOFYalh4E"
+ },
+ {
+  "channel": "freeCodeCamp",
+  "course": "F-28",
+  "duration": "~24h",
+  "lessons": [
+   "What an agent is",
+   "Perceive–reason–act loop",
+   "Agent components",
+   "Agent frameworks overview"
+  ],
+  "title": "Agentic AI using LangGraph – Build AI Agents & Automate Workflows",
+  "why_best": "Opens with what separates an agent from a plain LLM app, then teaches LangChain/LangGraph agent architecture across 7 phases.",
+  "youtube_id": "Zy7EXDONlTY"
+ },
+ {
+  "channel": "freeCodeCamp (Scrimba)",
+  "course": "F-29",
+  "duration": "~3h",
+  "lessons": [
+   "Defining tools",
+   "Tool selection",
+   "Tool errors",
+   "Tool-use evaluation"
+  ],
+  "title": "Build AI Agents from Scratch with JavaScript",
+  "why_best": "Hand-writes the agent loop with the OpenAI API and no framework: tool definitions/schemas, the tool-call loop, handling tool failures, and wiring the agent into a product.",
+  "youtube_id": "mIIqpQvEkH8"
+ },
+ {
+  "channel": "Maryam Miradi, PhD",
+  "course": "F-30",
+  "duration": "~20 min",
+  "lessons": [
+   "Short-term memory",
+   "Long-term memory",
+   "Summarisation",
+   "Memory stores"
+  ],
+  "title": "How to Build Production AI Agents from Scratch in 2026 (LangGraph + NotebookLM + CrewAI)",
+  "why_best": "Explicit 9-type memory taxonomy (short/long-term, sensory, working, episodic, semantic, procedural, strategic, cache) — the only video found covering agent memory this thoroughly.",
+  "youtube_id": "cS-CXkA8XYw"
+ },
+ {
+  "channel": "freeCodeCamp",
+  "course": "F-31",
+  "duration": "~1h",
+  "lessons": [
+   "Agent roles",
+   "Orchestration patterns",
+   "Communication",
+   "Multi-agent practice"
+  ],
+  "title": "How to Build Advanced AI Agents",
+  "why_best": "3-part workshop series with LangChain/LangGraph multi-agent workflows (user-research system with personas, interviews, synthesis) led with industry experts.",
+  "youtube_id": "B0TJC4lmzEM"
+ },
+ {
+  "channel": "Maryam Miradi, PhD",
+  "course": "F-32",
+  "duration": "~25 min",
+  "lessons": [
+   "Sequential workflows",
+   "Parallel workflows",
+   "Human-in-the-loop",
+   "Workflow frameworks"
+  ],
+  "title": "15 Agentic AI Design Patterns Every Engineer Must Know (AI Agent Architecture Guide)",
+  "why_best": "15 production patterns with LangGraph + Google ADK code each: sequential/parallel pipelines, orchestrator/supervisor, fan-out/fan-in, MapReduce, debate, and human-in-the-loop.",
+  "youtube_id": "Tujwm2CRCd0"
+ },
+ {
+  "channel": "",
+  "course": "F-33",
+  "duration": "~40 min",
+  "lessons": [
+   "Function schemas",
+   "Parallel calls",
+   "Validation",
+   "Function-calling practice"
+  ],
+  "title": "OpenAI Function Calling Tutorial: Build a LIVE Weather App with GPT-4 (Step-by-Step Guide)",
+  "why_best": "Builds the canonical 3-step function-calling chain end to end (define function → model extracts args → call API → natural-language answer) with a live weather app.",
+  "youtube_id": "tTKbt0j5kkk"
+ },
+ {
+  "channel": "Maryam Miradi, PhD",
+  "course": "F-34",
+  "duration": "~25 min",
+  "lessons": [
+   "ReAct",
+   "Plan-and-execute",
+   "Self-reflection",
+   "Reasoning evaluation"
+  ],
+  "title": "15 Agentic AI Design Patterns Every Engineer Must Know (AI Agent Architecture Guide)",
+  "why_best": "Tier-1 patterns are exactly ReAct, Plan-and-Execute and Reflection, each with a worked example, reusable structure and the arXiv paper to go deeper.",
+  "youtube_id": "Tujwm2CRCd0"
+ },
+ {
+  "channel": "",
+  "course": "F-35",
+  "duration": "~25 min",
+  "lessons": [
+   "Task success rates",
+   "Trajectory evaluation",
+   "Cost per task",
+   "Agent eval harness"
+  ],
+  "title": "How to Know If Your #RAG Pipeline Is Actually Working - The Metrics That Actually Matter",
+  "why_best": "Covers extended/agent eval metrics, LLM-as-judge, and building a production evaluation pipeline with CI/CD gates; paired with the MLflow LLM-monitoring video for trajectory tracing.",
+  "youtube_id": "dtZOFYalh4E"
+ },
+ {
+  "channel": "RiskLumenAI",
+  "course": "F-36",
+  "duration": "~22 min",
+  "lessons": [
+   "Prompt injection",
+   "Tool abuse",
+   "Data exfiltration",
+   "Guardrails for agents"
+  ],
+  "title": "How Hackers Attack AI Models: Prompt Injection Explained (And How to Defend Them)",
+  "why_best": "OWASP LLM01 deep dive: breaks a regex denylist and a canonicalisation engine, then gives a 4-layer defence-in-depth blueprint with least-privilege tool containment.",
+  "youtube_id": "lpFRloup9R4"
+ },
+ {
+  "channel": "Corey Schafer (freeCodeCamp)",
+  "course": "F-37",
+  "duration": "~5h",
+  "lessons": [
+   "FastAPI basics",
+   "Pydantic models",
+   "Async endpoints",
+   "Auth with FastAPI",
+   "Testing APIs"
+  ],
+  "title": "Python FastAPI Tutorial: Full Course for Beginners - Build a Full-Stack Web App",
+  "why_best": "The standard free FastAPI course: routes, Pydantic schemas, SQLAlchemy, CRUD, JWT auth, async conversion, routers, pagination, password-reset background tasks, Alembic, deployment.",
+  "youtube_id": "iukOehU5aF4"
+ },
+ {
+  "channel": "freeCodeCamp (DolfinEd/Eissa)",
+  "course": "F-38",
+  "duration": "~7h",
+  "lessons": [
+   "Images and containers",
+   "Dockerfiles",
+   "Docker Compose",
+   "Shipping an AI app in Docker"
+  ],
+  "title": "Docker Full Course",
+  "why_best": "June 2026 freeCodeCamp Docker course from scratch to job-ready: Dockerfiles, images, Docker Hub, networking, storage/volumes, Compose and Swarm, with quizzes and projects.",
+  "youtube_id": "rjjES5IsPdg"
+ },
+ {
+  "channel": "The Architecture Layer",
+  "course": "F-39",
+  "duration": "~13 min",
+  "lessons": [
+   "REST design",
+   "Status codes and errors",
+   "Pagination",
+   "API versioning",
+   "API docs"
+  ],
+  "title": "REST API Design Fundamentals in Single Video EP 20",
+  "why_best": "Single-video REST design masterclass: resource/URL naming, HTTP methods, idempotency, status codes, request/response contracts, pagination, filtering, versioning, OpenAPI.",
+  "youtube_id": "gZd7oRoZkn8"
+ },
+ {
+  "channel": "",
+  "course": "F-40",
+  "duration": "~5h",
+  "lessons": [
+   "Cloud deployment options",
+   "Render, Fly.io, AWS",
+   "Environment variables",
+   "Deploying an AI app"
+  ],
+  "title": "AWS Full Course in 5 Hours: Every Service, One Level Below the Console [Free]",
+  "why_best": "30 chapters under the console: IAM, VPC, EC2, ECS/Fargate, EKS, Lambda, S3, RDS, CI shipping with OIDC, the bill, failure/blast radius, and an end-to-end capstone.",
+  "youtube_id": "adZ5wd6qKg0"
+ },
+ {
+  "channel": "Cloud Codes",
+  "course": "F-41",
+  "duration": "~8 min",
+  "lessons": [
+   "Serving patterns",
+   "Batch vs online",
+   "Model endpoints",
+   "Scaling serving"
+  ],
+  "title": "Ollama vs vLLM vs llama.cpp: Which Inference Engine to Use?",
+  "why_best": "Covers the serving-pattern decision (local Ollama → vLLM server stacks), PagedAttention/continuous batching for throughput, and when to graduate to dedicated serving.",
+  "youtube_id": "7lPOON0CDp4"
+ },
+ {
+  "channel": "Yash Jain (CodeBeforeYouSleep)",
+  "course": "F-42",
+  "duration": "~5.5h",
+  "lessons": [
+   "Response caching",
+   "Embedding caching",
+   "Semantic caching"
+  ],
+  "title": "Complete RAG Course for Beginners",
+  "why_best": "Latency-optimisation chapter (4:37:28) explicitly covers streaming, async/parallel search and semantic caching in a production RAG context.",
+  "youtube_id": "drtfB8Gxu3o"
+ },
+ {
+  "channel": "TechWorld with Nana",
+  "course": "F-44",
+  "duration": "~30 min",
+  "lessons": [
+   "GitHub Actions",
+   "Testing in CI",
+   "Automated deploys",
+   "Preview environments"
+  ],
+  "title": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker",
+  "why_best": "Nana's canonical GitHub Actions tutorial: events/actions/workflows, CI/CD pipeline concepts, workflow syntax, and a full demo building a Docker image and pushing to Docker Hub.",
+  "youtube_id": "R8_veQiYBjI"
+ },
+ {
+  "channel": "Mayurji (MLOps series)",
+  "course": "F-45",
+  "duration": "~18 min",
+  "lessons": [
+   "Metrics that matter",
+   "Latency and cost dashboards",
+   "Error tracking",
+   "User feedback loops"
+  ],
+  "title": "Monitoring LLM with MLflow | AI Agent Monitoring and Evaluation Series | LLMOps Tutorial",
+  "why_best": "MLflow LLM-monitoring deep dive: why classic ML metrics fail for LLMs, tracing prompts/params/predictions, agent trajectories in the MLflow UI, and time-series charts.",
+  "youtube_id": "A7lrCH7k10U"
+ },
+ {
+  "channel": "freeCodeCamp (DataGeekRJ)",
+  "course": "F-46",
+  "duration": "~5h",
+  "lessons": [
+   "Structured logging",
+   "Tracing LLM calls",
+   "Token usage tracking",
+   "Observability tools"
+  ],
+  "title": "MLflow Course (freeCodeCamp)",
+  "why_best": "End-to-end MLflow course with a full LLMOps part: experiment tracking, model registry, LLM tracing, prompt management and LLM-as-judge evaluation with custom scorers.",
+  "youtube_id": "tVskbekONlw"
+ },
+ {
+  "channel": "Yash Jain (CodeBeforeYouSleep)",
+  "course": "F-47",
+  "duration": "~5.5h",
+  "lessons": [
+   "Model selection",
+   "Caching strategies"
+  ],
+  "title": "Complete RAG Course for Beginners",
+  "why_best": "Latency-optimisation and monitoring chapters cover model choice, async/parallel search and semantic caching as the practical cost/latency levers.",
+  "youtube_id": "drtfB8Gxu3o"
+ },
+ {
+  "channel": "",
+  "course": "F-48",
+  "duration": "~5h",
+  "lessons": [
+   "Horizontal scaling",
+   "Load balancing"
+  ],
+  "title": "AWS Full Course in 5 Hours: Every Service, One Level Below the Console [Free]",
+  "why_best": "Auto Scaling, load balancers/Route 53, ECS/Fargate and EKS chapters plus a failure-and-blast-radius chapter cover scaling and load balancing concretely.",
+  "youtube_id": "adZ5wd6qKg0"
+ },
+ {
+  "channel": "",
+  "course": "F-49",
+  "duration": "~25 min",
+  "lessons": [
+   "Eval datasets",
+   "Human vs automated eval",
+   "LLM-as-judge",
+   "Eval harnesses"
+  ],
+  "title": "How to Know If Your #RAG Pipeline Is Actually Working - The Metrics That Actually Matter",
+  "why_best": "Compares RAGAS vs DeepEval vs TruLens vs LangSmith vs MLflow, explains LLM-as-judge biases, and shows building a production eval pipeline with CI gates.",
+  "youtube_id": "dtZOFYalh4E"
+ },
+ {
+  "channel": "LLM Chronicles",
+  "course": "F-50",
+  "duration": "~12 min",
+  "lessons": [
+   "Why models hallucinate",
+   "Grounding checks",
+   "Citation verification",
+   "Detection techniques"
+  ],
+  "title": "LLM Chronicles #6.6: Hallucination Detection and Evaluation for RAG systems (RAGAS, Lynx)",
+  "why_best": "Hallucination root causes, faithfulness/groundedness, RAGAS metrics, LLM-as-judge and the Lynx hallucination-detection model — exactly this course's four topics.",
+  "youtube_id": "xsDNArrmyuo"
+ },
+ {
+  "channel": "",
+  "course": "F-51-benchmarks",
+  "duration": "~26 min",
+  "lessons": [
+   "Common benchmarks"
+  ],
+  "title": "Large Language Models (LLMs) Explained for Beginners | AI Engineering 01",
+  "why_best": "Has an explicit benchmarks-and-leaderboards chapter (23:26) covering model selection and evaluation resources; the only verified video found with a benchmarks section.",
+  "youtube_id": "Zf6Qj0dZiRg"
+ },
+ {
+  "channel": "Yash Jain (CodeBeforeYouSleep)",
+  "course": "F-52",
+  "duration": "~5.5h",
+  "lessons": [
+   "Input/output guardrails",
+   "Content filtering"
+  ],
+  "title": "Complete RAG Course for Beginners",
+  "why_best": "RAG Guardrails chapter (4:20:11) covers hallucination, prompt injection and groundedness guardrails in a production RAG pipeline.",
+  "youtube_id": "drtfB8Gxu3o"
+ },
+ {
+  "channel": "",
+  "course": "F-52-libs",
+  "duration": "~15 min",
+  "lessons": [
+   "Guardrail libraries"
+  ],
+  "title": "NeMo Guardrails Execution: Halting Asynchronous Jailbreak Re Entrancy Loops",
+  "why_best": "Deep NeMo Guardrails execution-rail case study: indirect injection via tool results, execution-rail microsegmentation and deterministic short-circuiting.",
+  "youtube_id": "0UfrC3jSaI8"
+ },
+ {
+  "channel": "RiskLumenAI",
+  "course": "F-53",
+  "duration": "~22 min",
+  "lessons": [
+   "Injection attacks",
+   "Indirect injection",
+   "Defence patterns",
+   "Testing defences"
+  ],
+  "title": "How Hackers Attack AI Models: Prompt Injection Explained (And How to Defend Them)",
+  "why_best": "Two full attack/defence rounds (denylist bypass, Unicode/Base64/homoglyph bypass) plus a 4-layer defence-in-depth blueprint and runnable test suites.",
+  "youtube_id": "lpFRloup9R4"
+ },
+ {
+  "channel": "PyInns",
+  "course": "G-01",
+  "duration": "4h35m",
+  "lessons": [
+   "What data engineering is",
+   "Batch vs streaming",
+   "Data lifecycle",
+   "DE vs DS vs ML roles"
+  ],
+  "title": "Data Engineering Full Course for Beginners (4.5 Hours) - SQL, Python, PostgreSQL, dbt, Airflow, etc.",
+  "why_best": "2026 full DE course building real pipelines (6M NYC taxi trips): Python, SQL, Postgres, modelling, ETL, quality tests, Airflow, dbt, PySpark, Kafka, warehouses.",
+  "youtube_id": "pcaAEba61sU"
+ },
+ {
+  "channel": "",
+  "course": "G-02",
+  "duration": "~40 min",
+  "lessons": [
+   "Extract, transform, load",
+   "ELT patterns",
+   "Staging layers",
+   "Idempotent loads"
+  ],
+  "title": "ETL vs ELT in Data Engineering | Complete Beginner to Advanced Guide | Python & MySQL",
+  "why_best": "Builds a complete ETL pipeline in Python/MySQL covering ETL vs ELT architecture, cleaning, loading, and best practices with a hands-on project.",
+  "youtube_id": "ZY6a4HyqtcM"
+ },
+ {
+  "channel": "PyInns",
+  "course": "G-03",
+  "duration": "4h35m",
+  "lessons": [
+   "Pipeline design",
+   "Scheduling",
+   "Pipeline testing"
+  ],
+  "title": "Data Engineering Full Course for Beginners (4.5 Hours)",
+  "why_best": "Chapters 16–18 and the final project cover ETL design, data-quality tests with pytest, incremental/idempotent loads, and Airflow scheduling end to end.",
+  "youtube_id": "pcaAEba61sU"
+ },
+ {
+  "channel": "Pipeline Whiteboard",
+  "course": "G-03-backfills",
+  "duration": "~7 min",
+  "lessons": [
+   "Backfills"
+  ],
+  "title": "Apache Airflow 3 for Beginners: Build Your First DAG",
+  "why_best": "Airflow 3.3.2 walkthrough explicitly covering catchup, backfills, retries and the Airflow 3 scheduling defaults that change daily-run labelling.",
+  "youtube_id": "tMOG5EgPbZY"
+ },
+ {
+  "channel": "coder2j",
+  "course": "G-04",
+  "duration": "~2h",
+  "lessons": [
+   "DAGs",
+   "Operators and tasks",
+   "Scheduling and retries",
+   "Airflow practice"
+  ],
+  "title": "Airflow Tutorial for Beginners - Full Course in 2 Hours 2022",
+  "why_best": "Complete Airflow course: architecture, task lifecycle, Bash/Python operators, XComs, TaskFlow API, catch-up/backfill, cron scheduling, Postgres/S3 operators and hooks.",
+  "youtube_id": "K9AnJ9_ZAXE"
+ },
+ {
+  "channel": "Subham Kharwal",
+  "course": "G-05",
+  "duration": "6h45m",
+  "lessons": [
+   "RDDs and DataFrames",
+   "Spark SQL",
+   "Spark jobs",
+   "Spark optimisation"
+  ],
+  "title": "PySpark Full Course | Basic to Advanced Optimization with Spark UI PySpark Training | Spark Tutorial",
+  "why_best": "Basic-to-advanced PySpark with Spark UI: driver/executors, transformations/actions, DataFrames, joins, shuffle optimisation, caching, skew/salting, AQE, Delta Lake.",
+  "youtube_id": "5RosqOeJrrs"
+ },
+ {
+  "channel": "Jayachandra Kadive",
+  "course": "G-06",
+  "duration": "~9h",
+  "lessons": [
+   "Topics and partitions",
+   "Producers and consumers",
+   "Stream processing intro",
+   "Kafka practice"
+  ],
+  "title": "Apache Kafka for Data Engineers Masterclass (2026)",
+  "why_best": "Full 2026 Kafka masterclass: brokers/partitions/offsets/consumer groups, CLI, serialization, retention, Kafka Streams, Kafka Connect, scaling and monitoring, all with labs.",
+  "youtube_id": "wanQj6_-8qQ"
+ },
+ {
+  "channel": "",
+  "course": "G-07",
+  "duration": "~7.5h",
+  "lessons": [
+   "Star and snowflake schemas",
+   "Facts and dimensions",
+   "Slowly changing dimensions",
+   "Warehouse design"
+  ],
+  "title": "Best Data Analyst Portfolio Project in 2026 | Job Ready | Data Engineer + Data Analysis + Power BI",
+  "why_best": "End-to-end healthcare warehouse build: staging→ODS→DW, normalisation, star schema design, fact/dimension loading, SCD Type 1/2, surrogate keys and role-playing dimensions.",
+  "youtube_id": "W5K293TE7ig"
+ },
+ {
+  "channel": "",
+  "course": "G-08",
+  "duration": "~2.5h",
+  "lessons": [
+   "Lake concepts",
+   "File formats (Parquet)",
+   "Partitioning",
+   "Lake organisation"
+  ],
+  "title": "Data Lake vs Data Warehouse vs Data Lakehouse: which one should you choose?",
+  "why_best": "Follows one music app's data through lake/warehouse/lakehouse: raw zones, row vs columnar storage, Parquet, partitioning, small-files problem, catalog and schema-on-read.",
+  "youtube_id": "dRDaQ7wZHTg"
+ },
+ {
+  "channel": "PyInns",
+  "course": "G-09",
+  "duration": "2h11m",
+  "lessons": [
+   "Lakehouse concepts",
+   "Delta Lake",
+   "Lakehouse vs warehouse",
+   "Lakehouse practice"
+  ],
+  "title": "Lakehouse with PySpark + Delta Lake for Data Engineering - Full Course 2026",
+  "why_best": "Builds a bronze/silver/gold medallion lakehouse hands-on: Delta transaction log, ACID, time travel, SCD2, CDC, OPTIMIZE/Z-ORDER/VACUUM, scheduling and recovery.",
+  "youtube_id": "BKEdgnxnqEg"
+ },
+ {
+  "channel": "Luke Barousse",
+  "course": "G-10",
+  "duration": "~8.5h",
+  "lessons": [
+   "dbt models",
+   "Tests in dbt",
+   "Documentation",
+   "dbt project practice"
+  ],
+  "title": "dbt for Data Analytics & Engineering - Full Course with 2 Projects",
+  "why_best": "Two full dbt projects (DuckDB + Databricks): models, Jinja/macros, materializations, tests, snapshots, incremental models, star schema, docs/DAG and production orchestration.",
+  "youtube_id": "1Bf049kXV2g"
+ },
+ {
+  "channel": "",
+  "course": "G-11",
+  "duration": "~10 min",
+  "lessons": [
+   "Quality dimensions",
+   "Validation checks",
+   "Great Expectations",
+   "Quality monitoring"
+  ],
+  "title": "Data Quality and Data Contracts Explained: Tests, Gates and Shift Left",
+  "why_best": "Completeness/uniqueness/validity/freshness/consistency, blocking vs warning gates, worked DuckDB SQL, and where dbt tests, Great Expectations, Soda and observability fit.",
+  "youtube_id": "FQeGqgfY5ZY"
+ },
+ {
+  "channel": "Mayurji (MLOps series)",
+  "course": "G-12",
+  "duration": "~15 min",
+  "lessons": [
+   "Pipeline metrics",
+   "Alerting",
+   "Lineage"
+  ],
+  "title": "Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series",
+  "why_best": "Automated drift-monitoring pipeline: Evidently reports, Airflow DAG scheduling, HTML/JSON reports over time, and conditional alerting/retraining triggers (lineage via the dbt course above).",
+  "youtube_id": "ZwECy7SyJu0"
+ },
+ {
+  "channel": "Subham Kharwal",
+  "course": "G-13",
+  "duration": "6h45m",
+  "lessons": [
+   "Distributed concepts",
+   "Partitioning strategies",
+   "Fault tolerance",
+   "Scaling pipelines"
+  ],
+  "title": "PySpark Full Course | Basic to Advanced Optimization with Spark UI",
+  "why_best": "Spark execution on clusters, DAG/shuffle, repartitioning/coalesce, broadcast variables, skew/salting, dynamic allocation and AQE cover distributed processing end to end.",
+  "youtube_id": "5RosqOeJrrs"
+ },
+ {
+  "channel": "freeCodeCamp (Andrew Brown / ExamPro)",
+  "course": "H-01",
+  "duration": "~13.5h",
+  "lessons": [
+   "Cloud service models",
+   "Regions and zones",
+   "Pricing basics",
+   "Shared responsibility"
+  ],
+  "title": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02) - Pass the Exam!",
+  "why_best": "2026 CLF-C02 full course: cloud concepts, global infrastructure, shared responsibility (4:01), billing/pricing, and every core service with console practice.",
+  "youtube_id": "7HKot-brXFE"
+ },
+ {
+  "channel": "freeCodeCamp (Andrew Brown / ExamPro)",
+  "course": "H-02",
+  "duration": "~13.5h",
+  "lessons": [
+   "Primary provider deep dive",
+   "Core services map",
+   "Provider console practice"
+  ],
+  "title": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+  "why_best": "Deepest free AWS walkthrough found: compute (4:20), storage (5:12), databases (5:52), networking, containers, serverless and ML/AI chapters with console demos.",
+  "youtube_id": "7HKot-brXFE"
+ },
+ {
+  "channel": "freeCodeCamp (Andrew Brown / ExamPro)",
+  "course": "H-03",
+  "duration": "~13.5h",
+  "lessons": [
+   "Object storage",
+   "Storage classes",
+   "Versioning",
+   "Storage practice"
+  ],
+  "title": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+  "why_best": "Storage chapter (5:12) covers S3, storage classes and hands-on console practice within the same 2026 course.",
+  "youtube_id": "7HKot-brXFE"
+ },
+ {
+  "channel": "freeCodeCamp (Andrew Brown / ExamPro)",
+  "course": "H-04",
+  "duration": "~13.5h",
+  "lessons": [
+   "Managed SQL",
+   "NoSQL options",
+   "Backups",
+   "Choosing a database"
+  ],
+  "title": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+  "why_best": "Databases chapter (5:52) covers RDS/Aurora, DynamoDB and managed SQL/NoSQL with backup and selection guidance.",
+  "youtube_id": "7HKot-brXFE"
+ },
+ {
+  "channel": "freeCodeCamp (Andrew Brown / ExamPro)",
+  "course": "H-05",
+  "duration": "~13.5h",
+  "lessons": [
+   "VMs and containers",
+   "Serverless",
+   "Autoscaling",
+   "Compute practice"
+  ],
+  "title": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+  "why_best": "Compute chapter (4:20) plus EC2 (6:50), EC2 pricing, containers (9:03) and serverless (10:04) cover VMs, Lambda, autoscaling and console practice.",
+  "youtube_id": "7HKot-brXFE"
+ },
+ {
+  "channel": "freeCodeCamp (DolfinEd/Eissa)",
+  "course": "H-06",
+  "duration": "~7h",
+  "lessons": [
+   "Containers for ML",
+   "Multi-stage builds",
+   "Registries",
+   "Docker in ML pipelines"
+  ],
+  "title": "Docker Full Course",
+  "why_best": "Same June 2026 Docker course: images, Dockerfiles, Hub/registries, networking, volumes, Compose and Swarm — directly applicable to containerising ML apps.",
+  "youtube_id": "rjjES5IsPdg"
+ },
+ {
+  "channel": "TechWorld with Nana",
+  "course": "H-07",
+  "duration": "~1h",
+  "lessons": [
+   "Pods and deployments",
+   "Services",
+   "ConfigMaps and secrets",
+   "K8s practice"
+  ],
+  "title": "Kubernetes Crash Course for Absolute Beginners [NEW]",
+  "why_best": "Nana's updated K8s crash course (10M-view channel): architecture, node/pod, service/ingress, ConfigMap/secret, volumes, deployments, Minikube/kubectl and a full demo project.",
+  "youtube_id": "s_o8dwzRlu4"
+ },
+ {
+  "channel": "freeCodeCamp (DataGeekRJ)",
+  "course": "H-08",
+  "duration": "~5h",
+  "lessons": [
+   "Experiment tracking",
+   "Runs and metrics",
+   "Model registry",
+   "MLflow practice"
+  ],
+  "title": "MLflow Course (freeCodeCamp)",
+  "why_best": "End-to-end MLflow: local setup, tracking server, runs/metrics/artifacts, model registry with versioning/aliasing, serving as HTTP endpoints, plus GenAI/LLMOps parts.",
+  "youtube_id": "tVskbekONlw"
+ },
+ {
+  "channel": "freeCodeCamp (DataGeekRJ)",
+  "course": "H-09",
+  "duration": "~5h",
+  "lessons": [
+   "Tracking discipline",
+   "Comparing runs",
+   "Reproducibility",
+   "Tracking tools"
+  ],
+  "title": "MLflow Course (freeCodeCamp)",
+  "why_best": "Opens with why ML systems need experiment tracking, the 5 core components of an experiment, and reproducibility/audit risks of operating without tracking.",
+  "youtube_id": "tVskbekONlw"
+ },
+ {
+  "channel": "freeCodeCamp (DataGeekRJ)",
+  "course": "H-10",
+  "duration": "~5h",
+  "lessons": [
+   "Model versions",
+   "Staging vs production",
+   "Approval flows",
+   "Registry practice"
+  ],
+  "title": "MLflow Course (freeCodeCamp)",
+  "why_best": "Dedicated model-registry section (59:01): lineage, versioning, aliasing, plus enterprise/Databricks registry and Unity Catalog chapters.",
+  "youtube_id": "tVskbekONlw"
+ },
+ {
+  "channel": "Bappy (DS with Bappy)",
+  "course": "H-11",
+  "duration": "~12h",
+  "lessons": [
+   "Deployment patterns",
+   "Deployment practice"
+  ],
+  "title": "Ultimate MLOps Full Course in One Video",
+  "why_best": "12-hour MLOps course: DVC pipelines, MLflow tracking/registry, FastAPI/Flask deployment, Docker, Kubernetes, CI/CD with GitHub Actions/Jenkins/CircleCI, SageMaker and Grafana monitoring.",
+  "youtube_id": "w71RHxAWxaM"
+ },
+ {
+  "channel": "",
+  "course": "H-11-canary",
+  "duration": "~35 min",
+  "lessons": [
+   "Shadow and canary",
+   "Rollback"
+  ],
+  "title": "What is CI/CD? CI/CD Pipeline Explained in Hindi | GitHub Actions, Docker, Kubernetes | Full Course",
+  "why_best": "Explicit chapters on rolling, blue-green and canary deployment, feature flags, health checks, smoke tests and rollback — the only verified video found covering canary + rollback together.",
+  "youtube_id": "AXc4sWzO5Kc"
+ },
+ {
+  "channel": "Mayurji (MLOps series)",
+  "course": "H-12",
+  "duration": "~15 min",
+  "lessons": [
+   "Drift detection",
+   "Performance monitoring",
+   "Alerts",
+   "Monitoring dashboards"
+  ],
+  "title": "Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series",
+  "why_best": "Builds the monitoring loop itself: Evidently drift reports, Airflow-scheduled checks, HTML reports tracked over time, and alert/retraining triggers.",
+  "youtube_id": "ZwECy7SyJu0"
+ },
+ {
+  "channel": "Mayurji (MLOps series)",
+  "course": "H-13",
+  "duration": "~15 min",
+  "lessons": [
+   "Data drift",
+   "Concept drift",
+   "Drift metrics",
+   "Responding to drift"
+  ],
+  "title": "Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series",
+  "why_best": "Explicitly teaches data drift vs concept drift, Evidently reference-vs-production analysis, and conditional branching to alerting/retraining.",
+  "youtube_id": "ZwECy7SyJu0"
+ },
+ {
+  "channel": "Mayurji (MLOps series)",
+  "course": "H-14",
+  "duration": "~15 min",
+  "lessons": [
+   "Retraining triggers",
+   "Automated retraining",
+   "Validation gates",
+   "Retraining practice"
+  ],
+  "title": "Tutorial 6: Data Drift with Evidently and Airflow Pipeline | MLOps Series",
+  "why_best": "Same video's conditional-trigger design is the retraining automation: drift report → branch → alert or retrain workflow, with DAG visualisation.",
+  "youtube_id": "ZwECy7SyJu0"
+ },
+ {
+  "channel": "Bappy (DS with Bappy)",
+  "course": "H-15",
+  "duration": "~12h",
+  "lessons": [
+   "End-to-end MLOps",
+   "CI/CD for ML",
+   "Feature stores",
+   "MLOps case study"
+  ],
+  "title": "Ultimate MLOps Full Course in One Video",
+  "why_best": "Full MLOps lifecycle in one video with an end-to-end real ML project (4:52) plus CI/CD, DVC, Docker/K8s and cloud deployment chapters.",
+  "youtube_id": "w71RHxAWxaM"
+ },
+ {
+  "channel": "Bappy (DS with Bappy)",
+  "course": "H-16",
+  "duration": "~12h",
+  "lessons": [
+   "Designing production ML",
+   "Reliability",
+   "Cost management",
+   "Production ML review"
+  ],
+  "title": "Ultimate MLOps Full Course in One Video",
+  "why_best": "Covers the production-ML stack end to end (tracking, registry, deployment, monitoring, cloud costs) with a real project as the review case study.",
+  "youtube_id": "w71RHxAWxaM"
+ },
+ {
+  "channel": "",
+  "course": "I-01",
+  "duration": "~4h",
+  "lessons": [
+   "Modern architectures",
+   "Normalization advances"
+  ],
+  "title": "How LLMs Actually Work | Everything You Need To Know Before You Build an LLM From Scratch",
+  "why_best": "16-module masterclass: transformer-block anatomy (LayerNorm vs RMSNorm, Pre-LN vs Post-LN, SwiGLU), dense vs MoE, FlashAttention, RoPE and the residual stream.",
+  "youtube_id": "bk0DdUm5no8"
+ },
+ {
+  "channel": "",
+  "course": "I-02",
+  "duration": "~4h",
+  "lessons": [
+   "Efficient attention",
+   "Mixture of experts"
+  ],
+  "title": "How LLMs Actually Work | Everything You Need To Know Before You Build an LLM From Scratch",
+  "why_best": "Dedicated modules on attention mechanics/FlashAttention, MoE (top-k gating, capacity, load-balancing loss) and inference economics (KV cache, batching, quantization).",
+  "youtube_id": "bk0DdUm5no8"
+ },
+ {
+  "channel": "",
+  "course": "I-02-longctx",
+  "duration": "~23 min",
+  "lessons": [
+   "Long-context models"
+  ],
+  "title": "How LLM Inference Works: KV Cache, Batching & Speculative Decoding (Stanford CS336 Lec 10)",
+  "why_best": "Covers GQA, MLA, cross-layer sharing and sliding-window attention as the long-context techniques, with real Llama 2 13B KV-cache math.",
+  "youtube_id": "R3meYJU7wEg"
+ },
+ {
+  "channel": "",
+  "course": "I-03",
+  "duration": "~10 min",
+  "lessons": [
+   "Vision-language models",
+   "Cross-modal embeddings",
+   "Multimodal applications"
+  ],
+  "title": "What is CLIP?",
+  "why_best": "Visual CLIP explainer: dual image/text encoders, shared embedding space, contrastive learning and zero-shot classification — the canonical multimodal starting point.",
+  "youtube_id": "p5egU6gUpc4"
+ },
+ {
+  "channel": "",
+  "course": "I-03-practice",
+  "duration": "~30 min",
+  "lessons": [
+   "Multimodal practice"
+  ],
+  "title": "Build CLIP From Scratch — How AI Connects Images and Text",
+  "why_best": "Builds a small CLIP in plain PyTorch on a laptop and measures every step, including held-out zero-shot tests — a genuine from-scratch multimodal practice project.",
+  "youtube_id": "3tF1iIuvt20"
+ },
+ {
+  "channel": "Roboflow",
+  "course": "I-04",
+  "duration": "~20 min",
+  "lessons": [
+   "Image models",
+   "Object detection"
+  ],
+  "title": "YOLOv8: How to Train for Object Detection on a Custom Dataset",
+  "why_best": "Step-by-step Colab tutorial: dataset prep, training, evaluation, inference on images/videos and hosted-API deployment — the standard practical object-detection video.",
+  "youtube_id": "wuZtUMEiKWY"
+ },
+ {
+  "channel": "TheCodingBug",
+  "course": "I-04-seg",
+  "duration": "~20 min",
+  "lessons": [
+   "Segmentation"
+  ],
+  "title": "Official YOLO v7 Instance Segmentation COMPLETE TUTORIAL | Windows & Linux",
+  "why_best": "Complete instance-segmentation tutorial from the official YOLOv7 mask model: setup, Detectron2, and coding segmentation on images, videos and webcam.",
+  "youtube_id": "tq0GI4FahWU"
+ },
+ {
+  "channel": "",
+  "course": "I-04-vit",
+  "duration": "~23 min",
+  "lessons": [
+   "Vision transformers"
+  ],
+  "title": "Why Does an 'iPod' Sticker Fool AI? How Vision-Language Models Actually See Images",
+  "why_best": "Traces a photo through ViT (14x14 patches), windowed/global attention floors, patch merger and M-RoPE on a real GPU — the deepest ViT internals video found.",
+  "youtube_id": "7Ke2RRAjM6E"
+ },
+ {
+  "channel": "Network Evolution",
+  "course": "I-05",
+  "duration": "~25 min",
+  "lessons": [
+   "Modern NLP",
+   "Text classification",
+   "Sequence labelling",
+   "NLP evaluation"
+  ],
+  "title": "Hugging Face Transformers Tutorial — Pipelines, BERT vs DistilBERT, Architectures",
+  "why_best": "Zero-to-hero HF guide: pipelines, tokenization→softmax internals, BERT vs DistilBERT (distillation), encoder/decoder/encoder-decoder architectures, and sentiment-analysis practice.",
+  "youtube_id": "Ixf5oaHm3M0"
+ },
+ {
+  "channel": "Practical AI Pro",
+  "course": "I-06",
+  "duration": "~15 min",
+  "lessons": [
+   "ASR basics",
+   "TTS basics",
+   "Speech models",
+   "Speech applications"
+  ],
+  "title": "AI That Listens : Voice Assistants & Call Center Analytics in Python",
+  "why_best": "Full voice pipeline built with free tools: wake word, Silero VAD endpointing, faster-whisper STT, LLM tool calling, streaming Piper TTS, plus call-centre analytics.",
+  "youtube_id": "j747cz5HknU"
+ },
+ {
+  "channel": "ash80",
+  "course": "I-07",
+  "duration": "~3h",
+  "lessons": [
+   "Full vs parameter-efficient",
+   "Instruction tuning",
+   "RLHF basics"
+  ],
+  "title": "RLHF from scratch, step-by-step, in code",
+  "why_best": "Implements all three RLHF stages from scratch in Colab (SFT → reward model → PPO) on GPT-2/HF, with notebooks — the definitive hands-on RLHF video.",
+  "youtube_id": "K1UBOodkqEk"
+ },
+ {
+  "channel": "",
+  "course": "I-08",
+  "duration": "~23 min",
+  "lessons": [
+   "Pruning",
+   "Distillation",
+   "Quantization research",
+   "Inference optimisation"
+  ],
+  "title": "How LLM Inference Works: KV Cache, Batching & Speculative Decoding (Stanford CS336 Lec 10)",
+  "why_best": "Covers GQA/MLA, quantization by hand (fp32/bf16/fp8/int8/int4, GPTQ/AWQ), pruning + distillation, speculative decoding, continuous batching and PagedAttention.",
+  "youtube_id": "R3meYJU7wEg"
+ },
+ {
+  "channel": "",
+  "course": "I-09",
+  "duration": "~10 min",
+  "lessons": [
+   "Data parallelism",
+   "Model parallelism",
+   "Distributed training",
+   "Scaling practice"
+  ],
+  "title": "How AI Companies Train Trillion+ Parameter Models",
+  "why_best": "The real frontier stack: data parallelism with NCCL ring all-reduce, ZeRO/FSDP, Megatron tensor parallelism, pipeline parallelism and 1F1B, MoE expert parallelism, mapped to Meta's Llama 3 layout (TP 8 × PP 16 × DP 128).",
+  "youtube_id": "egSa4d-SlDY"
+ },
+ {
+  "channel": "",
+  "course": "I-10",
+  "duration": "~40 min",
+  "lessons": [
+   "Formulating research questions",
+   "Literature review",
+   "Baselines",
+   "Reproducibility"
+  ],
+  "title": "Break Into Frontier AI Research in 2026",
+  "why_best": "Google researcher + senior SWE on the full path: courses → reading papers efficiently → hands-on → research-project lifecycle, mentorship and AI residencies.",
+  "youtube_id": "L4NnV_YpS2o"
+ },
+ {
+  "channel": "DeepLearningExplained",
+  "course": "I-11",
+  "duration": "~1.5h",
+  "lessons": [
+   "How to read a paper",
+   "Abstract → method → results",
+   "Critical reading",
+   "Paper notes system"
+  ],
+  "title": "Understanding Deep Learning Research Tutorial - Theory, Code and Math",
+  "why_best": "7-step paper-reading method (external context → casual read → gaps → conceptual understanding → code deep dive → method/results walk), plus reading DL math and codebases.",
+  "youtube_id": "onU5Hbb3qao"
+ },
+ {
+  "channel": "DeepLearningExplained",
+  "course": "I-12",
+  "duration": "~1.5h",
+  "lessons": [
+   "Reproduction workflow",
+   "Matching baselines",
+   "Reporting differences",
+   "Reproduction project"
+  ],
+  "title": "Understanding Deep Learning Research Tutorial - Theory, Code and Math",
+  "why_best": "Same tutorial's code sections (run the code → map the codebase → elucidate components) plus a full Segment Anything Model deep dive as the reproduction case study.",
+  "youtube_id": "onU5Hbb3qao"
+ },
+ {
+  "channel": "",
+  "course": "I-13",
+  "duration": "~17 min",
+  "lessons": [
+   "Ablations"
+  ],
+  "title": "Attention Is All You Need — Read The Paper With Me (Hindi) | Transformers Explained",
+  "why_best": "Reads the Attention paper section by section including §6 results and ablations — the only verified video found walking through an ablation study explicitly.",
+  "youtube_id": "-8e9tWYMU80"
+ },
+ {
+  "channel": "freeCodeCamp (Ayush Singh)",
+  "course": "I-14",
+  "duration": "~2h",
+  "lessons": [
+   "Designing large AI systems",
+   "Tradeoffs"
+  ],
+  "title": "Build an Enterprise-Grade AI Project",
+  "why_best": "Builds an 'AI factory': live-data ingestion pipeline, document chunking, training-data factory, modular managers/clients/blueprints — a real large-system design case study.",
+  "youtube_id": "mvleESOUTRw"
+ }
+]

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { AlertTriangle, ArrowLeft, CheckCircle2, Clock, ExternalLink, Lock } from 'lucide-react'
 import { ALL_COURSES, TRACKS, courseById } from '../data/curriculum'
-import { videoForLesson } from '../data/lessonVideos'
+import { videoForLesson, LESSON_VIDEOS } from '../data/lessonVideos'
 import { VideoPlayer } from '../components/VideoPlayer'
 import { useStore } from '../lib/store'
 import { STATUS_LABELS, STATUS_ORDER, courseProgress, getLessonProgress, isMasteryEligible, missingPrerequisites } from '../lib/utils'
@@ -156,7 +156,8 @@ export function CourseDetailPage() {
                     </div>
                     {(() => {
                       const v = videoForLesson(course.id, lesson)
-                      return v ? <VideoPlayer video={v} /> : (
+                      const alt = v ? Object.values(LESSON_VIDEOS).find((o) => o.courseId === course.id && o.youtubeId !== v.youtubeId) : undefined
+                      return v ? <VideoPlayer video={v} alternative={alt} /> : (
                         <p className="mt-2 text-xs text-[var(--muted)]">Video pending — no verified best video found for this lesson yet. It will be added when one is verified, never faked.</p>
                       )
                     })()}
