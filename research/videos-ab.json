@@ -1925,5 +1925,117 @@
     "title": "Database Design Course - Learn how to design and plan a database for beginners",
     "duration": "",
     "why_best": "Extra video sent by the founder: learn how to design and plan a database from scratch — ER diagrams, tables, relationships and schema planning"
+  },
+  {
+    "lesson": "A-06|DBMS concepts",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|ER modelling",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Relational model",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Transactions and ACID",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|Indexing",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-06|DBMS lab work",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|GROUP BY and HAVING",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Joins",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Subqueries and CTEs",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Window functions",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Query optimization",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
+  },
+  {
+    "lesson": "A-07|Schema design practice",
+    "youtube_id": "WXk7yDqsKxs",
+    "channel": "freeCodeCamp",
+    "title": "Harvard CS50's Intro to Databases with SQL – Full University Course",
+    "duration": "",
+    "why_best": "Extra video sent by the founder: Harvard CS50 databases full course — SQL, design, models and querying in one university course"
   }
 ]
