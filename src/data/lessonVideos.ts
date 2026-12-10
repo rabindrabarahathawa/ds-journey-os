@@ -3,7 +3,7 @@
 // Lessons with no verified video are listed in VIDEO_PENDING — never faked.
 // A lesson can have MANY videos: the first is the primary; the rest are
 // extraVideos, shown and playable in-app one after another.
-// Coverage: 745/816 lessons have a verified video.
+// Coverage: 747/816 lessons have a verified video.
 
 export interface LessonVideoResource {
   title: string
@@ -79,10 +79,12 @@ export const LESSON_VIDEOS: Record<string, LessonVideo> = {
   "A-08|OS lab exercises": { lessonId: "A-08|OS lab exercises", courseId: "A-08", youtubeId: "aC6w2E38eMw", channel: "Drivetube", title: "Operating Systems Full Course for Beginners | OS from Zero, in One Video", duration: "~3h", whyBest: "Build-your-own-shell segment doubles as the lab exercise", extraVideos: [{ lessonId: "A-08|OS lab exercises", courseId: "A-08", youtubeId: "3obEP8eLsCw", channel: "CodeHelp - by Babbar", title: "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews", duration: "", whyBest: "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews" }] },
   "A-08|Processes and threads": { lessonId: "A-08|Processes and threads", courseId: "A-08", youtubeId: "aC6w2E38eMw", channel: "Drivetube", title: "Operating Systems Full Course for Beginners | OS from Zero, in One Video", duration: "~3h", whyBest: "Single-video OS course: processes/threads, scheduling, sync, deadlocks + Banker's, memory, file systems, Linux CLI", extraVideos: [{ lessonId: "A-08|Processes and threads", courseId: "A-08", youtubeId: "3obEP8eLsCw", channel: "CodeHelp - by Babbar", title: "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews", duration: "", whyBest: "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews" }] },
   "A-08|Scheduling algorithms": { lessonId: "A-08|Scheduling algorithms", courseId: "A-08", youtubeId: "aC6w2E38eMw", channel: "Drivetube", title: "Operating Systems Full Course for Beginners | OS from Zero, in One Video", duration: "~3h", whyBest: "FCFS/SJF/priority/round-robin scheduling in the same video", extraVideos: [{ lessonId: "A-08|Scheduling algorithms", courseId: "A-08", youtubeId: "3obEP8eLsCw", channel: "CodeHelp - by Babbar", title: "Complete Operating Systems in 1 Shot (With Notes) || For Placement Interviews", duration: "", whyBest: "Extra video sent by the founder: complete OS in one shot with notes, made for placement interviews" }] },
-  "A-09|DNS and HTTP": { lessonId: "A-09|DNS and HTTP", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "DNS/HTTP section in the same video" },
-  "A-09|IP addressing and subnetting": { lessonId: "A-09|IP addressing and subnetting", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "IP addressing section in the same video" },
-  "A-09|Network security basics": { lessonId: "A-09|Network security basics", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "Security basics touched in the same video" },
-  "A-09|OSI and TCP/IP models": { lessonId: "A-09|OSI and TCP/IP models", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "Single-video CN course: OSI, TCP/IP, IP addressing, DNS/HTTP, routing, TCP/UDP" },
+  "A-09|DNS and HTTP": { lessonId: "A-09|DNS and HTTP", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "DNS/HTTP section in the same video", extraVideos: [{ lessonId: "A-09|DNS and HTTP", courseId: "A-09", youtubeId: "fQbBPa0ADvs", channel: "freeCodeCamp", title: "Computer Networking Fundamentals Course", duration: "", whyBest: "Extra video sent by the founder: computer networking fundamentals — OSI/TCP-IP, IP addressing, DNS/HTTP, routing, TCP/UDP and security in one course" }] },
+  "A-09|IP addressing and subnetting": { lessonId: "A-09|IP addressing and subnetting", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "IP addressing section in the same video", extraVideos: [{ lessonId: "A-09|IP addressing and subnetting", courseId: "A-09", youtubeId: "fQbBPa0ADvs", channel: "freeCodeCamp", title: "Computer Networking Fundamentals Course", duration: "", whyBest: "Extra video sent by the founder: computer networking fundamentals — OSI/TCP-IP, IP addressing, DNS/HTTP, routing, TCP/UDP and security in one course" }] },
+  "A-09|Network security basics": { lessonId: "A-09|Network security basics", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "Security basics touched in the same video", extraVideos: [{ lessonId: "A-09|Network security basics", courseId: "A-09", youtubeId: "fQbBPa0ADvs", channel: "freeCodeCamp", title: "Computer Networking Fundamentals Course", duration: "", whyBest: "Extra video sent by the founder: computer networking fundamentals — OSI/TCP-IP, IP addressing, DNS/HTTP, routing, TCP/UDP and security in one course" }] },
+  "A-09|OSI and TCP/IP models": { lessonId: "A-09|OSI and TCP/IP models", courseId: "A-09", youtubeId: "1L4QxwMZtyk", channel: "studypalz", title: "Computer Networks: The Only Course You Need", duration: "~2.5h", whyBest: "Single-video CN course: OSI, TCP/IP, IP addressing, DNS/HTTP, routing, TCP/UDP", extraVideos: [{ lessonId: "A-09|OSI and TCP/IP models", courseId: "A-09", youtubeId: "fQbBPa0ADvs", channel: "freeCodeCamp", title: "Computer Networking Fundamentals Course", duration: "", whyBest: "Extra video sent by the founder: computer networking fundamentals — OSI/TCP-IP, IP addressing, DNS/HTTP, routing, TCP/UDP and security in one course" }] },
+  "A-09|Sockets programming": { lessonId: "A-09|Sockets programming", courseId: "A-09", youtubeId: "fQbBPa0ADvs", channel: "freeCodeCamp", title: "Computer Networking Fundamentals Course", duration: "", whyBest: "Extra video sent by the founder: computer networking fundamentals — OSI/TCP-IP, IP addressing, DNS/HTTP, routing, TCP/UDP and security in one course" },
+  "A-09|Wireshark basics": { lessonId: "A-09|Wireshark basics", courseId: "A-09", youtubeId: "fQbBPa0ADvs", channel: "freeCodeCamp", title: "Computer Networking Fundamentals Course", duration: "", whyBest: "Extra video sent by the founder: computer networking fundamentals — OSI/TCP-IP, IP addressing, DNS/HTTP, routing, TCP/UDP and security in one course" },
   "A-10|Assembly basics": { lessonId: "A-10|Assembly basics", courseId: "A-10", youtubeId: "Ol8D69VKX2k", channel: "Neso Academy", title: "Introduction to Computer Organization and Architecture (COA)", duration: "7m", whyBest: "Assembly covered in the linked Neso COA playlist; course-entry assignment" },
   "A-10|CPU architecture": { lessonId: "A-10|CPU architecture", courseId: "A-10", youtubeId: "Ol8D69VKX2k", channel: "Neso Academy", title: "Introduction to Computer Organization and Architecture (COA)", duration: "7m", whyBest: "Entry to Neso's ~18h, 96-98 lecture COA playlist covering CPU/ALU/control; course-entry assignment" },
   "A-10|Cache and pipelining": { lessonId: "A-10|Cache and pipelining", courseId: "A-10", youtubeId: "Ol8D69VKX2k", channel: "Neso Academy", title: "Introduction to Computer Organization and Architecture (COA)", duration: "7m", whyBest: "Cache and pipelining covered in the linked Neso COA playlist; course-entry assignment" },
@@ -774,8 +776,6 @@ export const LESSON_VIDEOS: Record<string, LessonVideo> = {
 export const VIDEO_PENDING: string[] = [
   "A-01|Debugging basics",
   "A-04|Design patterns intro",
-  "A-09|Sockets programming",
-  "A-09|Wireshark basics",
   "A-14|Bash scripting",
   "A-15|Timed problem practice",
   "B-01|Exponents and logarithms",
@@ -845,7 +845,7 @@ export const VIDEO_PENDING: string[] = [
   "I-14|Capstone design",
 ]
 
-export const VIDEO_COVERAGE = { covered: 745, total: 816, pending: 71 }
+export const VIDEO_COVERAGE = { covered: 747, total: 816, pending: 69 }
 
 export function videoForLesson(courseId: string, lesson: string): LessonVideo | undefined {
   return LESSON_VIDEOS[`${courseId}|${lesson}`]
