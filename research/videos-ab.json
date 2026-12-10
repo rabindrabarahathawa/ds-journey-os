@@ -1,1058 +1,1058 @@
 [
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-01|What a program is",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Canonical intro to computational thinking, binary, algorithms and pseudocode; covers most of A-01",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-01|Variables and types",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Scratch variables/types introduced in the same lecture",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-01|Input, output and operators",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "I/O and operators covered via Scratch blocks in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-01|Control flow",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Conditionals and loops demonstrated in Scratch in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-01|Functions and scope",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Functions/custom blocks introduced in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-01|Writing your first programs",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Students build their first working programs in Scratch",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "Apna College",
-  "duration": "10h32m",
-  "lesson": "A-02|C syntax and compilation",
-  "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
-  "why_best": "60M-view definitive Hindi C course; covers all 7 A-02 lessons end to end",
-  "youtube_id": "irqbmMNs2Bo"
- },
- {
-  "channel": "Apna College",
-  "duration": "10h32m",
-  "lesson": "A-02|Pointers and memory",
-  "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
-  "why_best": "Full pointers/memory section inside the same course",
-  "youtube_id": "irqbmMNs2Bo"
- },
- {
-  "channel": "Apna College",
-  "duration": "10h32m",
-  "lesson": "A-02|Arrays and strings",
-  "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
-  "why_best": "Dedicated arrays and strings chapters in the same course",
-  "youtube_id": "irqbmMNs2Bo"
- },
- {
-  "channel": "Apna College",
-  "duration": "10h32m",
-  "lesson": "A-02|Structures and unions",
-  "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
-  "why_best": "Structures/unions chapter in the same course",
-  "youtube_id": "irqbmMNs2Bo"
- },
- {
-  "channel": "Apna College",
-  "duration": "10h32m",
-  "lesson": "A-02|File handling in C",
-  "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
-  "why_best": "File I/O chapter in the same course",
-  "youtube_id": "irqbmMNs2Bo"
- },
- {
-  "channel": "Apna College",
-  "duration": "10h32m",
-  "lesson": "A-02|Dynamic memory allocation",
-  "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
-  "why_best": "malloc/calloc/realloc covered in the same course",
-  "youtube_id": "irqbmMNs2Bo"
- },
- {
-  "channel": "Apna College",
-  "duration": "10h32m",
-  "lesson": "A-02|C lab programs",
-  "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
-  "why_best": "Practice questions throughout; lab-style programs in every chapter",
-  "youtube_id": "irqbmMNs2Bo"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-03|Python setup and REPL",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Most-watched Hindi Python course; chapter 1 covers setup/REPL",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-03|Data types and collections",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Chapters 2-5: variables, strings, lists/tuples, dicts/sets",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-03|Functions and modules",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Chapters 1 and 8: modules/pip and functions/recursion",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-03|List comprehensions",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Covered in the advanced chapters (Part 2)",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-03|Exception handling",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Exception handling chapter in Part 2",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-03|File handling",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Chapter 9: file I/O",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-03|Virtual environments",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Virtual environments noted in the Part 2 advanced chapters",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-04|Classes and objects",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Chapter 10: classes and objects",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-04|Encapsulation",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "OOP chapters cover encapsulation",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-04|Inheritance",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Chapter 11: inheritance",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-04|Polymorphism",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Polymorphism covered in the OOP chapters",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-04|Abstraction and interfaces",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Abstraction covered in the OOP chapters",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "CodeWithHarry",
-  "duration": "~14h (2 parts)",
-  "lesson": "A-04|OOP in Python and Java",
-  "title": "Python Tutorial For Beginners In Hindi (With Notes)",
-  "why_best": "Python half fully covered; Java half not covered by this video (partial)",
-  "youtube_id": "gfDE2a7MKjA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Arrays and linked lists",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "Full DSA course: arrays, linked lists, stacks, queues, trees, graphs, hashing, sorting, DP",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Stacks and queues",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "Stacks and queues section in the same course",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Trees and graphs",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "BST, trees and graphs sections in the same course",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Hashing",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "Hash tables section in the same course",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Sorting algorithms",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "Sorting section in the same course",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Searching algorithms",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "Binary search section in the same course",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Big-O analysis",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "Complexity analysis throughout the course",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "13h",
-  "lesson": "A-05|Dynamic programming intro",
-  "title": "Learn Algorithms and Data Structures in Python",
-  "why_best": "DP section in the same course",
-  "youtube_id": "pkYVOmU3MgA"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-06|DBMS concepts",
-  "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-  "why_best": "Single-video full DBMS syllabus: intro, ER, relational model, SQL, indexing, normalization, transactions/ACID",
-  "youtube_id": "mOj3H6gnp2w"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-06|ER modelling",
-  "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-  "why_best": "ER model section in the same one-shot video",
-  "youtube_id": "mOj3H6gnp2w"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-06|Relational model",
-  "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-  "why_best": "Relational model section in the same one-shot video",
-  "youtube_id": "mOj3H6gnp2w"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-06|Normalization (1NF–3NF)",
-  "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-  "why_best": "Normalization section in the same one-shot video",
-  "youtube_id": "mOj3H6gnp2w"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-06|Transactions and ACID",
-  "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-  "why_best": "Transactions/ACID section in the same one-shot video",
-  "youtube_id": "mOj3H6gnp2w"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-06|Indexing",
-  "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
-  "why_best": "Indexing section in the same one-shot video",
-  "youtube_id": "mOj3H6gnp2w"
- },
- {
-  "channel": "freeCodeCamp (Mike Dane)",
-  "duration": "4h21m",
-  "lesson": "A-07|SELECT, WHERE, ORDER BY",
-  "title": "SQL Tutorial - Full Database Course for Beginners",
-  "why_best": "Definitive beginner SQL course; covers SELECT/WHERE/ORDER BY, GROUP BY/HAVING, joins, subqueries, schema design",
-  "youtube_id": "HXV3zeQKqGY"
- },
- {
-  "channel": "freeCodeCamp (Mike Dane)",
-  "duration": "4h21m",
-  "lesson": "A-07|GROUP BY and HAVING",
-  "title": "SQL Tutorial - Full Database Course for Beginners",
-  "why_best": "GROUP BY/HAVING section in the same course",
-  "youtube_id": "HXV3zeQKqGY"
- },
- {
-  "channel": "freeCodeCamp (Mike Dane)",
-  "duration": "4h21m",
-  "lesson": "A-07|Joins",
-  "title": "SQL Tutorial - Full Database Course for Beginners",
-  "why_best": "Joins section in the same course",
-  "youtube_id": "HXV3zeQKqGY"
- },
- {
-  "channel": "freeCodeCamp (Mike Dane)",
-  "duration": "4h21m",
-  "lesson": "A-07|Subqueries and CTEs",
-  "title": "SQL Tutorial - Full Database Course for Beginners",
-  "why_best": "Nested queries/subqueries covered; CTEs not separately covered (partial)",
-  "youtube_id": "HXV3zeQKqGY"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-07|Window functions",
-  "title": "Window functions & analytical SQL — Explained in Detail",
-  "why_best": "Dedicated window-functions video: OVER, PARTITION BY, frames",
-  "youtube_id": "oMu6RKLq2s0"
- },
- {
-  "channel": "freeCodeCamp (Mike Dane)",
-  "duration": "4h21m",
-  "lesson": "A-07|Schema design practice",
-  "title": "SQL Tutorial - Full Database Course for Beginners",
-  "why_best": "ER diagrams and schema design section in the same course",
-  "youtube_id": "HXV3zeQKqGY"
- },
- {
-  "channel": "Drivetube",
-  "duration": "~3h",
-  "lesson": "A-08|Processes and threads",
-  "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
-  "why_best": "Single-video OS course: processes/threads, scheduling, sync, deadlocks + Banker's, memory, file systems, Linux CLI",
-  "youtube_id": "aC6w2E38eMw"
- },
- {
-  "channel": "Drivetube",
-  "duration": "~3h",
-  "lesson": "A-08|Scheduling algorithms",
-  "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
-  "why_best": "FCFS/SJF/priority/round-robin scheduling in the same video",
-  "youtube_id": "aC6w2E38eMw"
- },
- {
-  "channel": "Drivetube",
-  "duration": "~3h",
-  "lesson": "A-08|Memory management",
-  "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
-  "why_best": "Memory management section in the same video",
-  "youtube_id": "aC6w2E38eMw"
- },
- {
-  "channel": "Drivetube",
-  "duration": "~3h",
-  "lesson": "A-08|File systems",
-  "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
-  "why_best": "File systems section in the same video",
-  "youtube_id": "aC6w2E38eMw"
- },
- {
-  "channel": "Drivetube",
-  "duration": "~3h",
-  "lesson": "A-08|Deadlocks",
-  "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
-  "why_best": "Deadlocks + Banker's algorithm in the same video",
-  "youtube_id": "aC6w2E38eMw"
- },
- {
-  "channel": "Drivetube",
-  "duration": "~3h",
-  "lesson": "A-08|Linux processes",
-  "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
-  "why_best": "Linux CLI and processes in the same video",
-  "youtube_id": "aC6w2E38eMw"
- },
- {
-  "channel": "Drivetube",
-  "duration": "~3h",
-  "lesson": "A-08|OS lab exercises",
-  "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
-  "why_best": "Build-your-own-shell segment doubles as the lab exercise",
-  "youtube_id": "aC6w2E38eMw"
- },
- {
-  "channel": "studypalz",
-  "duration": "~2.5h",
-  "lesson": "A-09|OSI and TCP/IP models",
-  "title": "Computer Networks: The Only Course You Need",
-  "why_best": "Single-video CN course: OSI, TCP/IP, IP addressing, DNS/HTTP, routing, TCP/UDP",
-  "youtube_id": "1L4QxwMZtyk"
- },
- {
-  "channel": "studypalz",
-  "duration": "~2.5h",
-  "lesson": "A-09|IP addressing and subnetting",
-  "title": "Computer Networks: The Only Course You Need",
-  "why_best": "IP addressing section in the same video",
-  "youtube_id": "1L4QxwMZtyk"
- },
- {
-  "channel": "studypalz",
-  "duration": "~2.5h",
-  "lesson": "A-09|DNS and HTTP",
-  "title": "Computer Networks: The Only Course You Need",
-  "why_best": "DNS/HTTP section in the same video",
-  "youtube_id": "1L4QxwMZtyk"
- },
- {
-  "channel": "studypalz",
-  "duration": "~2.5h",
-  "lesson": "A-09|Network security basics",
-  "title": "Computer Networks: The Only Course You Need",
-  "why_best": "Security basics touched in the same video",
-  "youtube_id": "1L4QxwMZtyk"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-10|Number systems",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Binary/number-systems segment of CS50 Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "Neso Academy",
-  "duration": "7m",
-  "lesson": "A-10|CPU architecture",
-  "title": "Introduction to Computer Organization and Architecture (COA)",
-  "why_best": "Entry to Neso's ~18h, 96-98 lecture COA playlist covering CPU/ALU/control; course-entry assignment",
-  "youtube_id": "Ol8D69VKX2k"
- },
- {
-  "channel": "Neso Academy",
-  "duration": "7m",
-  "lesson": "A-10|Memory hierarchy",
-  "title": "Introduction to Computer Organization and Architecture (COA)",
-  "why_best": "Intro names memory as a functional unit; full hierarchy covered in the linked Neso COA playlist",
-  "youtube_id": "Ol8D69VKX2k"
- },
- {
-  "channel": "Neso Academy",
-  "duration": "7m",
-  "lesson": "A-10|Instruction sets",
-  "title": "Introduction to Computer Organization and Architecture (COA)",
-  "why_best": "Instruction sets covered in the linked Neso COA playlist; course-entry assignment",
-  "youtube_id": "Ol8D69VKX2k"
- },
- {
-  "channel": "Neso Academy",
-  "duration": "7m",
-  "lesson": "A-10|Cache and pipelining",
-  "title": "Introduction to Computer Organization and Architecture (COA)",
-  "why_best": "Cache and pipelining covered in the linked Neso COA playlist; course-entry assignment",
-  "youtube_id": "Ol8D69VKX2k"
- },
- {
-  "channel": "Neso Academy",
-  "duration": "7m",
-  "lesson": "A-10|Assembly basics",
-  "title": "Introduction to Computer Organization and Architecture (COA)",
-  "why_best": "Assembly covered in the linked Neso COA playlist; course-entry assignment",
-  "youtube_id": "Ol8D69VKX2k"
- },
- {
-  "channel": "True Engineer",
-  "duration": "~8.5h",
-  "lesson": "A-11|SDLC models",
-  "title": "Software Engineering One Shot",
-  "why_best": "One-shot SE course: SDLC models, SRS, UML, testing, risk, agile",
-  "youtube_id": "OJ8PedIbZmE"
- },
- {
-  "channel": "True Engineer",
-  "duration": "~8.5h",
-  "lesson": "A-11|Requirements gathering",
-  "title": "Software Engineering One Shot",
-  "why_best": "Requirements/SRS section in the same video",
-  "youtube_id": "OJ8PedIbZmE"
- },
- {
-  "channel": "True Engineer",
-  "duration": "~8.5h",
-  "lesson": "A-11|UML diagrams",
-  "title": "Software Engineering One Shot",
-  "why_best": "Use case/class/sequence/state/DFD/ER diagrams in the same video",
-  "youtube_id": "OJ8PedIbZmE"
- },
- {
-  "channel": "True Engineer",
-  "duration": "~8.5h",
-  "lesson": "A-11|Testing strategies",
-  "title": "Software Engineering One Shot",
-  "why_best": "Testing levels and types in the same video",
-  "youtube_id": "OJ8PedIbZmE"
- },
- {
-  "channel": "freeCodeCamp (Sumit Saha)",
-  "duration": "1h",
-  "lesson": "A-11|Version control workflows",
-  "title": "Git & GitHub Crash Course for Beginners",
-  "why_best": "Branches, merging, conflicts, rebase and PRs — the practical VCS workflow",
-  "youtube_id": "mAFoROnOfHs"
- },
- {
-  "channel": "True Engineer",
-  "duration": "~8.5h",
-  "lesson": "A-11|Agile and Scrum",
-  "title": "Software Engineering One Shot",
-  "why_best": "Agile/Scrum section in the same video",
-  "youtube_id": "OJ8PedIbZmE"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "20h",
-  "lesson": "A-12|HTML and semantic markup",
-  "title": "Web Development Full Course (20h)",
-  "why_best": "20h freeCodeCamp web-dev course: HTML/CSS, responsive, flexbox, Bootstrap, Express, Git, Vercel",
-  "youtube_id": "dX8396ZmSPk"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "20h",
-  "lesson": "A-12|CSS and layout",
-  "title": "Web Development Full Course (20h)",
-  "why_best": "CSS/layout/flexbox/Bootstrap sections in the same course",
-  "youtube_id": "dX8396ZmSPk"
- },
- {
-  "channel": "freeCodeCamp (Beau Carnes)",
-  "duration": "3.5h",
-  "lesson": "A-12|JavaScript fundamentals",
-  "title": "Learn JavaScript - Full Course for Beginners",
-  "why_best": "21M-view JS fundamentals course",
-  "youtube_id": "PkZNo7MFNFg"
- },
- {
-  "channel": "freeCodeCamp (Beau Carnes)",
-  "duration": "3.5h",
-  "lesson": "A-12|DOM and events",
-  "title": "Learn JavaScript - Full Course for Beginners",
-  "why_best": "DOM and events covered in the same JS course",
-  "youtube_id": "PkZNo7MFNFg"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "20h",
-  "lesson": "A-12|HTTP and REST basics",
-  "title": "Web Development Full Course (20h)",
-  "why_best": "HTTP/REST via Express in the same course",
-  "youtube_id": "dX8396ZmSPk"
- },
- {
-  "channel": "freeCodeCamp (Jovian / Aakash N S)",
-  "duration": "20h",
-  "lesson": "A-12|Building a small web app",
-  "title": "Web Development Full Course (20h)",
-  "why_best": "Full app build with deploy to Vercel in the same course",
-  "youtube_id": "dX8396ZmSPk"
- },
- {
-  "channel": "freeCodeCamp (Sumit Saha)",
-  "duration": "1h",
-  "lesson": "A-13|Git init, add, commit",
-  "title": "Git & GitHub Crash Course for Beginners",
-  "why_best": "2026 crash course covering the full Git/GitHub workflow in 1h",
-  "youtube_id": "mAFoROnOfHs"
- },
- {
-  "channel": "freeCodeCamp (Sumit Saha)",
-  "duration": "1h",
-  "lesson": "A-13|Branching and merging",
-  "title": "Git & GitHub Crash Course for Beginners",
-  "why_best": "Branching and merging in the same video",
-  "youtube_id": "mAFoROnOfHs"
- },
- {
-  "channel": "freeCodeCamp (Sumit Saha)",
-  "duration": "1h",
-  "lesson": "A-13|Rebasing",
-  "title": "Git & GitHub Crash Course for Beginners",
-  "why_best": "Rebase covered in the same video",
-  "youtube_id": "mAFoROnOfHs"
- },
- {
-  "channel": "freeCodeCamp (Sumit Saha)",
-  "duration": "1h",
-  "lesson": "A-13|Pull requests and code review",
-  "title": "Git & GitHub Crash Course for Beginners",
-  "why_best": "PR workflow in the same video",
-  "youtube_id": "mAFoROnOfHs"
- },
- {
-  "channel": "freeCodeCamp (Sumit Saha)",
-  "duration": "1h",
-  "lesson": "A-13|Resolving conflicts",
-  "title": "Git & GitHub Crash Course for Beginners",
-  "why_best": "Merge conflicts in the same video",
-  "youtube_id": "mAFoROnOfHs"
- },
- {
-  "channel": "freeCodeCamp (Sumit Saha)",
-  "duration": "1h",
-  "lesson": "A-13|GitHub workflows",
-  "title": "Git & GitHub Crash Course for Beginners",
-  "why_best": "GitHub workflows in the same video",
-  "youtube_id": "mAFoROnOfHs"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "5h",
-  "lesson": "A-14|Filesystem and permissions",
-  "title": "50 Most-Used Linux & Terminal Commands",
-  "why_best": "5h hands-on Linux commands course: filesystem/permissions, pipes, grep/sed/awk",
-  "youtube_id": "ZtqBQ68cfJc"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "5h",
-  "lesson": "A-14|Shell commands",
-  "title": "50 Most-Used Linux & Terminal Commands",
-  "why_best": "Core shell commands throughout the same course",
-  "youtube_id": "ZtqBQ68cfJc"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "5h",
-  "lesson": "A-14|Pipes and redirection",
-  "title": "50 Most-Used Linux & Terminal Commands",
-  "why_best": "Pipes/redirection section in the same course",
-  "youtube_id": "ZtqBQ68cfJc"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "5h",
-  "lesson": "A-14|Text processing (grep, sed, awk)",
-  "title": "50 Most-Used Linux & Terminal Commands",
-  "why_best": "grep/sed/awk section in the same course",
-  "youtube_id": "ZtqBQ68cfJc"
- },
- {
-  "channel": "n/a (title verified in search result)",
-  "duration": null,
-  "lesson": "A-14|SSH and remote servers",
-  "title": "Linux Command Line Tutorial for Beginners - Full Course (Part 1)",
-  "why_best": "Full Linux CLI course covering SSH and remote servers",
-  "youtube_id": "YbixL2pA1cI"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-15|Decomposition",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Computational thinking: decomposition, abstraction, algorithms in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-15|Pattern recognition",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Pattern recognition via algorithms in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-15|Abstraction",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Abstraction introduced explicitly in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-15|Algorithmic thinking",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Algorithmic thinking is the core of Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "freeCodeCamp",
-  "duration": "~26h",
-  "lesson": "A-15|Pseudocode and flowcharts",
-  "title": "Harvard CS50 (2023) – Full Computer Science University Course",
-  "why_best": "Pseudocode segment in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
-  "youtube_id": "LfaMVlDaQ24"
- },
- {
-  "channel": "NPTEL",
-  "duration": null,
-  "lesson": "B-01|Sets and logic",
-  "title": "Set Theory (Discrete Mathematics)",
-  "why_best": "NPTEL set-theory lecture, authoritative and exam-aligned",
-  "youtube_id": "9AUCdsmBGmA"
- },
- {
-  "channel": "NPTEL",
-  "duration": null,
-  "lesson": "B-01|Functions and relations",
-  "title": "Functions (Discrete Mathematics)",
-  "why_best": "NPTEL functions lecture",
-  "youtube_id": "7cTWea9YAJE"
- },
- {
-  "channel": "freeCodeCamp (Lunar Tech / Tatev Aslanyan)",
-  "duration": null,
-  "lesson": "B-01|Matrices intro",
-  "title": "Linear Algebra for Machine Learning",
-  "why_best": "Matrices section from ~05:20 in this ML-focused linear algebra course",
-  "youtube_id": "QCPJ0VdpM00"
- },
- {
-  "channel": "freeCodeCamp (Karol Kurek)",
-  "duration": "9h",
-  "lesson": "B-01|Modular arithmetic",
-  "title": "Discrete Mathematics",
-  "why_best": "Number-theory sections incl. Chinese remainder theorem (stretch — modular arithmetic is inside, not the headline)",
-  "youtube_id": "G9JxuWk7BDA"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": null,
-  "lesson": "B-02|Vectors and vector spaces",
-  "title": "Vectors | Essence of Linear Algebra, chapter 1",
-  "why_best": "Best visual introduction to vectors anywhere",
-  "youtube_id": "fNk_zzaMoSs"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": null,
-  "lesson": "B-02|Matrices and matrix multiplication",
-  "title": "Matrix multiplication as composition | Essence of Linear Algebra, chapter 4",
-  "why_best": "Definitive visual explanation of matrix multiplication",
-  "youtube_id": "XkY2DOUCWMU"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": null,
-  "lesson": "B-02|Determinants",
-  "title": "The determinant | Essence of Linear Algebra, chapter 6",
-  "why_best": "Geometric intuition for determinants",
-  "youtube_id": "Ip3X9LOh2dk"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": null,
-  "lesson": "B-02|Eigenvalues and eigenvectors",
-  "title": "Eigenvectors and eigenvalues | Essence of Linear Algebra, chapter 14",
-  "why_best": "Best visual treatment of eigenvectors/eigenvalues",
-  "youtube_id": "PFDu9oVAE-g"
- },
- {
-  "channel": "Steve Brunton",
-  "duration": null,
-  "lesson": "B-02|Singular Value Decomposition",
-  "title": "Singular Value Decomposition (SVD): Overview",
-  "why_best": "Clearest SVD overview; also underpins B-10 PCA maths",
-  "youtube_id": "gXbThCXjZFM"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "10:58",
-  "lesson": "B-02|Linear transformations",
-  "title": "Linear transformations and matrices | Essence of Linear Algebra, chapter 3",
-  "why_best": "6.8M-view visual classic on linear transformations",
-  "youtube_id": "kYB8IZa5AuE"
- },
- {
-  "channel": "freeCodeCamp (Lunar Tech / Tatev Aslanyan)",
-  "duration": null,
-  "lesson": "B-02|Applications in ML",
-  "title": "Linear Algebra for Machine Learning",
-  "why_best": "Linear algebra taught explicitly through ML applications",
-  "youtube_id": "QCPJ0VdpM00"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": null,
-  "lesson": "B-03|Limits and continuity",
-  "title": "The paradox of the derivative | Essence of Calculus, chapter 2",
-  "why_best": "Derivative defined as a limit — the concept that makes limits click",
-  "youtube_id": "9vKqVkMQHKk"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": null,
-  "lesson": "B-03|Derivatives and rules",
-  "title": "The paradox of the derivative | Essence of Calculus, chapter 2",
-  "why_best": "Derivative rules motivated visually in the same chapter",
-  "youtube_id": "9vKqVkMQHKk"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "20m",
-  "lesson": "B-03|Partial derivatives",
-  "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
-  "why_best": "Partial derivatives and gradients explained via gradient descent",
-  "youtube_id": "IHZwWFHWa-w"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "20m",
-  "lesson": "B-03|Gradients and Jacobians",
-  "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
-  "why_best": "Gradients as the core idea of the video",
-  "youtube_id": "IHZwWFHWa-w"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": null,
-  "lesson": "B-03|Integrals",
-  "title": "Essence of Calculus (preview/intro)",
-  "why_best": "Derives circle area via integration — the intuition behind integrals",
-  "youtube_id": "WUvTyaaNkzM"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "20m",
-  "lesson": "B-03|Chain rule in neural networks",
-  "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
-  "why_best": "Brief backprop intro links chain rule to neural nets (partial — dedicated DL ch. 3 not separately verified)",
-  "youtube_id": "IHZwWFHWa-w"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "~15m",
-  "lesson": "B-04|Conditional probability",
-  "title": "Bayes theorem, the geometry of changing beliefs",
-  "why_best": "5.8M-view visual Bayes/conditional-probability classic",
-  "youtube_id": "HZGCoVF3YvM"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "~15m",
-  "lesson": "B-04|Bayes theorem",
-  "title": "Bayes theorem, the geometry of changing beliefs",
-  "why_best": "Bayes theorem is the video's subject",
-  "youtube_id": "HZGCoVF3YvM"
- },
- {
-  "channel": "StatQuest",
-  "duration": null,
-  "lesson": "B-04|Random variables",
-  "title": "What is a statistical distribution? (StatQuest distributions intro)",
-  "why_best": "StatQuest intro to distributions and random variables",
-  "youtube_id": "oI3hZJqXJuc"
- },
- {
-  "channel": "StatQuest",
-  "duration": "13m39s",
-  "lesson": "B-04|Expectation and variance",
-  "title": "Expected Values, Main Ideas!!!",
-  "why_best": "Betting-scenario derivation of expected value; variance not covered (partial)",
-  "youtube_id": "KLs_7b7SKi4"
- },
- {
-  "channel": "StatQuest",
-  "duration": "5:12",
-  "lesson": "B-04|Common distributions",
-  "title": "The Normal Distribution, Clearly Explained!!!",
-  "why_best": "The most common distribution, explained in 5 minutes",
-  "youtube_id": "rzFX5NWojp0"
- },
- {
-  "channel": "StatQuest",
-  "duration": "3:41",
-  "lesson": "B-05|Visualising distributions",
-  "title": "Histograms, Clearly Explained",
-  "why_best": "Binning/histogram intuition in under 4 minutes",
-  "youtube_id": "qBigTkBLU6g"
- },
- {
-  "channel": "StatQuest",
-  "duration": "~8m",
-  "lesson": "B-06|Sampling distributions",
-  "title": "The Central Limit Theorem, Clearly Explained!!!",
-  "why_best": "Sampling distributions are the setup for the CLT",
-  "youtube_id": "YAlJCEDH2uY"
- },
- {
-  "channel": "StatQuest",
-  "duration": "~8m",
-  "lesson": "B-06|Central Limit Theorem",
-  "title": "The Central Limit Theorem, Clearly Explained!!!",
-  "why_best": "The CLT is the video's subject",
-  "youtube_id": "YAlJCEDH2uY"
- },
- {
-  "channel": "StatQuest",
-  "duration": null,
-  "lesson": "B-06|Hypothesis testing",
-  "title": "p-values: What they are and how to interpret them",
-  "why_best": "p-values explained in the hypothesis-testing context",
-  "youtube_id": "vemZtEM63GY"
- },
- {
-  "channel": "StatQuest",
-  "duration": null,
-  "lesson": "B-06|p-values",
-  "title": "p-values: What they are and how to interpret them",
-  "why_best": "p-values are the video's subject",
-  "youtube_id": "vemZtEM63GY"
- },
- {
-  "channel": "NPTEL",
-  "duration": null,
-  "lesson": "B-07|Logic and proofs",
-  "title": "Propositional Logic (Discrete Mathematics)",
-  "why_best": "NPTEL propositional-logic lecture",
-  "youtube_id": "xlUFkMKSB3Y"
- },
- {
-  "channel": "NPTEL",
-  "duration": null,
-  "lesson": "B-07|Sets and combinatorics",
-  "title": "Set Theory (Discrete Mathematics)",
-  "why_best": "Sets half via NPTEL set theory; combinatorics half via Dsi7x-A89Mw (permutations and combinations)",
-  "youtube_id": "9AUCdsmBGmA"
- },
- {
-  "channel": "NPTEL",
-  "duration": null,
-  "lesson": "B-07|Graph theory",
-  "title": "Graphs (Discrete Mathematics)",
-  "why_best": "NPTEL graph-theory lecture",
-  "youtube_id": "RMLR2JHHeWo"
- },
- {
-  "channel": "NPTEL",
-  "duration": null,
-  "lesson": "B-07|Recurrence relations",
-  "title": "Recurrence Relations (Discrete Mathematics)",
-  "why_best": "NPTEL recurrence-relations lecture",
-  "youtube_id": "qvw1GX93JSY"
- },
- {
-  "channel": "NPTEL",
-  "duration": null,
-  "lesson": "B-07|Counting principles",
-  "title": "Permutations and combinations (Discrete Mathematics)",
-  "why_best": "NPTEL permutations/combinations lecture",
-  "youtube_id": "Dsi7x-A89Mw"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "20m",
-  "lesson": "B-08|Gradient descent",
-  "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
-  "why_best": "The standard visual explanation of gradient descent",
-  "youtube_id": "IHZwWFHWa-w"
- },
- {
-  "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
-  "duration": null,
-  "lesson": "B-09|Floating point and error",
-  "title": "Numerical Methods — course introduction",
-  "why_best": "Course-entry assignment: NPTEL Numerical Methods syllabus covers errors, linear systems, roots, numerical differentiation/integration",
-  "youtube_id": "TWAN_T66Cps"
- },
- {
-  "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
-  "duration": null,
-  "lesson": "B-09|Solving linear systems",
-  "title": "Numerical Methods — course introduction",
-  "why_best": "Linear systems covered in the NPTEL Numerical Methods course; course-entry assignment",
-  "youtube_id": "TWAN_T66Cps"
- },
- {
-  "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
-  "duration": null,
-  "lesson": "B-09|Numerical differentiation",
-  "title": "Numerical Methods — course introduction",
-  "why_best": "Numerical differentiation covered in the NPTEL Numerical Methods course; course-entry assignment",
-  "youtube_id": "TWAN_T66Cps"
- },
- {
-  "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
-  "duration": null,
-  "lesson": "B-09|Numerical integration",
-  "title": "Numerical Methods — course introduction",
-  "why_best": "Numerical integration covered in the NPTEL Numerical Methods course; course-entry assignment",
-  "youtube_id": "TWAN_T66Cps"
- },
- {
-  "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
-  "duration": null,
-  "lesson": "B-09|Root finding",
-  "title": "Numerical Methods — course introduction",
-  "why_best": "Roots of nonlinear equations covered in the NPTEL Numerical Methods course; course-entry assignment",
-  "youtube_id": "TWAN_T66Cps"
- },
- {
-  "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
-  "duration": null,
-  "lesson": "B-09|Numerical stability",
-  "title": "Numerical Methods — course introduction",
-  "why_best": "Errors/stability covered in the NPTEL Numerical Methods course; course-entry assignment",
-  "youtube_id": "TWAN_T66Cps"
- },
- {
-  "channel": "3Blue1Brown",
-  "duration": "20m",
-  "lesson": "B-10|Loss functions as optimisation",
-  "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
-  "why_best": "Cost function minimized by gradient descent — loss as optimisation in action",
-  "youtube_id": "IHZwWFHWa-w"
- },
- {
-  "channel": "Steve Brunton",
-  "duration": null,
-  "lesson": "B-10|PCA maths",
-  "title": "Singular Value Decomposition (SVD): Overview",
-  "why_best": "SVD is the maths under PCA; direct PCA video not separately verified (partial)",
-  "youtube_id": "gXbThCXjZFM"
- }
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-01|What a program is",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Canonical intro to computational thinking, binary, algorithms and pseudocode; covers most of A-01",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-01|Variables and types",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Scratch variables/types introduced in the same lecture",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-01|Input, output and operators",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "I/O and operators covered via Scratch blocks in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-01|Control flow",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Conditionals and loops demonstrated in Scratch in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-01|Functions and scope",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Functions/custom blocks introduced in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-01|Writing your first programs",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Students build their first working programs in Scratch",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "Apna College",
+    "duration": "10h32m",
+    "lesson": "A-02|C syntax and compilation",
+    "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+    "why_best": "60M-view definitive Hindi C course; covers all 7 A-02 lessons end to end",
+    "youtube_id": "irqbmMNs2Bo"
+  },
+  {
+    "channel": "Apna College",
+    "duration": "10h32m",
+    "lesson": "A-02|Pointers and memory",
+    "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+    "why_best": "Full pointers/memory section inside the same course",
+    "youtube_id": "irqbmMNs2Bo"
+  },
+  {
+    "channel": "Apna College",
+    "duration": "10h32m",
+    "lesson": "A-02|Arrays and strings",
+    "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+    "why_best": "Dedicated arrays and strings chapters in the same course",
+    "youtube_id": "irqbmMNs2Bo"
+  },
+  {
+    "channel": "Apna College",
+    "duration": "10h32m",
+    "lesson": "A-02|Structures and unions",
+    "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+    "why_best": "Structures/unions chapter in the same course",
+    "youtube_id": "irqbmMNs2Bo"
+  },
+  {
+    "channel": "Apna College",
+    "duration": "10h32m",
+    "lesson": "A-02|File handling in C",
+    "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+    "why_best": "File I/O chapter in the same course",
+    "youtube_id": "irqbmMNs2Bo"
+  },
+  {
+    "channel": "Apna College",
+    "duration": "10h32m",
+    "lesson": "A-02|Dynamic memory allocation",
+    "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+    "why_best": "malloc/calloc/realloc covered in the same course",
+    "youtube_id": "irqbmMNs2Bo"
+  },
+  {
+    "channel": "Apna College",
+    "duration": "10h32m",
+    "lesson": "A-02|C lab programs",
+    "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+    "why_best": "Practice questions throughout; lab-style programs in every chapter",
+    "youtube_id": "irqbmMNs2Bo"
+  },
+  {
+    "channel": "CodeWithHarry",
+    "duration": "~14h (2 parts)",
+    "lesson": "A-03|Python setup and REPL",
+    "title": "Python Tutorial For Beginners In Hindi (With Notes)",
+    "why_best": "Most-watched Hindi Python course; chapter 1 covers setup/REPL",
+    "youtube_id": "gfDE2a7MKjA"
+  },
+  {
+    "channel": "CodeWithHarry",
+    "duration": "~14h (2 parts)",
+    "lesson": "A-03|Data types and collections",
+    "title": "Python Tutorial For Beginners In Hindi (With Notes)",
+    "why_best": "Chapters 2-5: variables, strings, lists/tuples, dicts/sets",
+    "youtube_id": "gfDE2a7MKjA"
+  },
+  {
+    "channel": "CodeWithHarry",
+    "duration": "~14h (2 parts)",
+    "lesson": "A-03|Functions and modules",
+    "title": "Python Tutorial For Beginners In Hindi (With Notes)",
+    "why_best": "Chapters 1 and 8: modules/pip and functions/recursion",
+    "youtube_id": "gfDE2a7MKjA"
+  },
+  {
+    "channel": "CodeWithHarry",
+    "duration": "~14h (2 parts)",
+    "lesson": "A-03|List comprehensions",
+    "title": "Python Tutorial For Beginners In Hindi (With Notes)",
+    "why_best": "Covered in the advanced chapters (Part 2)",
+    "youtube_id": "gfDE2a7MKjA"
+  },
+  {
+    "channel": "CodeWithHarry",
+    "duration": "~14h (2 parts)",
+    "lesson": "A-03|Exception handling",
+    "title": "Python Tutorial For Beginners In Hindi (With Notes)",
+    "why_best": "Exception handling chapter in Part 2",
+    "youtube_id": "gfDE2a7MKjA"
+  },
+  {
+    "channel": "CodeWithHarry",
+    "duration": "~14h (2 parts)",
+    "lesson": "A-03|File handling",
+    "title": "Python Tutorial For Beginners In Hindi (With Notes)",
+    "why_best": "Chapter 9: file I/O",
+    "youtube_id": "gfDE2a7MKjA"
+  },
+  {
+    "channel": "CodeWithHarry",
+    "duration": "~14h (2 parts)",
+    "lesson": "A-03|Virtual environments",
+    "title": "Python Tutorial For Beginners In Hindi (With Notes)",
+    "why_best": "Virtual environments noted in the Part 2 advanced chapters",
+    "youtube_id": "gfDE2a7MKjA"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~2h",
+    "lesson": "A-04|Classes and objects",
+    "title": "Object Oriented Programming with Python - Full Course for Beginners",
+    "why_best": "Dedicated OOP course: classes and objects from the start",
+    "youtube_id": "Ej_02ICOIgs"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~2h",
+    "lesson": "A-04|Encapsulation",
+    "title": "Object Oriented Programming with Python - Full Course for Beginners",
+    "why_best": "Dedicated OOP course: encapsulation explained with Python examples",
+    "youtube_id": "Ej_02ICOIgs"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~2h",
+    "lesson": "A-04|Inheritance",
+    "title": "Object Oriented Programming with Python - Full Course for Beginners",
+    "why_best": "Dedicated OOP course: inheritance section",
+    "youtube_id": "Ej_02ICOIgs"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~2h",
+    "lesson": "A-04|Polymorphism",
+    "title": "Object Oriented Programming with Python - Full Course for Beginners",
+    "why_best": "Dedicated OOP course: polymorphism section",
+    "youtube_id": "Ej_02ICOIgs"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~2h",
+    "lesson": "A-04|Abstraction and interfaces",
+    "title": "Object Oriented Programming with Python - Full Course for Beginners",
+    "why_best": "Dedicated OOP course: abstraction and abstract classes",
+    "youtube_id": "Ej_02ICOIgs"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~2h",
+    "lesson": "A-04|OOP in Python and Java",
+    "title": "Object Oriented Programming with Python - Full Course for Beginners",
+    "why_best": "Python OOP fully covered in this course; Java OOP is a separate language track (partial)",
+    "youtube_id": "Ej_02ICOIgs"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Arrays and linked lists",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "Full DSA course: arrays, linked lists, stacks, queues, trees, graphs, hashing, sorting, DP",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Stacks and queues",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "Stacks and queues section in the same course",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Trees and graphs",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "BST, trees and graphs sections in the same course",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Hashing",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "Hash tables section in the same course",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Sorting algorithms",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "Sorting section in the same course",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Searching algorithms",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "Binary search section in the same course",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Big-O analysis",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "Complexity analysis throughout the course",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "13h",
+    "lesson": "A-05|Dynamic programming intro",
+    "title": "Learn Algorithms and Data Structures in Python",
+    "why_best": "DP section in the same course",
+    "youtube_id": "pkYVOmU3MgA"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-06|DBMS concepts",
+    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
+    "why_best": "Single-video full DBMS syllabus: intro, ER, relational model, SQL, indexing, normalization, transactions/ACID",
+    "youtube_id": "mOj3H6gnp2w"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-06|ER modelling",
+    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
+    "why_best": "ER model section in the same one-shot video",
+    "youtube_id": "mOj3H6gnp2w"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-06|Relational model",
+    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
+    "why_best": "Relational model section in the same one-shot video",
+    "youtube_id": "mOj3H6gnp2w"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-06|Normalization (1NF–3NF)",
+    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
+    "why_best": "Normalization section in the same one-shot video",
+    "youtube_id": "mOj3H6gnp2w"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-06|Transactions and ACID",
+    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
+    "why_best": "Transactions/ACID section in the same one-shot video",
+    "youtube_id": "mOj3H6gnp2w"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-06|Indexing",
+    "title": "DBMS Complete Syllabus in One Video | All 5 Units Explained",
+    "why_best": "Indexing section in the same one-shot video",
+    "youtube_id": "mOj3H6gnp2w"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|SELECT, WHERE, ORDER BY",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "Definitive beginner SQL course; covers SELECT/WHERE/ORDER BY, GROUP BY/HAVING, joins, subqueries, schema design",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|GROUP BY and HAVING",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "GROUP BY/HAVING section in the same course",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|Joins",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "Joins section in the same course",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|Subqueries and CTEs",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "Nested queries/subqueries covered; CTEs not separately covered (partial)",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-07|Window functions",
+    "title": "Window functions & analytical SQL — Explained in Detail",
+    "why_best": "Dedicated window-functions video: OVER, PARTITION BY, frames",
+    "youtube_id": "oMu6RKLq2s0"
+  },
+  {
+    "channel": "freeCodeCamp (Mike Dane)",
+    "duration": "4h21m",
+    "lesson": "A-07|Schema design practice",
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "why_best": "ER diagrams and schema design section in the same course",
+    "youtube_id": "HXV3zeQKqGY"
+  },
+  {
+    "channel": "Drivetube",
+    "duration": "~3h",
+    "lesson": "A-08|Processes and threads",
+    "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
+    "why_best": "Single-video OS course: processes/threads, scheduling, sync, deadlocks + Banker's, memory, file systems, Linux CLI",
+    "youtube_id": "aC6w2E38eMw"
+  },
+  {
+    "channel": "Drivetube",
+    "duration": "~3h",
+    "lesson": "A-08|Scheduling algorithms",
+    "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
+    "why_best": "FCFS/SJF/priority/round-robin scheduling in the same video",
+    "youtube_id": "aC6w2E38eMw"
+  },
+  {
+    "channel": "Drivetube",
+    "duration": "~3h",
+    "lesson": "A-08|Memory management",
+    "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
+    "why_best": "Memory management section in the same video",
+    "youtube_id": "aC6w2E38eMw"
+  },
+  {
+    "channel": "Drivetube",
+    "duration": "~3h",
+    "lesson": "A-08|File systems",
+    "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
+    "why_best": "File systems section in the same video",
+    "youtube_id": "aC6w2E38eMw"
+  },
+  {
+    "channel": "Drivetube",
+    "duration": "~3h",
+    "lesson": "A-08|Deadlocks",
+    "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
+    "why_best": "Deadlocks + Banker's algorithm in the same video",
+    "youtube_id": "aC6w2E38eMw"
+  },
+  {
+    "channel": "Drivetube",
+    "duration": "~3h",
+    "lesson": "A-08|Linux processes",
+    "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
+    "why_best": "Linux CLI and processes in the same video",
+    "youtube_id": "aC6w2E38eMw"
+  },
+  {
+    "channel": "Drivetube",
+    "duration": "~3h",
+    "lesson": "A-08|OS lab exercises",
+    "title": "Operating Systems Full Course for Beginners | OS from Zero, in One Video",
+    "why_best": "Build-your-own-shell segment doubles as the lab exercise",
+    "youtube_id": "aC6w2E38eMw"
+  },
+  {
+    "channel": "studypalz",
+    "duration": "~2.5h",
+    "lesson": "A-09|OSI and TCP/IP models",
+    "title": "Computer Networks: The Only Course You Need",
+    "why_best": "Single-video CN course: OSI, TCP/IP, IP addressing, DNS/HTTP, routing, TCP/UDP",
+    "youtube_id": "1L4QxwMZtyk"
+  },
+  {
+    "channel": "studypalz",
+    "duration": "~2.5h",
+    "lesson": "A-09|IP addressing and subnetting",
+    "title": "Computer Networks: The Only Course You Need",
+    "why_best": "IP addressing section in the same video",
+    "youtube_id": "1L4QxwMZtyk"
+  },
+  {
+    "channel": "studypalz",
+    "duration": "~2.5h",
+    "lesson": "A-09|DNS and HTTP",
+    "title": "Computer Networks: The Only Course You Need",
+    "why_best": "DNS/HTTP section in the same video",
+    "youtube_id": "1L4QxwMZtyk"
+  },
+  {
+    "channel": "studypalz",
+    "duration": "~2.5h",
+    "lesson": "A-09|Network security basics",
+    "title": "Computer Networks: The Only Course You Need",
+    "why_best": "Security basics touched in the same video",
+    "youtube_id": "1L4QxwMZtyk"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-10|Number systems",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Binary/number-systems segment of CS50 Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "Neso Academy",
+    "duration": "7m",
+    "lesson": "A-10|CPU architecture",
+    "title": "Introduction to Computer Organization and Architecture (COA)",
+    "why_best": "Entry to Neso's ~18h, 96-98 lecture COA playlist covering CPU/ALU/control; course-entry assignment",
+    "youtube_id": "Ol8D69VKX2k"
+  },
+  {
+    "channel": "Neso Academy",
+    "duration": "7m",
+    "lesson": "A-10|Memory hierarchy",
+    "title": "Introduction to Computer Organization and Architecture (COA)",
+    "why_best": "Intro names memory as a functional unit; full hierarchy covered in the linked Neso COA playlist",
+    "youtube_id": "Ol8D69VKX2k"
+  },
+  {
+    "channel": "Neso Academy",
+    "duration": "7m",
+    "lesson": "A-10|Instruction sets",
+    "title": "Introduction to Computer Organization and Architecture (COA)",
+    "why_best": "Instruction sets covered in the linked Neso COA playlist; course-entry assignment",
+    "youtube_id": "Ol8D69VKX2k"
+  },
+  {
+    "channel": "Neso Academy",
+    "duration": "7m",
+    "lesson": "A-10|Cache and pipelining",
+    "title": "Introduction to Computer Organization and Architecture (COA)",
+    "why_best": "Cache and pipelining covered in the linked Neso COA playlist; course-entry assignment",
+    "youtube_id": "Ol8D69VKX2k"
+  },
+  {
+    "channel": "Neso Academy",
+    "duration": "7m",
+    "lesson": "A-10|Assembly basics",
+    "title": "Introduction to Computer Organization and Architecture (COA)",
+    "why_best": "Assembly covered in the linked Neso COA playlist; course-entry assignment",
+    "youtube_id": "Ol8D69VKX2k"
+  },
+  {
+    "channel": "True Engineer",
+    "duration": "~8.5h",
+    "lesson": "A-11|SDLC models",
+    "title": "Software Engineering One Shot",
+    "why_best": "One-shot SE course: SDLC models, SRS, UML, testing, risk, agile",
+    "youtube_id": "OJ8PedIbZmE"
+  },
+  {
+    "channel": "True Engineer",
+    "duration": "~8.5h",
+    "lesson": "A-11|Requirements gathering",
+    "title": "Software Engineering One Shot",
+    "why_best": "Requirements/SRS section in the same video",
+    "youtube_id": "OJ8PedIbZmE"
+  },
+  {
+    "channel": "True Engineer",
+    "duration": "~8.5h",
+    "lesson": "A-11|UML diagrams",
+    "title": "Software Engineering One Shot",
+    "why_best": "Use case/class/sequence/state/DFD/ER diagrams in the same video",
+    "youtube_id": "OJ8PedIbZmE"
+  },
+  {
+    "channel": "True Engineer",
+    "duration": "~8.5h",
+    "lesson": "A-11|Testing strategies",
+    "title": "Software Engineering One Shot",
+    "why_best": "Testing levels and types in the same video",
+    "youtube_id": "OJ8PedIbZmE"
+  },
+  {
+    "channel": "freeCodeCamp (Sumit Saha)",
+    "duration": "1h",
+    "lesson": "A-11|Version control workflows",
+    "title": "Git & GitHub Crash Course for Beginners",
+    "why_best": "Branches, merging, conflicts, rebase and PRs — the practical VCS workflow",
+    "youtube_id": "mAFoROnOfHs"
+  },
+  {
+    "channel": "True Engineer",
+    "duration": "~8.5h",
+    "lesson": "A-11|Agile and Scrum",
+    "title": "Software Engineering One Shot",
+    "why_best": "Agile/Scrum section in the same video",
+    "youtube_id": "OJ8PedIbZmE"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "20h",
+    "lesson": "A-12|HTML and semantic markup",
+    "title": "Web Development Full Course (20h)",
+    "why_best": "20h freeCodeCamp web-dev course: HTML/CSS, responsive, flexbox, Bootstrap, Express, Git, Vercel",
+    "youtube_id": "dX8396ZmSPk"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "20h",
+    "lesson": "A-12|CSS and layout",
+    "title": "Web Development Full Course (20h)",
+    "why_best": "CSS/layout/flexbox/Bootstrap sections in the same course",
+    "youtube_id": "dX8396ZmSPk"
+  },
+  {
+    "channel": "freeCodeCamp (Beau Carnes)",
+    "duration": "3.5h",
+    "lesson": "A-12|JavaScript fundamentals",
+    "title": "Learn JavaScript - Full Course for Beginners",
+    "why_best": "21M-view JS fundamentals course",
+    "youtube_id": "PkZNo7MFNFg"
+  },
+  {
+    "channel": "freeCodeCamp (Beau Carnes)",
+    "duration": "3.5h",
+    "lesson": "A-12|DOM and events",
+    "title": "Learn JavaScript - Full Course for Beginners",
+    "why_best": "DOM and events covered in the same JS course",
+    "youtube_id": "PkZNo7MFNFg"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "20h",
+    "lesson": "A-12|HTTP and REST basics",
+    "title": "Web Development Full Course (20h)",
+    "why_best": "HTTP/REST via Express in the same course",
+    "youtube_id": "dX8396ZmSPk"
+  },
+  {
+    "channel": "freeCodeCamp (Jovian / Aakash N S)",
+    "duration": "20h",
+    "lesson": "A-12|Building a small web app",
+    "title": "Web Development Full Course (20h)",
+    "why_best": "Full app build with deploy to Vercel in the same course",
+    "youtube_id": "dX8396ZmSPk"
+  },
+  {
+    "channel": "freeCodeCamp (Sumit Saha)",
+    "duration": "1h",
+    "lesson": "A-13|Git init, add, commit",
+    "title": "Git & GitHub Crash Course for Beginners",
+    "why_best": "2026 crash course covering the full Git/GitHub workflow in 1h",
+    "youtube_id": "mAFoROnOfHs"
+  },
+  {
+    "channel": "freeCodeCamp (Sumit Saha)",
+    "duration": "1h",
+    "lesson": "A-13|Branching and merging",
+    "title": "Git & GitHub Crash Course for Beginners",
+    "why_best": "Branching and merging in the same video",
+    "youtube_id": "mAFoROnOfHs"
+  },
+  {
+    "channel": "freeCodeCamp (Sumit Saha)",
+    "duration": "1h",
+    "lesson": "A-13|Rebasing",
+    "title": "Git & GitHub Crash Course for Beginners",
+    "why_best": "Rebase covered in the same video",
+    "youtube_id": "mAFoROnOfHs"
+  },
+  {
+    "channel": "freeCodeCamp (Sumit Saha)",
+    "duration": "1h",
+    "lesson": "A-13|Pull requests and code review",
+    "title": "Git & GitHub Crash Course for Beginners",
+    "why_best": "PR workflow in the same video",
+    "youtube_id": "mAFoROnOfHs"
+  },
+  {
+    "channel": "freeCodeCamp (Sumit Saha)",
+    "duration": "1h",
+    "lesson": "A-13|Resolving conflicts",
+    "title": "Git & GitHub Crash Course for Beginners",
+    "why_best": "Merge conflicts in the same video",
+    "youtube_id": "mAFoROnOfHs"
+  },
+  {
+    "channel": "freeCodeCamp (Sumit Saha)",
+    "duration": "1h",
+    "lesson": "A-13|GitHub workflows",
+    "title": "Git & GitHub Crash Course for Beginners",
+    "why_best": "GitHub workflows in the same video",
+    "youtube_id": "mAFoROnOfHs"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "5h",
+    "lesson": "A-14|Filesystem and permissions",
+    "title": "50 Most-Used Linux & Terminal Commands",
+    "why_best": "5h hands-on Linux commands course: filesystem/permissions, pipes, grep/sed/awk",
+    "youtube_id": "ZtqBQ68cfJc"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "5h",
+    "lesson": "A-14|Shell commands",
+    "title": "50 Most-Used Linux & Terminal Commands",
+    "why_best": "Core shell commands throughout the same course",
+    "youtube_id": "ZtqBQ68cfJc"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "5h",
+    "lesson": "A-14|Pipes and redirection",
+    "title": "50 Most-Used Linux & Terminal Commands",
+    "why_best": "Pipes/redirection section in the same course",
+    "youtube_id": "ZtqBQ68cfJc"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "5h",
+    "lesson": "A-14|Text processing (grep, sed, awk)",
+    "title": "50 Most-Used Linux & Terminal Commands",
+    "why_best": "grep/sed/awk section in the same course",
+    "youtube_id": "ZtqBQ68cfJc"
+  },
+  {
+    "channel": "n/a (title verified in search result)",
+    "duration": null,
+    "lesson": "A-14|SSH and remote servers",
+    "title": "Linux Command Line Tutorial for Beginners - Full Course (Part 1)",
+    "why_best": "Full Linux CLI course covering SSH and remote servers",
+    "youtube_id": "YbixL2pA1cI"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-15|Decomposition",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Computational thinking: decomposition, abstraction, algorithms in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-15|Pattern recognition",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Pattern recognition via algorithms in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-15|Abstraction",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Abstraction introduced explicitly in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-15|Algorithmic thinking",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Algorithmic thinking is the core of Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "freeCodeCamp",
+    "duration": "~26h",
+    "lesson": "A-15|Pseudocode and flowcharts",
+    "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+    "why_best": "Pseudocode segment in Lecture 0 (00:00) in the freeCodeCamp upload of the same David Malan lecture — embeddable copy; the CS50-channel upload blocks embedding",
+    "youtube_id": "LfaMVlDaQ24"
+  },
+  {
+    "channel": "NPTEL",
+    "duration": null,
+    "lesson": "B-01|Sets and logic",
+    "title": "Set Theory (Discrete Mathematics)",
+    "why_best": "NPTEL set-theory lecture, authoritative and exam-aligned",
+    "youtube_id": "9AUCdsmBGmA"
+  },
+  {
+    "channel": "NPTEL",
+    "duration": null,
+    "lesson": "B-01|Functions and relations",
+    "title": "Functions (Discrete Mathematics)",
+    "why_best": "NPTEL functions lecture",
+    "youtube_id": "7cTWea9YAJE"
+  },
+  {
+    "channel": "freeCodeCamp (Lunar Tech / Tatev Aslanyan)",
+    "duration": null,
+    "lesson": "B-01|Matrices intro",
+    "title": "Linear Algebra for Machine Learning",
+    "why_best": "Matrices section from ~05:20 in this ML-focused linear algebra course",
+    "youtube_id": "QCPJ0VdpM00"
+  },
+  {
+    "channel": "freeCodeCamp (Karol Kurek)",
+    "duration": "9h",
+    "lesson": "B-01|Modular arithmetic",
+    "title": "Discrete Mathematics",
+    "why_best": "Number-theory sections incl. Chinese remainder theorem (stretch — modular arithmetic is inside, not the headline)",
+    "youtube_id": "G9JxuWk7BDA"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": null,
+    "lesson": "B-02|Vectors and vector spaces",
+    "title": "Vectors | Essence of Linear Algebra, chapter 1",
+    "why_best": "Best visual introduction to vectors anywhere",
+    "youtube_id": "fNk_zzaMoSs"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": null,
+    "lesson": "B-02|Matrices and matrix multiplication",
+    "title": "Matrix multiplication as composition | Essence of Linear Algebra, chapter 4",
+    "why_best": "Definitive visual explanation of matrix multiplication",
+    "youtube_id": "XkY2DOUCWMU"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": null,
+    "lesson": "B-02|Determinants",
+    "title": "The determinant | Essence of Linear Algebra, chapter 6",
+    "why_best": "Geometric intuition for determinants",
+    "youtube_id": "Ip3X9LOh2dk"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": null,
+    "lesson": "B-02|Eigenvalues and eigenvectors",
+    "title": "Eigenvectors and eigenvalues | Essence of Linear Algebra, chapter 14",
+    "why_best": "Best visual treatment of eigenvectors/eigenvalues",
+    "youtube_id": "PFDu9oVAE-g"
+  },
+  {
+    "channel": "Steve Brunton",
+    "duration": null,
+    "lesson": "B-02|Singular Value Decomposition",
+    "title": "Singular Value Decomposition (SVD): Overview",
+    "why_best": "Clearest SVD overview; also underpins B-10 PCA maths",
+    "youtube_id": "gXbThCXjZFM"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "10:58",
+    "lesson": "B-02|Linear transformations",
+    "title": "Linear transformations and matrices | Essence of Linear Algebra, chapter 3",
+    "why_best": "6.8M-view visual classic on linear transformations",
+    "youtube_id": "kYB8IZa5AuE"
+  },
+  {
+    "channel": "freeCodeCamp (Lunar Tech / Tatev Aslanyan)",
+    "duration": null,
+    "lesson": "B-02|Applications in ML",
+    "title": "Linear Algebra for Machine Learning",
+    "why_best": "Linear algebra taught explicitly through ML applications",
+    "youtube_id": "QCPJ0VdpM00"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": null,
+    "lesson": "B-03|Limits and continuity",
+    "title": "The paradox of the derivative | Essence of Calculus, chapter 2",
+    "why_best": "Derivative defined as a limit — the concept that makes limits click",
+    "youtube_id": "9vKqVkMQHKk"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": null,
+    "lesson": "B-03|Derivatives and rules",
+    "title": "The paradox of the derivative | Essence of Calculus, chapter 2",
+    "why_best": "Derivative rules motivated visually in the same chapter",
+    "youtube_id": "9vKqVkMQHKk"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "20m",
+    "lesson": "B-03|Partial derivatives",
+    "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
+    "why_best": "Partial derivatives and gradients explained via gradient descent",
+    "youtube_id": "IHZwWFHWa-w"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "20m",
+    "lesson": "B-03|Gradients and Jacobians",
+    "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
+    "why_best": "Gradients as the core idea of the video",
+    "youtube_id": "IHZwWFHWa-w"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": null,
+    "lesson": "B-03|Integrals",
+    "title": "Essence of Calculus (preview/intro)",
+    "why_best": "Derives circle area via integration — the intuition behind integrals",
+    "youtube_id": "WUvTyaaNkzM"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "20m",
+    "lesson": "B-03|Chain rule in neural networks",
+    "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
+    "why_best": "Brief backprop intro links chain rule to neural nets (partial — dedicated DL ch. 3 not separately verified)",
+    "youtube_id": "IHZwWFHWa-w"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "~15m",
+    "lesson": "B-04|Conditional probability",
+    "title": "Bayes theorem, the geometry of changing beliefs",
+    "why_best": "5.8M-view visual Bayes/conditional-probability classic",
+    "youtube_id": "HZGCoVF3YvM"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "~15m",
+    "lesson": "B-04|Bayes theorem",
+    "title": "Bayes theorem, the geometry of changing beliefs",
+    "why_best": "Bayes theorem is the video's subject",
+    "youtube_id": "HZGCoVF3YvM"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": null,
+    "lesson": "B-04|Random variables",
+    "title": "What is a statistical distribution? (StatQuest distributions intro)",
+    "why_best": "StatQuest intro to distributions and random variables",
+    "youtube_id": "oI3hZJqXJuc"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": "13m39s",
+    "lesson": "B-04|Expectation and variance",
+    "title": "Expected Values, Main Ideas!!!",
+    "why_best": "Betting-scenario derivation of expected value; variance not covered (partial)",
+    "youtube_id": "KLs_7b7SKi4"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": "5:12",
+    "lesson": "B-04|Common distributions",
+    "title": "The Normal Distribution, Clearly Explained!!!",
+    "why_best": "The most common distribution, explained in 5 minutes",
+    "youtube_id": "rzFX5NWojp0"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": "3:41",
+    "lesson": "B-05|Visualising distributions",
+    "title": "Histograms, Clearly Explained",
+    "why_best": "Binning/histogram intuition in under 4 minutes",
+    "youtube_id": "qBigTkBLU6g"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": "~8m",
+    "lesson": "B-06|Sampling distributions",
+    "title": "The Central Limit Theorem, Clearly Explained!!!",
+    "why_best": "Sampling distributions are the setup for the CLT",
+    "youtube_id": "YAlJCEDH2uY"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": "~8m",
+    "lesson": "B-06|Central Limit Theorem",
+    "title": "The Central Limit Theorem, Clearly Explained!!!",
+    "why_best": "The CLT is the video's subject",
+    "youtube_id": "YAlJCEDH2uY"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": null,
+    "lesson": "B-06|Hypothesis testing",
+    "title": "p-values: What they are and how to interpret them",
+    "why_best": "p-values explained in the hypothesis-testing context",
+    "youtube_id": "vemZtEM63GY"
+  },
+  {
+    "channel": "StatQuest",
+    "duration": null,
+    "lesson": "B-06|p-values",
+    "title": "p-values: What they are and how to interpret them",
+    "why_best": "p-values are the video's subject",
+    "youtube_id": "vemZtEM63GY"
+  },
+  {
+    "channel": "NPTEL",
+    "duration": null,
+    "lesson": "B-07|Logic and proofs",
+    "title": "Propositional Logic (Discrete Mathematics)",
+    "why_best": "NPTEL propositional-logic lecture",
+    "youtube_id": "xlUFkMKSB3Y"
+  },
+  {
+    "channel": "NPTEL",
+    "duration": null,
+    "lesson": "B-07|Sets and combinatorics",
+    "title": "Set Theory (Discrete Mathematics)",
+    "why_best": "Sets half via NPTEL set theory; combinatorics half via Dsi7x-A89Mw (permutations and combinations)",
+    "youtube_id": "9AUCdsmBGmA"
+  },
+  {
+    "channel": "NPTEL",
+    "duration": null,
+    "lesson": "B-07|Graph theory",
+    "title": "Graphs (Discrete Mathematics)",
+    "why_best": "NPTEL graph-theory lecture",
+    "youtube_id": "RMLR2JHHeWo"
+  },
+  {
+    "channel": "NPTEL",
+    "duration": null,
+    "lesson": "B-07|Recurrence relations",
+    "title": "Recurrence Relations (Discrete Mathematics)",
+    "why_best": "NPTEL recurrence-relations lecture",
+    "youtube_id": "qvw1GX93JSY"
+  },
+  {
+    "channel": "NPTEL",
+    "duration": null,
+    "lesson": "B-07|Counting principles",
+    "title": "Permutations and combinations (Discrete Mathematics)",
+    "why_best": "NPTEL permutations/combinations lecture",
+    "youtube_id": "Dsi7x-A89Mw"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "20m",
+    "lesson": "B-08|Gradient descent",
+    "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
+    "why_best": "The standard visual explanation of gradient descent",
+    "youtube_id": "IHZwWFHWa-w"
+  },
+  {
+    "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
+    "duration": null,
+    "lesson": "B-09|Floating point and error",
+    "title": "Numerical Methods — course introduction",
+    "why_best": "Course-entry assignment: NPTEL Numerical Methods syllabus covers errors, linear systems, roots, numerical differentiation/integration",
+    "youtube_id": "TWAN_T66Cps"
+  },
+  {
+    "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
+    "duration": null,
+    "lesson": "B-09|Solving linear systems",
+    "title": "Numerical Methods — course introduction",
+    "why_best": "Linear systems covered in the NPTEL Numerical Methods course; course-entry assignment",
+    "youtube_id": "TWAN_T66Cps"
+  },
+  {
+    "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
+    "duration": null,
+    "lesson": "B-09|Numerical differentiation",
+    "title": "Numerical Methods — course introduction",
+    "why_best": "Numerical differentiation covered in the NPTEL Numerical Methods course; course-entry assignment",
+    "youtube_id": "TWAN_T66Cps"
+  },
+  {
+    "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
+    "duration": null,
+    "lesson": "B-09|Numerical integration",
+    "title": "Numerical Methods — course introduction",
+    "why_best": "Numerical integration covered in the NPTEL Numerical Methods course; course-entry assignment",
+    "youtube_id": "TWAN_T66Cps"
+  },
+  {
+    "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
+    "duration": null,
+    "lesson": "B-09|Root finding",
+    "title": "Numerical Methods — course introduction",
+    "why_best": "Roots of nonlinear equations covered in the NPTEL Numerical Methods course; course-entry assignment",
+    "youtube_id": "TWAN_T66Cps"
+  },
+  {
+    "channel": "NPTEL (IIT Roorkee, Ameeya Kumar Nayak)",
+    "duration": null,
+    "lesson": "B-09|Numerical stability",
+    "title": "Numerical Methods — course introduction",
+    "why_best": "Errors/stability covered in the NPTEL Numerical Methods course; course-entry assignment",
+    "youtube_id": "TWAN_T66Cps"
+  },
+  {
+    "channel": "3Blue1Brown",
+    "duration": "20m",
+    "lesson": "B-10|Loss functions as optimisation",
+    "title": "Gradient descent, how neural networks learn | Deep Learning, chapter 2",
+    "why_best": "Cost function minimized by gradient descent — loss as optimisation in action",
+    "youtube_id": "IHZwWFHWa-w"
+  },
+  {
+    "channel": "Steve Brunton",
+    "duration": null,
+    "lesson": "B-10|PCA maths",
+    "title": "Singular Value Decomposition (SVD): Overview",
+    "why_best": "SVD is the maths under PCA; direct PCA video not separately verified (partial)",
+    "youtube_id": "gXbThCXjZFM"
+  }
 ]
