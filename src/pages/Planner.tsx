@@ -281,7 +281,7 @@ export default function PlannerPage() {
           <Card>
             <SectionTitle title="What to study next" sub="Priority engine: P1 degree/CS, P2 Python/maths/stats/SQL/DS, P3 ML/DL, P4 AI Eng/GenAI, P5 Cloud/DE/MLOps, P6 research — weak topics and overdue work first within each level." />
             {recommendations.length === 0 ? (
-              <EmptyState title="Everything is done" body="All 816 lessons are complete or mastered, no revisions due, no open tasks. Add a task or start a course to get recommendations." />
+              <EmptyState title="Everything is done" body="All 974 lessons are complete or mastered, no revisions due, no open tasks. Add a task or start a course to get recommendations." />
             ) : (
               <ul className="space-y-2">
                 {recommendations.slice(0, 15).map((rec) => (

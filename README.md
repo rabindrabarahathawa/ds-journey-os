@@ -15,7 +15,7 @@ A complete learning operating system with 19 sections:
 |---|---|
 | Dashboard | Today's overview, continue learning, recommendations from real records, priority engine, career timeline |
 | My Degree | Semester subjects, marks, attendance, assignments — mapped to curriculum tracks (never assumed = syllabus) |
-| Curriculum | 9 tracks (A–I), 175 courses, 816 lessons |
+| Curriculum | 9 tracks (A–I), 197 courses, 974 lessons |
 | Courses | Per-course pages: lessons, status, evidence-based mastery, prerequisites, resources |
 | Learning Roadmap | Dependency chains + visual map, what unlocks what, prerequisite warnings (with override) |
 | AI Engineering | Track F — the primary specialization (56 courses: foundations, GenAI, RAG, agents, production, safety) |
@@ -63,7 +63,7 @@ See **[DEPLOY.md](DEPLOY.md)** — Supabase project + migrations, Cloudflare Pag
 
 ```
 src/
-  data/curriculum.ts     # all 9 tracks / 175 courses / 816 lessons (single source of truth)
+  data/curriculum.ts     # all 9 tracks / 197 courses / 974 lessons (single source of truth)
   lib/supabase.ts        # Supabase client (anon key only, never service-role)
   lib/store.tsx          # data layer: Supabase write-through + labelled local cache
   lib/utils.ts           # mastery rules, spaced repetition, progress maths

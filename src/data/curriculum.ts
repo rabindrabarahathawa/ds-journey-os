@@ -55,7 +55,13 @@ const trackA: Track = {
     ['Git and GitHub', ['Git init, add, commit', 'Branching and merging', 'Rebasing', 'Pull requests and code review', 'Resolving conflicts', 'GitHub workflows']],
     ['Linux and Command Line', ['Filesystem and permissions', 'Shell commands', 'Pipes and redirection', 'Text processing (grep, sed, awk)', 'SSH and remote servers', 'Bash scripting']],
     ['Problem Solving and Computational Thinking', ['Decomposition', 'Pattern recognition', 'Abstraction', 'Algorithmic thinking', 'Pseudocode and flowcharts', 'Timed problem practice']],
-  ], 'A', 'Beginner', 30, 1, (i) => (i === 0 ? [] : i <= 3 ? ['A-01'] : i === 4 ? ['A-03', 'A-04'] : ['A-01', 'A-03']), D, O),
+  ], 'A', 'Beginner', 30, 1, (i) => (i === 0 ? [] : i <= 3 ? ['A-01'] : i === 4 ? ['A-03', 'A-04'] : ['A-01', 'A-03']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("A-16", "A", "Advanced DBMS & Distributed Databases", D("Advanced DBMS & Distributed Databases"), 'Advanced', 30, 1, ['A-01', 'A-03'], O("Advanced DBMS & Distributed Databases"), ["Relational algebra, relational calculus and query execution plans", "Advanced normalization: BCNF, 4NF and 5NF", "Transactions: serializability, locking, MVCC and isolation levels", "Database recovery: write-ahead logging, checkpoints and crash recovery", "Advanced indexing: B+ trees, hash indexes and LSM trees", "Distributed databases: replication, sharding and consistency", "NoSQL models: document, key-value, column-family and graph databases", "PostgreSQL internals and query tuning with EXPLAIN ANALYZE"]),
+    mk("A-17", "A", "Advanced Computer Architecture", D("Advanced Computer Architecture"), 'Advanced', 30, 1, ['A-01', 'A-03'], O("Advanced Computer Architecture"), ["CPU datapath, control unit and micro-operations", "Hardwired versus microprogrammed control", "Instruction set architecture: RISC, CISC and extensions", "Pipeline design, data hazards, control hazards and forwarding", "Cache coherence, memory consistency and cache protocols", "Virtual memory, TLBs and address translation", "Multicore processors, SIMD and parallel architectures", "CPU performance: CPI, speedup, Amdahl's law and benchmarking"]),
+    mk("A-18", "A", "Cybersecurity & Secure Computing", D("Cybersecurity & Secure Computing"), 'Advanced', 30, 1, ['A-01', 'A-03'], O("Cybersecurity & Secure Computing"), ["Security fundamentals: CIA triad, threat modelling and attack surfaces", "Cryptography: symmetric, asymmetric, hashing and digital signatures", "Authentication, authorization, IAM and secure protocols", "Web application security and OWASP Top 10", "Operating-system and network hardening", "Secure coding, dependency risks and secrets management", "Privacy engineering, incident response and security auditing"]),
+    mk("A-19", "A", "Distributed Systems Fundamentals", D("Distributed Systems Fundamentals"), 'Advanced', 30, 1, ['A-01', 'A-03'], O("Distributed Systems Fundamentals"), ["Distributed system models, goals and failure modes", "Clocks, ordering, timeouts and failure detection", "Consistency models and CAP theorem", "Consensus fundamentals: Paxos and Raft", "Replication, partitioning and fault tolerance", "Distributed transactions and sagas", "Microservices communication, service discovery and resilience"]),
+  ]),
 }
 
 /* ---------------- TRACK B — Mathematics for AI and Data Science ---------------- */
@@ -74,7 +80,12 @@ const trackB: Track = {
     ['Optimization Techniques', ['Convex functions', 'Gradient descent', 'Stochastic gradient descent', 'Learning rates and momentum', 'Constrained optimization', 'Lagrange multipliers']],
     ['Numerical Methods', ['Floating point and error', 'Solving linear systems', 'Numerical differentiation', 'Numerical integration', 'Root finding', 'Numerical stability']],
     ['Mathematical Foundations of Machine Learning', ['Loss functions as optimisation', 'Regularisation maths', 'Bias–variance tradeoff', 'PCA maths', 'Kernel methods', 'Information theory basics']],
-  ], 'B', 'Intermediate', 35, 2, (i) => (i === 0 ? [] : i === 1 ? ['B-01'] : i === 2 ? ['B-01'] : ['B-01', 'B-02']), D, O),
+  ], 'B', 'Intermediate', 35, 2, (i) => (i === 0 ? [] : i === 1 ? ['B-01'] : i === 2 ? ['B-01'] : ['B-01', 'B-02']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("B-11", "B", "Bayesian Statistics & Probabilistic Modelling", D("Bayesian Statistics & Probabilistic Modelling"), 'Advanced', 35, 2, ['B-01', 'B-02'], O("Bayesian Statistics & Probabilistic Modelling"), ["Joint, marginal and conditional probability distributions", "Bayesian inference: priors, likelihoods and posteriors", "Conjugate priors and posterior predictive distributions", "Maximum likelihood estimation versus maximum a posteriori estimation", "Bayesian linear regression and uncertainty intervals", "Monte Carlo methods and MCMC fundamentals", "Bayesian model comparison and uncertainty communication"]),
+    mk("B-12", "B", "Time Series Analysis & Forecasting", D("Time Series Analysis & Forecasting"), 'Advanced', 35, 2, ['B-01', 'B-02'], O("Time Series Analysis & Forecasting"), ["Trend, seasonality, cycles and stationarity", "Autocorrelation, partial autocorrelation and lag features", "Time-series decomposition and transformations", "AR, MA, ARMA, ARIMA and seasonal ARIMA", "Exponential smoothing and state-space models", "Forecast validation, rolling backtests and error metrics", "Modern forecasting with Prophet and machine-learning models"]),
+    mk("B-13", "B", "Causal Inference & Experimentation", D("Causal Inference & Experimentation"), 'Advanced', 35, 2, ['B-01', 'B-02'], O("Causal Inference & Experimentation"), ["Causal questions, potential outcomes and causal graphs", "Directed acyclic graphs, confounding and selection bias", "Randomized controlled experiments and A/B testing", "Power analysis, sample-size calculation and test duration", "Difference-in-differences and regression discontinuity", "Propensity scores, matching and inverse probability weighting", "Uplift modelling and causal machine learning"]),
+  ]),
 }
 
 /* ---------------- TRACK C — Data Science Core ---------------- */
@@ -100,7 +111,10 @@ const trackC: Track = {
     ['Business Intelligence', ['KPIs and metrics', 'Metric definitions', 'BI workflow', 'Stakeholder questions', 'BI case study']],
     ['Power BI or Tableau', ['Connecting data', 'Data modelling', 'DAX basics / calculated fields', 'Dashboard design', 'Publishing and sharing']],
     ['Data Ethics and Privacy', ['Bias in data', 'Privacy principles', 'Anonymisation', 'Consent and licensing', 'Responsible reporting']],
-  ], 'C', 'Intermediate', 32, 2, (i) => (i === 0 ? [] : i === 1 ? ['A-03'] : i === 2 ? ['C-02'] : i === 3 ? ['C-02', 'C-03'] : ['C-02', 'C-04']), D, O),
+  ], 'C', 'Intermediate', 32, 2, (i) => (i === 0 ? [] : i === 1 ? ['A-03'] : i === 2 ? ['C-02'] : i === 3 ? ['C-02', 'C-03'] : ['C-02', 'C-04']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("C-18", "C", "Data Acquisition, APIs & Web Scraping", D("Data Acquisition, APIs & Web Scraping"), 'Advanced', 32, 2, ['C-02', 'C-04'], O("Data Acquisition, APIs & Web Scraping"), ["Data sourcing, API fundamentals, pagination and authentication", "HTML parsing and extraction with Beautiful Soup", "Production crawling with Scrapy", "Rate limits, robots.txt, terms of service and ethical scraping", "Incremental ingestion, streaming sources and change detection", "Data provenance, validation and source reliability"]),
+  ]),
 }
 
 /* ---------------- TRACK D — Machine Learning ---------------- */
@@ -127,7 +141,12 @@ const trackD: Track = {
     ['Scikit-learn', ['Estimators and pipelines', 'Preprocessing in pipelines', 'Column transformers', 'Persisting models']],
     ['Model Interpretability', ['Feature importance', 'SHAP', 'LIME', 'Partial dependence', 'Explaining to stakeholders']],
     ['ML Projects', ['House price prediction', 'Customer churn prediction', 'Fraud detection', 'End-to-end ML project']],
-  ], 'D', 'Intermediate', 35, 3, (i) => (i === 0 ? ['C-04', 'B-04'] : i < 3 ? ['D-01'] : ['D-01', 'D-02']), D, O),
+  ], 'D', 'Intermediate', 35, 3, (i) => (i === 0 ? ['C-04', 'B-04'] : i < 3 ? ['D-01'] : ['D-01', 'D-02']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("D-19", "D", "Recommender Systems", D("Recommender Systems"), 'Advanced', 35, 3, ['D-01', 'D-02'], O("Recommender Systems"), ["Recommendation problem types and ranking objectives", "Content-based filtering and feature representations", "Collaborative filtering: user-based and item-based methods", "Matrix factorization and implicit feedback", "Hybrid recommenders and cold-start strategies", "Ranking metrics: MAP, NDCG, Recall@K and MRR", "Recommendation serving, experimentation and feedback loops"]),
+    mk("D-20", "D", "Anomaly Detection", D("Anomaly Detection"), 'Advanced', 35, 3, ['D-01', 'D-02'], O("Anomaly Detection"), ["Anomaly types, contamination and evaluation challenges", "Statistical and distance-based anomaly detection", "Isolation Forest and random-cut methods", "One-Class SVM and Local Outlier Factor", "Autoencoder-based anomaly detection", "Imbalanced anomaly evaluation, alert thresholds and case studies"]),
+    mk("D-21", "D", "Reinforcement Learning", D("Reinforcement Learning"), 'Advanced', 35, 3, ['D-01', 'D-02'], O("Reinforcement Learning"), ["Markov decision processes and reward design", "Bellman equations, value functions and policies", "Dynamic programming and policy evaluation", "Monte Carlo methods and temporal-difference learning", "Q-learning, SARSA and exploration strategies", "Deep Q-networks and experience replay", "Policy gradients, actor-critic and PPO overview", "RL evaluation, reward hacking and safety considerations"]),
+  ]),
 }
 
 /* ---------------- TRACK E — Deep Learning ---------------- */
@@ -152,7 +171,11 @@ const trackE: Track = {
     ['Model Training and Evaluation', ['Overfitting in DL', 'Regularisation', 'Early stopping', 'Checkpointing', 'Evaluation metrics']],
     ['GPU Computing', ['CUDA basics', 'Mixed precision', 'Batch sizing', 'Profiling training']],
     ['Deep Learning Projects', ['Handwritten digit recognition', 'Image classification', 'Text classification', 'End-to-end DL project']],
-  ], 'E', 'Advanced', 40, 3, (i) => (i === 0 ? ['D-01', 'B-02', 'B-03'] : ['E-01']), D, O),
+  ], 'E', 'Advanced', 40, 3, (i) => (i === 0 ? ['D-01', 'B-02', 'B-03'] : ['E-01']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("E-17", "E", "Generative Deep Learning", D("Generative Deep Learning"), 'Advanced', 40, 3, ['E-01'], O("Generative Deep Learning"), ["Autoencoders, latent spaces and variational autoencoders", "Generative adversarial networks and training dynamics", "Diffusion models: forward process, reverse process and sampling", "Latent diffusion and conditioning", "Generative model evaluation and human preference", "Training stability, mode collapse and debugging", "Fine-tuning and adapting generative models", "Deployment, safety filters and responsible generation"]),
+    mk("E-18", "E", "Graph Neural Networks", D("Graph Neural Networks"), 'Advanced', 40, 3, ['E-01'], O("Graph Neural Networks"), ["Graph data structures, node features and graph tasks", "Message passing and neighbourhood aggregation", "Graph Convolutional Networks", "Graph Attention Networks", "GraphSAGE and inductive learning", "Node, edge and graph embeddings", "Graph ML applications and evaluation"]),
+  ]),
 }
 
 /* ---------------- TRACK F — AI Engineering (PRIMARY SPECIALIZATION) ---------------- */
@@ -223,7 +246,12 @@ const trackF: Track = {
     ['Data Privacy', ['PII in prompts', 'Data retention', 'Regional regulations', 'Privacy-preserving design']],
     ['Responsible AI', ['Bias and fairness', 'Transparency', 'User consent', 'Responsible AI checklists']],
     ['AI Governance', ['Model inventories', 'Risk assessment', 'Audit trails', 'Governance frameworks']],
-  ], 'F', 'Advanced', 30, 4, (i) => (i === 0 ? ['A-03', 'D-01'] : i < 8 ? ['F-01'] : i < 18 ? ['F-01', 'E-11'] : i < 27 ? ['F-10', 'F-12'] : i < 36 ? ['F-01', 'F-07'] : i < 48 ? ['F-01', 'F-08'] : ['F-01', 'F-10']), D, O),
+  ], 'F', 'Advanced', 30, 4, (i) => (i === 0 ? ['A-03', 'D-01'] : i < 8 ? ['F-01'] : i < 18 ? ['F-01', 'E-11'] : i < 27 ? ['F-10', 'F-12'] : i < 36 ? ['F-01', 'F-07'] : i < 48 ? ['F-01', 'F-08'] : ['F-01', 'F-10']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("F-57", "F", "Model Context Protocol & AI Tool Ecosystems", D("Model Context Protocol & AI Tool Ecosystems"), 'Advanced', 30, 4, ['F-01', 'F-10'], O("Model Context Protocol & AI Tool Ecosystems"), ["MCP architecture: hosts, clients and servers", "MCP primitives: tools, resources and prompts", "Transport, connection lifecycle and authentication", "Tool discovery, schemas and structured results", "MCP security, permissions and human approval", "Connecting LLM applications to MCP servers", "Building, testing and deploying an MCP server"]),
+    mk("F-58", "F", "Advanced RAG & Graph RAG", D("Advanced RAG & Graph RAG"), 'Advanced', 30, 4, ['F-01', 'F-10'], O("Advanced RAG & Graph RAG"), ["Query rewriting, expansion and routing", "Multi-query retrieval and query decomposition", "Parent-child, hierarchical and contextual retrieval", "Knowledge graphs and Graph RAG architecture", "Agentic RAG and iterative retrieval", "Multimodal RAG for PDFs, tables, images and audio", "Advanced RAG evaluation, tracing and error analysis", "Production RAG: freshness, access control and reliability"]),
+    mk("F-59", "F", "Multimodal & Real-Time Voice AI", D("Multimodal & Real-Time Voice AI"), 'Advanced', 30, 4, ['F-01', 'F-10'], O("Multimodal & Real-Time Voice AI"), ["Multimodal model inputs, outputs and message formats", "Vision-language models and image understanding", "Speech recognition and streaming transcription", "Text-to-speech, voice design and speech generation", "Real-time audio streaming, turn-taking and session state", "Interruptions, latency budgets and conversational orchestration", "Multimodal evaluation, privacy and safety"]),
+  ]),
 }
 
 /* ---------------- TRACK G — Data Engineering ---------------- */
@@ -245,7 +273,11 @@ const trackG: Track = {
     ['Data Quality', ['Quality dimensions', 'Validation checks', 'Great Expectations', 'Quality monitoring']],
     ['Pipeline Monitoring', ['Pipeline metrics', 'Alerting', 'Lineage', 'Incident handling']],
     ['Distributed Data Processing', ['Distributed concepts', 'Partitioning strategies', 'Fault tolerance', 'Scaling pipelines']],
-  ], 'G', 'Advanced', 35, 5, (i) => (i === 0 ? ['A-07', 'C-04'] : ['G-01']), D, O),
+  ], 'G', 'Advanced', 35, 5, (i) => (i === 0 ? ['A-07', 'C-04'] : ['G-01']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("G-14", "G", "Streaming Data Systems & Apache Flink", D("Streaming Data Systems & Apache Flink"), 'Advanced', 35, 5, ['G-01'], O("Streaming Data Systems & Apache Flink"), ["Kafka architecture, topics, partitions and consumer groups", "Stream processing concepts and window operations", "Event time, processing time and watermarks", "Apache Flink architecture and DataStream API", "Stateful processing, checkpoints and savepoints", "Delivery semantics, idempotency and exactly-once processing", "Streaming pipeline deployment, monitoring and recovery"]),
+    mk("G-15", "G", "Data Governance, Contracts & Change Data Capture", D("Data Governance, Contracts & Change Data Capture"), 'Advanced', 35, 5, ['G-01'], O("Data Governance, Contracts & Change Data Capture"), ["Data contracts, schema evolution and compatibility", "Change data capture fundamentals and implementation patterns", "Schema registries and event schema management", "Data catalogues, metadata management and lineage", "Data governance, ownership, access control and retention", "Data quality SLAs, observability and incident workflows", "Reverse ETL and operational analytics"]),
+  ]),
 }
 
 /* ---------------- TRACK H — Cloud and MLOps ---------------- */
@@ -270,7 +302,10 @@ const trackH: Track = {
     ['Model Retraining', ['Retraining triggers', 'Automated retraining', 'Validation gates', 'Retraining practice']],
     ['MLOps Pipelines', ['End-to-end MLOps', 'CI/CD for ML', 'Feature stores', 'MLOps case study']],
     ['Production ML Systems', ['Designing production ML', 'Reliability', 'Cost management', 'Production ML review']],
-  ], 'H', 'Advanced', 35, 5, (i) => (i === 0 ? [] : i === 1 ? ['H-01'] : ['H-01', 'F-38']), D, O),
+  ], 'H', 'Advanced', 35, 5, (i) => (i === 0 ? [] : i === 1 ? ['H-01'] : ['H-01', 'F-38']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("H-17", "H", "Infrastructure as Code & Cloud Security", D("Infrastructure as Code & Cloud Security"), 'Advanced', 35, 5, ['H-01', 'F-38'], O("Infrastructure as Code & Cloud Security"), ["Infrastructure as Code principles and Terraform workflow", "Terraform state, providers, modules and workspaces", "Reusable modules, remote state and environment promotion", "Cloud IAM, least privilege and workload identities", "Secrets management, KMS and encryption", "VPCs, network segmentation and private service access", "Cloud security monitoring, policy checks and compliance"]),
+  ]),
 }
 
 /* ---------------- TRACK I — Advanced AI and Research ---------------- */
@@ -293,7 +328,12 @@ const trackI: Track = {
     ['Reproducing Research Results', ['Reproduction workflow', 'Matching baselines', 'Reporting differences', 'Reproduction project']],
     ['Experimental Design', ['Hypotheses', 'Controls', 'Ablations', 'Statistical rigour']],
     ['Advanced AI System Design', ['Designing large AI systems', 'Tradeoffs', 'System design interviews', 'Capstone design']],
-  ], 'I', 'Advanced', 40, 6, (i) => (i === 0 ? ['E-11', 'F-11'] : ['I-01']), D, O),
+  ], 'I', 'Advanced', 40, 6, (i) => (i === 0 ? ['E-11', 'F-11'] : ['I-01']), D, O).concat([
+  // Advanced additions (2026-12-10) — from founder CSV; videos pending human curation.
+    mk("I-15", "I", "Alignment & Preference Optimization", D("Alignment & Preference Optimization"), 'Advanced', 40, 6, ['I-01'], O("Alignment & Preference Optimization"), ["Instruction tuning and supervised fine-tuning", "Preference datasets, ranking and data quality", "RLHF pipeline and reward modelling", "Reward model evaluation and failure modes", "PPO concepts for language-model alignment", "Direct Preference Optimization and variants", "RLAIF, constitutional methods and synthetic preferences", "Alignment evaluation, robustness and limitations"]),
+    mk("I-16", "I", "Federated Learning & Privacy-Preserving ML", D("Federated Learning & Privacy-Preserving ML"), 'Advanced', 40, 6, ['I-01'], O("Federated Learning & Privacy-Preserving ML"), ["Federated learning architecture and threat models", "Federated averaging and client orchestration", "Non-IID data, client drift and communication efficiency", "Differential privacy and privacy budgets", "Secure aggregation and cryptographic protection", "Federated evaluation and deployment monitoring", "Privacy risks, trade-offs and responsible deployment"]),
+    mk("I-17", "I", "AI Safety, Red Teaming & Robustness", D("AI Safety, Red Teaming & Robustness"), 'Advanced', 40, 6, ['I-01'], O("AI Safety, Red Teaming & Robustness"), ["AI safety concepts, threat modelling and risk taxonomy", "Adversarial machine learning and robustness testing", "Jailbreaks, prompt attacks and indirect prompt injection", "Data poisoning, model supply-chain and backdoor risks", "Model behaviour evaluation and red-team test design", "Mitigations, guardrails and layered defence", "Continuous safety monitoring and incident response"]),
+  ]),
 }
 
 export const TRACKS: Track[] = [trackA, trackB, trackC, trackD, trackE, trackF, trackG, trackH, trackI]

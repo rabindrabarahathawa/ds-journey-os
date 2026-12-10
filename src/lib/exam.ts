@@ -143,7 +143,7 @@ export function questionsForTrack(trackId: string): BankQuestion[] {
   return ALL_COURSES.filter((c) => c.track === trackId).flatMap((c) => questionsForCourse(c.id))
 }
 
-/** Whole bank, generated deterministically. 816 lessons x 4 = 3,264 questions. */
+/** Whole bank, generated deterministically. 974 lessons x 4 = 3,896 questions. */
 export function buildQuestionBank(): BankQuestion[] {
   return ALL_COURSES.flatMap((c) => questionsForCourse(c.id))
 }

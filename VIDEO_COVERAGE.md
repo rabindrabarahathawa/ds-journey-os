@@ -6,9 +6,38 @@ search result. No ID was invented.
 
 ## Totals
 
-- **Covered: 742 / 816 lessons (91%)**
-- **Pending: 74 lessons** — no verified best video found yet. The app shows
+- **Covered: 747 / 974 lessons (77%)**
+- **Pending: 227 lessons** — no verified best video found yet. The app shows
   "Video pending" for these; a video is added only when one is verified.
+
+## Advanced curriculum additions (2026-12-10)
+
+22 new advanced courses (158 lessons) were added from a founder-supplied CSV
+(`DS_Journey_Advanced_Curriculum_Additions.csv`). The CSV's `video_link` column
+holds only YouTube **search** URLs and every row is marked "Needs human
+curation" — so **no video ID was invented and none of these 158 lessons has a
+video yet**. All 158 are honestly pending:
+
+- Track A: A-16 Advanced DBMS & Distributed Databases (8), A-17 Advanced
+  Computer Architecture (8), A-18 Cybersecurity & Secure Computing (7), A-19
+  Distributed Systems Fundamentals (7)
+- Track B: B-11 Bayesian Statistics & Probabilistic Modelling (7), B-12 Time
+  Series Analysis & Forecasting (7), B-13 Causal Inference & Experimentation (7)
+- Track C: C-18 Data Acquisition, APIs & Web Scraping (6)
+- Track D: D-19 Recommender Systems (7), D-20 Anomaly Detection (6), D-21
+  Reinforcement Learning (8)
+- Track E: E-17 Generative Deep Learning (8), E-18 Graph Neural Networks (7)
+- Track F: F-57 Model Context Protocol & AI Tool Ecosystems (7), F-58 Advanced
+  RAG & Graph RAG (8), F-59 Multimodal & Real-Time Voice AI (7)
+- Track G: G-14 Streaming Data Systems & Apache Flink (7), G-15 Data
+  Governance, Contracts & Change Data Capture (7)
+- Track H: H-17 Infrastructure as Code & Cloud Security (7)
+- Track I: I-15 Alignment & Preference Optimization (8), I-16 Federated
+  Learning & Privacy-Preserving ML (7), I-17 AI Safety, Red Teaming &
+  Robustness (7)
+
+All 158 lessons already have exam questions (4 each, 632 total) from the
+deterministic question bank — only the videos are pending curation.
 
 ## Neso Academy — DBMS (2026-12-10)
 
@@ -83,22 +112,25 @@ in `VIDEO_FIX_REPORT.md`:
 The player now also falls back automatically (nocookie → youtube.com →
 clear message + same-course alternative → YouTube link as last resort).
 
-## Pending lessons (74)
+## Pending lessons (227)
 
-- Track A (9): Debugging basics; Design patterns intro; Normalization
-  (1NF–3NF); Indexing; Query optimization; Sockets programming; Wireshark
-  basics; Bash scripting; Timed problem practice. (DBMS lab work is now
-  covered — Neso MySQL Practicals.)
-- Track B (20): Exponents and logarithms; Sequences and series; Sample spaces
+From `VIDEO_PENDING` in `src/data/lessonVideos.ts` (generated 2026-12-10).
+69 are the original pending lessons; 158 are the new advanced-course lessons
+above, still awaiting human video curation.
+
+- Track A (34): Debugging basics; Design patterns intro; Bash scripting;
+  Timed problem practice; + all 30 lessons of A-16, A-17, A-18, A-19.
+- Track B (41): Exponents and logarithms; Sequences and series; Sample spaces
   and events; Measures of centre/spread; Skewness and kurtosis; Outliers;
   Summary statistics in Python; Confidence intervals; t-tests, chi-square,
   ANOVA; Boolean algebra; Convex functions; Stochastic gradient descent;
   Learning rates and momentum; Constrained optimization; Lagrange multipliers;
   Regularisation maths; Bias–variance tradeoff; Kernel methods; Information
-  theory basics.
-- Track D (1): Partial dependence.
-- Track E (1): TF vs PyTorch.
-- Track F (32): Logging and config; Caching and queues; State and sessions;
+  theory basics; + all 21 lessons of B-11, B-12, B-13.
+- Track C (6): all 6 lessons of C-18.
+- Track D (22): Partial dependence; + all 21 lessons of D-19, D-20, D-21.
+- Track E (16): TF vs PyTorch; + all 15 lessons of E-17, E-18.
+- Track F (54): Logging and config; Caching and queues; State and sessions;
   Prompt versioning and testing; Licences; Updating and versioning; Access
   control; Cache invalidation; Queues and workers; Long-running AI jobs;
   Retries and idempotency; Job monitoring; Prompt compression; Cost
@@ -106,12 +138,14 @@ clear message + same-course alternative → YouTube link as last resort).
   Benchmark limitations; Custom benchmarks; PII redaction; PII in prompts;
   Data retention; Regional regulations; Privacy-preserving design; Bias and
   fairness; Transparency; User consent; Responsible AI checklists; Model
-  inventories; Risk assessment; Audit trails; Governance frameworks.
-- Track G (1): Incident handling.
-- Track H (1): Comparing providers honestly.
-- Track I (9): Regularisation advances; Architecture search; Architecture
+  inventories; Risk assessment; Audit trails; Governance frameworks; + all 22
+  lessons of F-57, F-58, F-59.
+- Track G (15): Incident handling; + all 14 lessons of G-14, G-15.
+- Track H (8): Comparing providers honestly; + all 7 lessons of H-17.
+- Track I (31): Regularisation advances; Architecture search; Architecture
   papers; Fine-tuning papers; Hypotheses; Controls; Statistical rigour;
-  System design interviews; Capstone design.
+  System design interviews; Capstone design; + all 22 lessons of I-15, I-16,
+  I-17.
 
 ## Method
 

@@ -2,7 +2,7 @@
 // Questions are built on demand from each lesson's real topic, course and
 // objectives by src/lib/exam.ts (questionsForLesson), using the verified
 // definitions in src/data/questionDefinitions.ts. That is why this file stays
-// small: 816 lessons x 4 questions = 3,264 questions, identical every run,
+// small: 974 lessons x 4 questions = 3,896 questions, identical every run,
 // with no 1.3 MB data file in the bundle. Coverage is 100% by construction —
 // see QUESTION_COVERAGE.md. Regenerate/verify with:
 //   node scripts/generate-questions.mjs

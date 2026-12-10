@@ -39,7 +39,7 @@ export default function AssessmentsPage() {
   return (
     <div>
       <Crumb items={[{ label: 'Dashboard', to: '/' }, { label: 'Assessments' }]} />
-      <SectionTitle title="Assessments & Practice" sub="Strict timed in-app exams from the real question bank — 4 questions per lesson, 3,264 in total. Nothing leaves the app; grading is instant." />
+      <SectionTitle title="Assessments & Practice" sub="Strict timed in-app exams from the real question bank — 4 questions per lesson, 3,896 in total. Nothing leaves the app; grading is instant." />
       <div className="mb-4 grid grid-cols-3 gap-3">
         <Card><p className="text-xs text-[var(--muted)]">Attempts</p><p className="text-2xl font-semibold">{attempts.length}</p></Card>
         <Card><p className="text-xs text-[var(--muted)]">Average accuracy</p><p className="text-2xl font-semibold">{attempts.length ? `${avg}%` : '—'}</p></Card>

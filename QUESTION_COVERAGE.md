@@ -4,14 +4,14 @@ Verified by `node scripts/generate-questions.mjs` (2026-12-10).
 
 ## Totals
 
-- **Total questions: 3,264**
-- **Lessons covered: 816 / 816 — 0 gaps.** Every lesson has exactly 4 questions.
-- By type: **MCQ 1,632 · short 816 · long 641 · practical 175** (one practical per
+- **Total questions: 3,896**
+- **Lessons covered: 974 / 974 — 0 gaps.** Every lesson has exactly 4 questions.
+- By type: **MCQ 1,948 · short 974 · long 777 · practical 197** (one practical per
   course — the last lesson of each course).
 
 ## How questions are made (honest design note)
 
-A hand-written 3,264-question bank is not achievable in one night, so the bank
+A hand-written 3,896-question bank is not achievable in one night, so the bank
 is **generated deterministically** by `src/lib/exam.ts` (`questionsForLesson`)
 from each lesson's real topic, course title, objectives and track:
 
@@ -34,9 +34,9 @@ definition for a topic and its MCQ 1 becomes a real concept question.
 
 ```
 $ node scripts/generate-questions.mjs
-totalQuestions=3264
-byType={"mcq":1632,"short":816,"long":641,"practical":175}
-lessons=816 covered=816 gaps=0
+totalQuestions=3896
+byType={"mcq":1948,"short":974,"long":777,"practical":197}
+lessons=974 covered=974 gaps=0
 No gaps: every lesson has >= 4 questions.
 ```
 

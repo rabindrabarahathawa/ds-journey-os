@@ -19,8 +19,8 @@ Do the steps in order. Nothing here needs a terminal on your phone — every ste
 1. In Supabase Dashboard → **SQL Editor → New query**.
 2. Paste the entire contents of `supabase/migrations/001_init.sql` → **Run**. It creates ~50 user tables, indexes, RLS policies and 4 private storage buckets (`syllabus`, `note-attachments`, `project-files`, `datasets`).
 3. New query → paste `supabase/migrations/002_curriculum.sql` → **Run**. Curriculum tables + skill catalogue.
-4. New query → paste `supabase/seed.sql` → **Run**. Seeds the 9 tracks, 175 courses and 816 lessons. **No user progress is seeded** — everything starts at 0.
-5. Verify: **Table Editor** should show `curriculum_tracks` (9 rows) and `courses` (175 rows).
+4. New query → paste `supabase/seed.sql` → **Run**. Seeds the 9 tracks, 197 courses and 974 lessons. **No user progress is seeded** — everything starts at 0.
+5. Verify: **Table Editor** should show `curriculum_tracks` (9 rows) and `courses` (197 rows).
 
 ## Step 3 — Push the code to GitHub
 
