@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { AlertTriangle, ArrowLeft, CheckCircle2, Clock, ExternalLink, Lock } from 'lucide-react'
 import { ALL_COURSES, TRACKS, courseById } from '../data/curriculum'
-import { videoForLesson } from '../data/lessonVideos'
+import { searchLinkForLesson, videoForLesson } from '../data/lessonVideos'
 import { VideoPlayer } from '../components/VideoPlayer'
 import { useStore } from '../lib/store'
 import { STATUS_LABELS, STATUS_ORDER, courseProgress, getLessonProgress, isMasteryEligible, missingPrerequisites } from '../lib/utils'
@@ -179,7 +179,17 @@ export function CourseDetailPage() {
                           ) : null}
                         </>
                       ) : (
-                        <p className="mt-2 text-xs text-[var(--muted)]">Video pending — no verified best video found for this lesson yet. It will be added when one is verified, never faked.</p>
+                        <div className="mt-2">
+                          <p className="text-xs text-[var(--muted)]">Video pending — no verified best video found for this lesson yet. It will be added when one is verified, never faked.</p>
+                          {(() => {
+                            const sl = searchLinkForLesson(course.id, lesson)
+                            return sl ? (
+                              <a href={sl.url} target="_blank" rel="noreferrer" className="mt-1 inline-flex items-center gap-1 text-xs text-[var(--accent)] hover:underline">
+                                {sl.title} <ExternalLink size={12} />
+                              </a>
+                            ) : null
+                          })()}
+                        </div>
                       )
                     })()}
                   </li>

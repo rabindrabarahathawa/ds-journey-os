@@ -45,6 +45,20 @@ for (const e of raw) {
 }
 const pending = allLessons.filter((l) => !byKey.has(l.key)).map((l) => l.key)
 
+// YouTube SEARCH links for pending lessons only — never a video ID, never
+// counted as covered. Query = "<Course title> <Lesson title> full lecture
+// tutorial". A search link is a way to look for a lecture, not a video.
+const searchLinks = {}
+for (const l of allLessons.filter((x) => !byKey.has(x.key))) {
+  const course = ALL_COURSES.find((c) => c.id === l.courseId)
+  const query = `${course.title} ${l.lesson} full lecture tutorial`
+  searchLinks[l.key] = {
+    title: `Search on YouTube: ${l.lesson}`,
+    url: `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`,
+    kind: 'youtube-search',
+  }
+}
+
 const esc = (s) => JSON.stringify(s ?? '')
 const entryLines = (e, courseId, key) =>
   `{ lessonId: ${esc(key)}, courseId: ${esc(courseId)}, youtubeId: ${esc(e.youtube_id)}, channel: ${esc(e.channel || 'unknown')}, title: ${esc(e.title)}, duration: ${esc(e.duration ?? null)}, whyBest: ${esc(e.why_best)} }`
@@ -52,6 +66,8 @@ const lines = []
 lines.push('// DS Journey OS — lesson videos (GENERATED from research/videos-*.json — do not hand-edit)')
 lines.push('// Every youtube_id here was copied from a real YouTube search result.')
 lines.push('// Lessons with no verified video are listed in VIDEO_PENDING — never faked.')
+lines.push('// For those lessons, VIDEO_SEARCH_LINKS holds a YouTube search link only')
+lines.push('// (kind "youtube-search") — a search page, not a video, never counted covered.')
 lines.push('// A lesson can have MANY videos: the first is the primary; the rest are')
 lines.push('// extraVideos, shown and playable in-app one after another.')
 lines.push(`// Coverage: ${byKey.size}/${allLessons.length} lessons have a verified video.`)
@@ -88,6 +104,20 @@ for (const k of pending) lines.push(`  ${esc(k)},`)
 lines.push(']')
 lines.push('')
 lines.push(`export const VIDEO_COVERAGE = { covered: ${byKey.size}, total: ${allLessons.length}, pending: ${pending.length} }`)
+lines.push('')
+lines.push('// YouTube SEARCH links for lessons with no verified video (GENERATED).')
+lines.push('// These are search-result pages, NOT videos: they never count as covered,')
+lines.push('// never play in-app, and exist only so a pending lesson still offers a')
+lines.push('// one-click way to look for a lecture. kind is "youtube-search" on purpose.')
+lines.push('export const VIDEO_SEARCH_LINKS: Record<string, LessonVideoResource> = {')
+for (const [key, r] of Object.entries(searchLinks).sort()) {
+  lines.push(`  ${esc(key)}: { title: ${esc(r.title)}, url: ${esc(r.url)}, kind: ${esc(r.kind)} },`)
+}
+lines.push('}')
+lines.push('')
+lines.push('export function searchLinkForLesson(courseId: string, lesson: string): LessonVideoResource | undefined {')
+lines.push('  return VIDEO_SEARCH_LINKS[`${courseId}|${lesson}`]')
+lines.push('}')
 lines.push('')
 lines.push('export function videoForLesson(courseId: string, lesson: string): LessonVideo | undefined {')
 lines.push('  return LESSON_VIDEOS[`${courseId}|${lesson}`]')
