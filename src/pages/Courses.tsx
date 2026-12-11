@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { AlertTriangle, ArrowLeft, CheckCircle2, Clock, ExternalLink, Lock } from 'lucide-react'
+import { AlertTriangle, ArrowLeft, CheckCircle2, Clock, ExternalLink, FileText, Lock } from 'lucide-react'
 import { ALL_COURSES, TRACKS, courseById } from '../data/curriculum'
 import { searchLinkForLesson, videoForLesson } from '../data/lessonVideos'
+import { notesPdfForLesson } from '../data/lessonNotes'
 import { VideoPlayer } from '../components/VideoPlayer'
 import { useStore } from '../lib/store'
 import { STATUS_LABELS, STATUS_ORDER, courseProgress, getLessonProgress, isMasteryEligible, missingPrerequisites } from '../lib/utils'
@@ -154,6 +155,14 @@ export function CourseDetailPage() {
                       ))}
                       {eligible && status !== 'mastered' ? <span className="inline-flex items-center gap-1 text-xs font-medium text-emerald-600"><CheckCircle2 size={13} /> Mastery eligible — you may now mark it Mastered.</span> : null}
                     </div>
+                    {(() => {
+                      const notesUrl = notesPdfForLesson(course.id, lesson)
+                      return notesUrl ? (
+                        <a href={notesUrl} target="_blank" rel="noreferrer" className="mb-2 inline-flex items-center gap-1 text-xs font-medium text-[var(--accent)] hover:underline">
+                          <FileText size={13} /> Lesson Notes (PDF)
+                        </a>
+                      ) : null
+                    })()}
                     {(() => {
                       const v = videoForLesson(course.id, lesson)
                       const alt = v?.extraVideos?.[0]

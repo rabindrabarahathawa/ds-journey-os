@@ -76,8 +76,13 @@ supabase/
   functions/ai-assistant/         # Edge Function (server-side API key only)
 public/
   _headers  _redirects  manifest.webmanifest  sw.js
+  lesson-notes/  # one detailed notes PDF per lesson (974), bundled with the app
 wrangler.toml  DEPLOY.md  BUILD_REPORT.md
 ```
+
+## Lesson notes (PDF)
+
+Every lesson links to its own detailed notes PDF from the lesson page ("Lesson Notes (PDF)", opens in a new tab) — including lessons whose video is still pending. The PDFs live in `public/lesson-notes/` (same track/course folder layout as the notes folder), and `src/data/lessonNotes.ts` maps each lesson key (`COURSE-ID|Lesson title`) to its URL. No PDF is faked: if a lesson ever has no PDF, no link is shown.
 
 ## PWA
 
